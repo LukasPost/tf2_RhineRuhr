@@ -1,0 +1,68 @@
+function data()
+    local _mdlHelpers = require('lollo_freestyle_train_station.mdlHelpers')
+    return {
+        boundingInfo = _mdlHelpers.getVoidBoundingInfo(),
+        collider = _mdlHelpers.getVoidCollider(),
+        lods = {
+            {
+                node = {
+                    children = {
+                        {
+                            children = {
+                                {
+                                    materials = {
+                                        "station/rail/era_a/era_a_trainstation_assets.mtl",
+                                        "lollo_freestyle_train_station/metal/rough_iron.mtl",
+                                    },
+                                    mesh = "lollo_freestyle_train_station/subway/era_a_station_name_double_hanging_lod0.msh",
+                                    transf = { 1, 0, 0, 0,  0, 1, 0, 0,  0, 0, 1, 0,  0, 0, 0, 1, },
+                                },
+                            },
+                            transf = { 1, 0, 0, 0,  0, 1, 0, 0,  0, 0, 1, 0,  0, 0, 0, 1, },
+                        },
+                    },
+                    name = "RootNode",
+                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+                },
+                static = false,
+                visibleFrom = 0,
+                visibleTo = 250,
+            },
+        },
+        metadata = {
+            labelList = {
+                labels = {
+                    {
+                        alignment = "CENTER",
+                        alpha = 1,
+                        alphaMode = "CUTOUT",
+                        childId = "RootNode",
+                        color = { 0, 0, 0, },
+                        fitting = "SCALE",
+                        nLines = 2,
+                        size = { 1.9, 0.5, },
+                        transf = { 1, 0, 0, 0,  0, 0, 1, 0,  0, -1, 0, 0,  -0.95, 1.58, 5.58, 1, },
+                        type = "STATION_NAME",
+                        verticalAlignment = "CENTER",
+                    },
+                    {
+                        alignment = "CENTER",
+                        alpha = 1,
+                        alphaMode = "CUTOUT",
+                        childId = "RootNode",
+                        color = { 0, 0, 0, },
+                        filter = "NONE",
+                        fitting = "SCALE",
+                        nLines = 2,
+                        size = { 1.9, 0.5, },
+                        transf = { -1, 0, 0, 0,  0, 0, 1, 0,  0, 1, 0, 0,  0.95, 1.62, 5.58, 1, },
+                        type = "STATION_NAME",
+                        verticalAlignment = "CENTER",
+                    },
+                },
+            },
+        },
+        version = 1,
+    }
+    end
+    

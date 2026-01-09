@@ -1,0 +1,129 @@
+function data()
+return {
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 68004,
+					offset = 1071712,
+				},
+				position = {
+					count = 68004,
+					offset = 935704,
+				},
+				tangent = {
+					count = 68004,
+					offset = 1139716,
+				},
+				uv0 = {
+					count = 68004,
+					offset = 1003708,
+				},
+				uv1 = {
+					count = 68004,
+					offset = 1207720,
+				},
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 42612,
+					offset = 1360948,
+				},
+				position = {
+					count = 42612,
+					offset = 1275724,
+				},
+				tangent = {
+					count = 42612,
+					offset = 1403560,
+				},
+				uv0 = {
+					count = 42612,
+					offset = 1318336,
+				},
+				uv1 = {
+					count = 42612,
+					offset = 1446172,
+				},
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 120,
+					offset = 1489024,
+				},
+				position = {
+					count = 120,
+					offset = 1488784,
+				},
+				tangent = {
+					count = 120,
+					offset = 1489144,
+				},
+				uv0 = {
+					count = 120,
+					offset = 1488904,
+				},
+				uv1 = {
+					count = 120,
+					offset = 1489264,
+				},
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 168,
+					offset = 1489720,
+				},
+				position = {
+					count = 168,
+					offset = 1489384,
+				},
+				tangent = {
+					count = 168,
+					offset = 1489888,
+				},
+				uv0 = {
+					count = 168,
+					offset = 1489552,
+				},
+				uv1 = {
+					count = 168,
+					offset = 1490056,
+				},
+			},
+		},
+	},
+	vertexAttr = {
+		normal = {
+			count = 332712,
+			numComp = 3,
+			offset = 159368,
+		},
+		position = {
+			count = 105336,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 443616,
+			numComp = 4,
+			offset = 492080,
+		},
+		uv0 = {
+			count = 54032,
+			numComp = 2,
+			offset = 105336,
+		},
+		uv1 = {
+			count = 8,
+			numComp = 2,
+			offset = 935696,
+		},
+	},
+}
+end

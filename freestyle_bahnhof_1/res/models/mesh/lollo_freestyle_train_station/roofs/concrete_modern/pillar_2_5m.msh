@@ -1,0 +1,76 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 1296,
+					offset = 6388,
+				},
+				position = {
+					count = 1296,
+					offset = 3796,
+				},
+				tangent = {
+					count = 1296,
+					offset = 5092,
+				},
+				uv0 = {
+					count = 1296,
+					offset = 7684,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/borders.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 24,
+					offset = 9028,
+				},
+				position = {
+					count = 24,
+					offset = 8980,
+				},
+				tangent = {
+					count = 24,
+					offset = 9004,
+				},
+				uv0 = {
+					count = 24,
+					offset = 9052,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/top.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 612,
+			numComp = 3,
+			offset = 2096,
+		},
+		position = {
+			count = 816,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 1280,
+			numComp = 4,
+			offset = 816,
+		},
+		uv0 = {
+			count = 1088,
+			numComp = 2,
+			offset = 2708,
+		},
+	},
+}
+end

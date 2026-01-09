@@ -1,0 +1,54 @@
+function data()
+    local _mdlHelpers = require('lollo_freestyle_train_station.mdlHelpers')
+    return {
+        boundingInfo = _mdlHelpers.getVoidBoundingInfo(),
+        collider = _mdlHelpers.getVoidCollider(),
+	-- boundingInfo = {
+	-- 	bbMax = { 0.83007901906967, 0.83007597923279, 6.8350381851196, },
+	-- 	bbMin = { -0.83007901906967, -0.83007299900055, -0.038743998855352, },
+	-- },
+	-- collider = {
+	-- 	params = {
+	-- 		halfExtents = { 0.83007901906967, 0.83007448911667, 3.436891078949, },
+	-- 	},
+	-- 	transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+	-- 	type = "BOX",
+	-- },
+	lods = {
+		{
+			node = {
+				children = {
+					{
+						materials = { 'lollo_freestyle_train_station/asset/cargo_assets_1.mtl', },
+						mesh = "lollo_freestyle_train_station/asset/speakers_lod0.msh",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 0,
+			visibleTo = 100.0,
+		},
+		{
+			node = {
+				children = {
+					{
+						materials = { 'lollo_freestyle_train_station/asset/cargo_assets_1.mtl', },
+						mesh = "lollo_freestyle_train_station/asset/speakers_lod1.msh",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 100.0,
+			visibleTo = 450.0,
+		},
+	},
+	metadata = { },
+	version = 1,
+}
+end

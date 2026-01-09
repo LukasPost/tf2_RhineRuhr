@@ -1,0 +1,125 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 2376,
+					offset = 23060,
+				},
+				position = {
+					count = 2376,
+					offset = 25436,
+				},
+				tangent = {
+					count = 2376,
+					offset = 27812,
+				},
+				uv0 = {
+					count = 2376,
+					offset = 30188,
+				},
+			},
+			materials = {
+				"station/train/passenger/pillar.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 3552,
+					offset = 32564,
+				},
+				position = {
+					count = 3552,
+					offset = 36116,
+				},
+				tangent = {
+					count = 3552,
+					offset = 39668,
+				},
+				uv0 = {
+					count = 3552,
+					offset = 43220,
+				},
+			},
+			materials = {
+				"station/train/passenger/alu.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 2592,
+					offset = 46772,
+				},
+				position = {
+					count = 2592,
+					offset = 49364,
+				},
+				tangent = {
+					count = 2592,
+					offset = 51956,
+				},
+				uv0 = {
+					count = 2592,
+					offset = 54548,
+				},
+			},
+			materials = {
+				"station/road/railroad/track/iron.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 96,
+					offset = 57140,
+				},
+				position = {
+					count = 96,
+					offset = 57236,
+				},
+				tangent = {
+					count = 96,
+					offset = 57332,
+				},
+				uv0 = {
+					count = 96,
+					offset = 57428,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/asset/neon.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 4968,
+			numComp = 3,
+			offset = 0,
+		},
+		position = {
+			count = 4980,
+			numComp = 3,
+			offset = 4968,
+		},
+		tangent = {
+			count = 9280,
+			numComp = 4,
+			offset = 9948,
+		},
+		uv0 = {
+			count = 3832,
+			numComp = 2,
+			offset = 19228,
+		},
+	},
+}
+end

@@ -1,0 +1,114 @@
+function data()
+
+local keyframesFlashZ = {}
+for k = 0 , 16 do
+	keyframesFlashZ[#keyframesFlashZ+1] = { time = k*1996+0,     rot = { 0, 0, 0 }, transl = { .0, .0, -1.0 } }
+	keyframesFlashZ[#keyframesFlashZ+1] = { time = k*1996+1,     rot = { 0, 0, 0 }, transl = { .0, .0, .0 } }
+	keyframesFlashZ[#keyframesFlashZ+1] = { time = k*1996+100,   rot = { 0, 0, 0 }, transl = { .0, .0, .0 } }
+	keyframesFlashZ[#keyframesFlashZ+1] = { time = k*1996+101,   rot = { 0, 0, 0 }, transl = { .0, .0, -1.0 } }
+	keyframesFlashZ[#keyframesFlashZ+1] = { time = k*1996+1965,  rot = { 0, 0, 0 }, transl = { .0, .0, -1.0 } }
+	keyframesFlashZ[#keyframesFlashZ+1] = { time = k*1996+1966,	 rot = { 0, 0, 0 }, transl = { .0, .0, -1.0 } }
+end
+
+local keyframesFlashX = {}
+for k = 0 , 16 do
+	keyframesFlashZ[#keyframesFlashZ+1] = { time = k*1996+0,     rot = { 0, 0, 0 }, transl = { -0.07, .0, .0 } }
+	keyframesFlashX[#keyframesFlashX+1] = { time = k*1996+1,     rot = { 0, 0, 0 }, transl = { .0, .0, .0 } }
+	keyframesFlashX[#keyframesFlashX+1] = { time = k*1996+100,   rot = { 0, 0, 0 }, transl = { .0, .0, .0 } }
+	keyframesFlashX[#keyframesFlashX+1] = { time = k*1996+101,   rot = { 0, 0, 0 }, transl = { -0.07, .0, .0 } }
+	keyframesFlashX[#keyframesFlashX+1] = { time = k*1996+1965,  rot = { 0, 0, 0 }, transl = { -0.07, .0, .0 } }
+	keyframesFlashX[#keyframesFlashX+1] = { time = k*1996+1966,	 rot = { 0, 0, 0 }, transl = { -0.07, .0, .0 } }
+end
+
+return {
+	animations = {
+		switch = {
+			type = "KEYFRAME",
+			params = {
+				origin = {
+					0, 0, 0, 
+				},
+				keyframes = {
+					{
+						time = 0,
+						rot = { 0, 0, 0 },
+						transl = { 0.0, 0, 0 }
+					}, {
+						time = 100,
+						rot = { 0, 0, 0 },
+						transl = { 0.05, 0, 0 }
+					}
+				}
+			}
+		},	
+		flash = {
+			type = "KEYFRAME",
+			params = {
+				origin = {
+					0, 0, 0, 
+				},
+				keyframes = keyframesFlashZ
+			}
+		},				
+		flash2 = {
+			type = "KEYFRAME",
+			params = {
+				origin = {
+					0, 0, 0, 
+				},
+				keyframes = keyframesFlashX
+			}
+		},	
+	},
+	matConfigs = {
+		{ 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 192,
+					offset = 752,
+				},
+				position = {
+					count = 192,
+					offset = 368,
+				},
+				tangent = {
+					count = 192,
+					offset = 944,
+				},
+				uv0 = {
+					count = 192,
+					offset = 560,
+				},
+			},
+			materials = {
+				"vehicle/train/br193_licht_weiss.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 12,
+			numComp = 3,
+			offset = 340,
+		},
+		position = {
+			count = 204,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 16,
+			numComp = 4,
+			offset = 352,
+		},
+		uv0 = {
+			count = 136,
+			numComp = 2,
+			offset = 204,
+		},
+	},
+}
+end

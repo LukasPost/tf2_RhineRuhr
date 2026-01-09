@@ -1,0 +1,69 @@
+function data()
+return {
+	boundingInfo = {
+		-- bbMax = { 6, 0, 1.5999999046326, },
+		bbMax = { 2, 0, 1.5999999046326, },
+		bbMin = { 0, -0.32, -1.5319999456406, },
+	},
+	collider = {
+		params = {
+			-- halfExtents = { 3, 1.025, 0.76599997282028, },
+			halfExtents = { 1, 1.025, 0.76599997282028, },
+		},
+		transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+		type = "BOX",
+	},
+	lods = {
+		{
+			node = {
+				children = {
+					{
+						children = {
+							{
+								name = "cement_bridge_bone_2m_start",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0.66667, 0, 1, },
+							},
+							{
+								name = "cement_bridge_bone_2m_end",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2, 0.66667, 0, 1, },
+							},
+						},
+						name = "container_2m",
+						skin = "lollo_freestyle_train_station/bridge/pedestrian_cement/railing_rep_side_skin/railing_rep_side_half_side_lod0.msh",
+						skinMaterials = {
+							-- "bridge/cement_skinned.mtl",
+							"lollo_freestyle_train_station/bridge/cement_skinned_2_sided.mtl",
+							"lollo_freestyle_train_station/metal/rough_iron_skinned.mtl",
+						},
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 0,
+			visibleTo = 250,
+		},
+		{
+			node = {
+				children = {
+					{
+						materials = { "bridge/cement.mtl", },
+						mesh = "lollo_freestyle_train_station/bridge/pedestrian_cement/railing_rep_side_skin/railing_rep_side_no_side_lod1.msh",
+						name = "cement_railing_rep_side_no_side_lod1",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 250,
+			visibleTo = 1000,
+		},
+	},
+	metadata = { },
+	version = 1,
+}
+end

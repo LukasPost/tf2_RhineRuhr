@@ -1,0 +1,125 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 192,
+					offset = 13692,
+				},
+				position = {
+					count = 192,
+					offset = 13500,
+				},
+				tangent = {
+					count = 192,
+					offset = 13884,
+				},
+				uv0 = {
+					count = 192,
+					offset = 13308,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/roofs/iron_glass_copper/top.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 5472,
+					offset = 25020,
+				},
+				position = {
+					count = 5472,
+					offset = 19548,
+				},
+				tangent = {
+					count = 5472,
+					offset = 30492,
+				},
+				uv0 = {
+					count = 5472,
+					offset = 14076,
+				},
+			},
+			materials = {
+				"station/train/passenger/iron.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 384,
+					offset = 36732,
+				},
+				position = {
+					count = 384,
+					offset = 36348,
+				},
+				tangent = {
+					count = 384,
+					offset = 37116,
+				},
+				uv0 = {
+					count = 384,
+					offset = 35964,
+				},
+			},
+			materials = {
+				"iron_deco_2.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 240,
+					offset = 37980,
+				},
+				position = {
+					count = 240,
+					offset = 37740,
+				},
+				tangent = {
+					count = 240,
+					offset = 38220,
+				},
+				uv0 = {
+					count = 240,
+					offset = 37500,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/roof_deco.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 1296,
+			numComp = 3,
+			offset = 8956,
+		},
+		position = {
+			count = 4740,
+			numComp = 3,
+			offset = 4216,
+		},
+		tangent = {
+			count = 3056,
+			numComp = 4,
+			offset = 10252,
+		},
+		uv0 = {
+			count = 4216,
+			numComp = 2,
+			offset = 0,
+		},
+	},
+}
+end

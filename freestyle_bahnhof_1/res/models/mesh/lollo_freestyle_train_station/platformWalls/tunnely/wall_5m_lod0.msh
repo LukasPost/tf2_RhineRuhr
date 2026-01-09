@@ -1,0 +1,125 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 96,
+					offset = 1168,
+				},
+				position = {
+					count = 96,
+					offset = 1264,
+				},
+				tangent = {
+					count = 96,
+					offset = 1072,
+				},
+				uv0 = {
+					count = 96,
+					offset = 976,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/bridge/dark.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 192,
+					offset = 1744,
+				},
+				position = {
+					count = 192,
+					offset = 1936,
+				},
+				tangent = {
+					count = 192,
+					offset = 1552,
+				},
+				uv0 = {
+					count = 192,
+					offset = 1360,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/roofs/iron_glass_copper/light.004.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 48,
+					offset = 2224,
+				},
+				position = {
+					count = 48,
+					offset = 2272,
+				},
+				tangent = {
+					count = 48,
+					offset = 2176,
+				},
+				uv0 = {
+					count = 48,
+					offset = 2128,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/platformWalls/concrete_plain/dark_low_prio.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 96,
+					offset = 2512,
+				},
+				position = {
+					count = 96,
+					offset = 2608,
+				},
+				tangent = {
+					count = 96,
+					offset = 2416,
+				},
+				uv0 = {
+					count = 96,
+					offset = 2320,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/platformWalls/concrete_plain/light_low_prio.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 144,
+			numComp = 3,
+			offset = 544,
+		},
+		position = {
+			count = 288,
+			numComp = 3,
+			offset = 688,
+		},
+		tangent = {
+			count = 160,
+			numComp = 4,
+			offset = 384,
+		},
+		uv0 = {
+			count = 384,
+			numComp = 2,
+			offset = 0,
+		},
+	},
+}
+end

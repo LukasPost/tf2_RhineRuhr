@@ -1,0 +1,148 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 84,
+					offset = 532,
+				},
+				position = {
+					count = 84,
+					offset = 616,
+				},
+				tangent = {
+					count = 84,
+					offset = 700,
+				},
+				uv0 = {
+					count = 84,
+					offset = 784,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/bridge/vertical_medium_prio.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 60,
+					offset = 868,
+				},
+				position = {
+					count = 60,
+					offset = 928,
+				},
+				tangent = {
+					count = 60,
+					offset = 988,
+				},
+				uv0 = {
+					count = 60,
+					offset = 1048,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/platformWalls/concrete_plain/vertical_low_prio.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 48,
+					offset = 1108,
+				},
+				position = {
+					count = 48,
+					offset = 1156,
+				},
+				tangent = {
+					count = 48,
+					offset = 1204,
+				},
+				uv0 = {
+					count = 48,
+					offset = 1252,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/platformWalls/behind/vertical_high_prio.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 1300,
+				},
+				position = {
+					count = 24,
+					offset = 1324,
+				},
+				tangent = {
+					count = 24,
+					offset = 1348,
+				},
+				uv0 = {
+					count = 24,
+					offset = 1372,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/platformWalls/behind/horizontal_high_prio.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 1396,
+				},
+				position = {
+					count = 24,
+					offset = 1420,
+				},
+				tangent = {
+					count = 24,
+					offset = 1444,
+				},
+				uv0 = {
+					count = 24,
+					offset = 1468,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/platformWalls/behind/horizontal_medium_prio.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 84,
+			numComp = 3,
+			offset = 0,
+		},
+		position = {
+			count = 144,
+			numComp = 3,
+			offset = 84,
+		},
+		tangent = {
+			count = 112,
+			numComp = 4,
+			offset = 228,
+		},
+		uv0 = {
+			count = 192,
+			numComp = 2,
+			offset = 340,
+		},
+	},
+}
+end

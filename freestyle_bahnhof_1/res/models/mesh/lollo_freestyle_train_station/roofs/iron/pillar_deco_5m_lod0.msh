@@ -1,0 +1,76 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 576,
+					offset = 1768,
+				},
+				position = {
+					count = 576,
+					offset = 3496,
+				},
+				tangent = {
+					count = 576,
+					offset = 2920,
+				},
+				uv0 = {
+					count = 576,
+					offset = 2344,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/bridge/iron.001.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 24,
+					offset = 4072,
+				},
+				position = {
+					count = 24,
+					offset = 4144,
+				},
+				tangent = {
+					count = 24,
+					offset = 4120,
+				},
+				uv0 = {
+					count = 24,
+					offset = 4096,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/roofs/iron/deco.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 144,
+			numComp = 3,
+			offset = 0,
+		},
+		position = {
+			count = 552,
+			numComp = 3,
+			offset = 1216,
+		},
+		tangent = {
+			count = 528,
+			numComp = 4,
+			offset = 688,
+		},
+		uv0 = {
+			count = 544,
+			numComp = 2,
+			offset = 144,
+		},
+	},
+}
+end

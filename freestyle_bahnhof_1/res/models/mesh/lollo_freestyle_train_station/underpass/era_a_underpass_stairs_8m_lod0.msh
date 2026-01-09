@@ -1,0 +1,171 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 768,
+					offset = 11848,
+				},
+				position = {
+					count = 768,
+					offset = 11080,
+				},
+				tangent = {
+					count = 768,
+					offset = 12616,
+				},
+				uv0 = {
+					count = 768,
+					offset = 10312,
+				},
+			},
+			materials = {
+				"station/train/passenger/edge.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 3744,
+					offset = 20872,
+				},
+				position = {
+					count = 3744,
+					offset = 17128,
+				},
+				tangent = {
+					count = 3744,
+					offset = 24616,
+				},
+				uv0 = {
+					count = 3744,
+					offset = 13384,
+				},
+			},
+			materials = {
+				"station/train/passenger/floor.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 720,
+					offset = 29800,
+				},
+				position = {
+					count = 720,
+					offset = 29080,
+				},
+				tangent = {
+					count = 720,
+					offset = 30520,
+				},
+				uv0 = {
+					count = 720,
+					offset = 28360,
+				},
+			},
+			materials = {
+				"station/train/passenger/wall.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 1152,
+					offset = 33544,
+				},
+				position = {
+					count = 1152,
+					offset = 32392,
+				},
+				tangent = {
+					count = 1152,
+					offset = 34696,
+				},
+				uv0 = {
+					count = 1152,
+					offset = 31240,
+				},
+			},
+			materials = {
+				"railing.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 312,
+					offset = 36472,
+				},
+				position = {
+					count = 312,
+					offset = 36160,
+				},
+				tangent = {
+					count = 312,
+					offset = 36784,
+				},
+				uv0 = {
+					count = 312,
+					offset = 35848,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/underpass/tiles.001.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 96,
+					offset = 37288,
+				},
+				position = {
+					count = 96,
+					offset = 37192,
+				},
+				tangent = {
+					count = 96,
+					offset = 37384,
+				},
+				uv0 = {
+					count = 96,
+					offset = 37096,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/underpass/corridor.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 264,
+			numComp = 3,
+			offset = 9440,
+		},
+		position = {
+			count = 5952,
+			numComp = 3,
+			offset = 3488,
+		},
+		tangent = {
+			count = 608,
+			numComp = 4,
+			offset = 9704,
+		},
+		uv0 = {
+			count = 3488,
+			numComp = 2,
+			offset = 0,
+		},
+	},
+}
+end

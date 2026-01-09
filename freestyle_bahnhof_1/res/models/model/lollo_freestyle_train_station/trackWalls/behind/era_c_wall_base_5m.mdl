@@ -1,0 +1,26 @@
+function data()
+    -- to make this match a 2_5 wall, add 1.25 to Y
+    local _constants = require('lollo_freestyle_train_station.constants')
+    local _mdlHelpers = require('lollo_freestyle_train_station.mdlHelpers')
+    return {
+        boundingInfo = _mdlHelpers.getVoidBoundingInfo(),
+        collider = _mdlHelpers.getVoidCollider(),
+        lods = {
+            {
+                node = {
+                    materials = {
+                        'lollo_freestyle_train_station/station_concrete_1.mtl',
+                        'lollo_freestyle_train_station/station_concrete_1_z.mtl',
+                        'lollo_freestyle_train_station/station_concrete_1_low_prio.mtl',
+                    },
+                    mesh = 'lollo_freestyle_train_station/trackWalls/behind/wall_base_5m_lod0.msh',
+                },
+                static = false,
+                visibleFrom = 0,
+                visibleTo = 1000,
+            },
+        },
+        metadata = { },
+        version = 1
+    }
+end

@@ -1,0 +1,98 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 8448,
+					offset = 46792,
+				},
+				position = {
+					count = 8448,
+					offset = 38344,
+				},
+				tangent = {
+					count = 8448,
+					offset = 29896,
+				},
+				uv0 = {
+					count = 8448,
+					offset = 21448,
+				},
+			},
+			materials = {
+				"station/train/passenger/cargo_assets_1.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 336,
+					offset = 56248,
+				},
+				position = {
+					count = 336,
+					offset = 55912,
+				},
+				tangent = {
+					count = 336,
+					offset = 55576,
+				},
+				uv0 = {
+					count = 336,
+					offset = 55240,
+				},
+			},
+			materials = {
+				"asset/light.001.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 1200,
+					offset = 60184,
+				},
+				position = {
+					count = 1200,
+					offset = 58984,
+				},
+				tangent = {
+					count = 1200,
+					offset = 57784,
+				},
+				uv0 = {
+					count = 1200,
+					offset = 56584,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/asset/iron.002.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 5088,
+			numComp = 3,
+			offset = 16360,
+		},
+		position = {
+			count = 5904,
+			numComp = 3,
+			offset = 10456,
+		},
+		tangent = {
+			count = 7424,
+			numComp = 4,
+			offset = 3032,
+		},
+		uv0 = {
+			count = 3032,
+			numComp = 2,
+			offset = 0,
+		},
+	},
+}
+end

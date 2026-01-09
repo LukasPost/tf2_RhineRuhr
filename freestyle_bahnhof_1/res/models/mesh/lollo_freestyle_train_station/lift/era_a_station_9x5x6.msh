@@ -1,0 +1,148 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 144,
+					offset = 9304,
+				},
+				position = {
+					count = 144,
+					offset = 9160,
+				},
+				tangent = {
+					count = 144,
+					offset = 8872,
+				},
+				uv0 = {
+					count = 144,
+					offset = 9016,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/roof.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 696,
+					offset = 11536,
+				},
+				position = {
+					count = 696,
+					offset = 10840,
+				},
+				tangent = {
+					count = 696,
+					offset = 9448,
+				},
+				uv0 = {
+					count = 696,
+					offset = 10144,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/floor.001.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 3768,
+					offset = 23536,
+				},
+				position = {
+					count = 3768,
+					offset = 19768,
+				},
+				tangent = {
+					count = 3768,
+					offset = 12232,
+				},
+				uv0 = {
+					count = 3768,
+					offset = 16000,
+				},
+			},
+			materials = {
+				"station/train/passenger/iron.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 384,
+					offset = 28456,
+				},
+				position = {
+					count = 384,
+					offset = 28072,
+				},
+				tangent = {
+					count = 384,
+					offset = 27304,
+				},
+				uv0 = {
+					count = 384,
+					offset = 27688,
+				},
+			},
+			materials = {
+				"iron_deco_2.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 240,
+					offset = 29560,
+				},
+				position = {
+					count = 240,
+					offset = 29320,
+				},
+				tangent = {
+					count = 240,
+					offset = 28840,
+				},
+				uv0 = {
+					count = 240,
+					offset = 29080,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/roof_deco.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 840,
+			numComp = 3,
+			offset = 8032,
+		},
+		position = {
+			count = 3816,
+			numComp = 3,
+			offset = 4216,
+		},
+		tangent = {
+			count = 1952,
+			numComp = 4,
+			offset = 0,
+		},
+		uv0 = {
+			count = 2264,
+			numComp = 2,
+			offset = 1952,
+		},
+	},
+}
+end

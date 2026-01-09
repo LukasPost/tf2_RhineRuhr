@@ -1,0 +1,171 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 3864,
+					offset = 107380,
+				},
+				position = {
+					count = 3864,
+					offset = 103516,
+				},
+				tangent = {
+					count = 3864,
+					offset = 111244,
+				},
+				uv0 = {
+					count = 3864,
+					offset = 115108,
+				},
+			},
+			materials = {
+				"station/water/era_a/main_building_s1_cargo/era_a_mb_cargo_s1_borders.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 264,
+					offset = 119236,
+				},
+				position = {
+					count = 264,
+					offset = 118972,
+				},
+				tangent = {
+					count = 264,
+					offset = 119500,
+				},
+				uv0 = {
+					count = 264,
+					offset = 119764,
+				},
+			},
+			materials = {
+				"station/water/era_a/main_building_s1_cargo/era_a_mb_cargo_s1_roof.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 20736,
+					offset = 140764,
+				},
+				position = {
+					count = 20736,
+					offset = 120028,
+				},
+				tangent = {
+					count = 20736,
+					offset = 161500,
+				},
+				uv0 = {
+					count = 20736,
+					offset = 182236,
+				},
+			},
+			materials = {
+				"station/water/era_a/main_building_s1_cargo/era_a_mb_cargo_s1_details.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 9312,
+					offset = 212284,
+				},
+				position = {
+					count = 9312,
+					offset = 202972,
+				},
+				tangent = {
+					count = 9312,
+					offset = 221596,
+				},
+				uv0 = {
+					count = 9312,
+					offset = 230908,
+				},
+			},
+			materials = {
+				"station/water/era_a/main_building_s1_cargo/era_a_mb_cargo_s1_brick_bright.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 12024,
+					offset = 252244,
+				},
+				position = {
+					count = 12024,
+					offset = 240220,
+				},
+				tangent = {
+					count = 12024,
+					offset = 264268,
+				},
+				uv0 = {
+					count = 12024,
+					offset = 276292,
+				},
+			},
+			materials = {
+				"station/water/era_a/main_building_s1_cargo/era_a_mb_cargo_s1_brick_dark.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 6756,
+					offset = 295072,
+				},
+				position = {
+					count = 6756,
+					offset = 288316,
+				},
+				tangent = {
+					count = 6756,
+					offset = 301828,
+				},
+				uv0 = {
+					count = 6756,
+					offset = 308584,
+				},
+			},
+			materials = {
+				"station/water/era_a/main_building_s1_cargo/era_a_mb_cargo_s1_concrete.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 9756,
+			numComp = 3,
+			offset = 34800,
+		},
+		position = {
+			count = 34800,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 35552,
+			numComp = 4,
+			offset = 44556,
+		},
+		uv0 = {
+			count = 23408,
+			numComp = 2,
+			offset = 80108,
+		},
+	},
+}
+end

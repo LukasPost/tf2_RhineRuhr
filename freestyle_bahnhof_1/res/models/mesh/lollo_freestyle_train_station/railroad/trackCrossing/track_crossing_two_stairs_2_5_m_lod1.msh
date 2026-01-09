@@ -1,0 +1,98 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 72,
+					offset = 580,
+				},
+				position = {
+					count = 72,
+					offset = 652,
+				},
+				tangent = {
+					count = 72,
+					offset = 508,
+				},
+				uv0 = {
+					count = 72,
+					offset = 724,
+				},
+			},
+			materials = {
+				"station/train/passenger/edge.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 72,
+					offset = 868,
+				},
+				position = {
+					count = 72,
+					offset = 940,
+				},
+				tangent = {
+					count = 72,
+					offset = 796,
+				},
+				uv0 = {
+					count = 72,
+					offset = 1012,
+				},
+			},
+			materials = {
+				"station/train/passenger/edge_high_priority.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 48,
+					offset = 1132,
+				},
+				position = {
+					count = 48,
+					offset = 1180,
+				},
+				tangent = {
+					count = 48,
+					offset = 1084,
+				},
+				uv0 = {
+					count = 48,
+					offset = 1228,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/platform/edge_low_priority.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 84,
+			numComp = 3,
+			offset = 96,
+		},
+		position = {
+			count = 144,
+			numComp = 3,
+			offset = 180,
+		},
+		tangent = {
+			count = 96,
+			numComp = 4,
+			offset = 0,
+		},
+		uv0 = {
+			count = 184,
+			numComp = 2,
+			offset = 324,
+		},
+	},
+}
+end

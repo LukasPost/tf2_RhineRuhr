@@ -1,0 +1,43 @@
+function data() return {
+animations = {		
+		opend1 = {
+			type = "KEYFRAME",
+			params = {
+				origin = {
+					0, 0, 0, 
+				},
+				keyframes = {
+					{
+						time = 0,
+						rot = { 0, 0, 0 },
+						transl = { 0, 0, 0 }
+					},  {
+						time = 800,
+						rot = { 0, 0, 0 },
+						transl = { 0, -0.10, 0 }
+					}, {
+						time = 2000,
+						rot = { 0, 0, 0 },
+						transl = { 0.70, -0.10, 0 }
+					}
+				}
+			}
+		},
+	},
+matConfigs = { { 0, }, },
+subMeshes = { {
+indices = {
+normal = { count = 312, offset = 3744, },
+position = { count = 312, offset = 4056, },
+tangent = { count = 312, offset = 4368, },
+uv0 = { count = 312, offset = 4680, },
+},
+materials = { "vehicle/train/eurobahn_flirt.mtl" },
+ }, },
+vertexAttr = {
+normal = { count = 936, numComp = 3, offset = 0, },
+position = { count = 936, numComp = 3, offset = 936, },
+tangent = { count = 1248, numComp = 4, offset = 1872, },
+uv0 = { count = 624, numComp = 2, offset = 3120, },
+},
+} end

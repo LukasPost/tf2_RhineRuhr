@@ -1,0 +1,63 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				jointWeights = {
+					count = 96,
+					offset = 684,
+				},
+				normal = {
+					count = 96,
+					offset = 396,
+				},
+				position = {
+					count = 96,
+					offset = 588,
+				},
+				tangent = {
+					count = 96,
+					offset = 492,
+				},
+				uv0 = {
+					count = 96,
+					offset = 780,
+				},
+			},
+			materials = {
+				"bridge/stone.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		jointWeights = {
+			count = 48,
+			numComp = 4,
+			offset = 236,
+		},
+		normal = {
+			count = 36,
+			numComp = 3,
+			offset = 0,
+		},
+		position = {
+			count = 120,
+			numComp = 3,
+			offset = 116,
+		},
+		tangent = {
+			count = 80,
+			numComp = 4,
+			offset = 36,
+		},
+		uv0 = {
+			count = 112,
+			numComp = 2,
+			offset = 284,
+		},
+	},
+}
+end

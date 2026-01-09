@@ -1,0 +1,115 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				jointWeights = {
+					count = 48,
+					offset = 612,
+				},
+				normal = {
+					count = 48,
+					offset = 564,
+				},
+				position = {
+					count = 48,
+					offset = 516,
+				},
+				tangent = {
+					count = 48,
+					offset = 708,
+				},
+				uv0 = {
+					count = 48,
+					offset = 660,
+				},
+			},
+			materials = {
+				"TOP.mtl", 
+			},
+		}, {
+			indices = {
+				jointWeights = {
+					count = 48,
+					offset = 852,
+				},
+				normal = {
+					count = 48,
+					offset = 804,
+				},
+				position = {
+					count = 48,
+					offset = 756,
+				},
+				tangent = {
+					count = 48,
+					offset = 948,
+				},
+				uv0 = {
+					count = 48,
+					offset = 900,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/bridge/pedestrian_cement/railing_rep_side_skin/TOP_LOW_PRIO.mtl", 
+			},
+		}, {
+			indices = {
+				jointWeights = {
+					count = 96,
+					offset = 1188,
+				},
+				normal = {
+					count = 96,
+					offset = 1092,
+				},
+				position = {
+					count = 96,
+					offset = 996,
+				},
+				tangent = {
+					count = 96,
+					offset = 1380,
+				},
+				uv0 = {
+					count = 96,
+					offset = 1284,
+				},
+			},
+			materials = {
+				"BOTTOM.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		jointWeights = {
+			count = 32,
+			numComp = 4,
+			offset = 228,
+		},
+		normal = {
+			count = 84,
+			numComp = 3,
+			offset = 144,
+		},
+		position = {
+			count = 144,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 64,
+			numComp = 4,
+			offset = 452,
+		},
+		uv0 = {
+			count = 192,
+			numComp = 2,
+			offset = 260,
+		},
+	},
+}
+end

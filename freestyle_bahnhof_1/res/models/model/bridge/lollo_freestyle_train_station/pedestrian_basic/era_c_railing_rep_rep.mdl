@@ -1,0 +1,6 @@
+function data()
+	local constants = require('lollo_freestyle_train_station.constants')
+	local pedestrianBridgeUtil = require('lollo_freestyle_train_station.pedestrianBridgeUtil')
+
+	return pedestrianBridgeUtil.getPedestrianBridge_model_rep_rep(constants.eras.era_c.prefix)
+end

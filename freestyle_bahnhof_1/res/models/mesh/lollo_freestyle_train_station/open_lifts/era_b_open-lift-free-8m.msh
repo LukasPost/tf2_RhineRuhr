@@ -1,0 +1,217 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 1308,
+					offset = 18480,
+				},
+				position = {
+					count = 1308,
+					offset = 19788,
+				},
+				tangent = {
+					count = 1308,
+					offset = 17172,
+				},
+				uv0 = {
+					count = 1308,
+					offset = 15864,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lollo_trainstation_wall_white.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 48,
+					offset = 21192,
+				},
+				position = {
+					count = 48,
+					offset = 21240,
+				},
+				tangent = {
+					count = 48,
+					offset = 21144,
+				},
+				uv0 = {
+					count = 48,
+					offset = 21096,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/open_lifts/doors.003.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 4488,
+					offset = 30264,
+				},
+				position = {
+					count = 4488,
+					offset = 34752,
+				},
+				tangent = {
+					count = 4488,
+					offset = 25776,
+				},
+				uv0 = {
+					count = 4488,
+					offset = 21288,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/roof.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 96,
+					offset = 39432,
+				},
+				position = {
+					count = 96,
+					offset = 39528,
+				},
+				tangent = {
+					count = 96,
+					offset = 39336,
+				},
+				uv0 = {
+					count = 96,
+					offset = 39240,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/open_lifts/hole.002.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 48,
+					offset = 39720,
+				},
+				position = {
+					count = 48,
+					offset = 39768,
+				},
+				tangent = {
+					count = 48,
+					offset = 39672,
+				},
+				uv0 = {
+					count = 48,
+					offset = 39624,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/open_lifts/doors-solid.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 48,
+					offset = 39912,
+				},
+				position = {
+					count = 48,
+					offset = 39960,
+				},
+				tangent = {
+					count = 48,
+					offset = 39864,
+				},
+				uv0 = {
+					count = 48,
+					offset = 39816,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/open_lifts/lift-doors.002.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 1536,
+					offset = 43080,
+				},
+				position = {
+					count = 1536,
+					offset = 44616,
+				},
+				tangent = {
+					count = 1536,
+					offset = 41544,
+				},
+				uv0 = {
+					count = 1536,
+					offset = 40008,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/open_lifts/glass.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 2160,
+					offset = 50472,
+				},
+				position = {
+					count = 2160,
+					offset = 52632,
+				},
+				tangent = {
+					count = 2160,
+					offset = 48312,
+				},
+				uv0 = {
+					count = 2160,
+					offset = 46152,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/open_lifts/iron.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 1152,
+			numComp = 3,
+			offset = 9096,
+		},
+		position = {
+			count = 5616,
+			numComp = 3,
+			offset = 10248,
+		},
+		tangent = {
+			count = 3440,
+			numComp = 4,
+			offset = 5656,
+		},
+		uv0 = {
+			count = 5656,
+			numComp = 2,
+			offset = 0,
+		},
+	},
+}
+end

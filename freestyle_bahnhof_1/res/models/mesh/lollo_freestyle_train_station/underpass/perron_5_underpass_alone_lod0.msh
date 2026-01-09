@@ -1,0 +1,125 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 2208,
+					offset = 17136,
+				},
+				position = {
+					count = 2208,
+					offset = 14928,
+				},
+				tangent = {
+					count = 2208,
+					offset = 21552,
+				},
+				uv0 = {
+					count = 2208,
+					offset = 19344,
+				},
+			},
+			materials = {
+				"station/train/passenger/edge.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 4032,
+					offset = 27792,
+				},
+				position = {
+					count = 4032,
+					offset = 23760,
+				},
+				tangent = {
+					count = 4032,
+					offset = 35856,
+				},
+				uv0 = {
+					count = 4032,
+					offset = 31824,
+				},
+			},
+			materials = {
+				"station/train/passenger/floor.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 1056,
+					offset = 40944,
+				},
+				position = {
+					count = 1056,
+					offset = 39888,
+				},
+				tangent = {
+					count = 1056,
+					offset = 43056,
+				},
+				uv0 = {
+					count = 1056,
+					offset = 42000,
+				},
+			},
+			materials = {
+				"station/train/passenger/wall.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 2676,
+					offset = 46788,
+				},
+				position = {
+					count = 2676,
+					offset = 44112,
+				},
+				tangent = {
+					count = 2676,
+					offset = 52140,
+				},
+				uv0 = {
+					count = 2676,
+					offset = 49464,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railing.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 624,
+			numComp = 3,
+			offset = 7224,
+		},
+		position = {
+			count = 7224,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 2192,
+			numComp = 4,
+			offset = 12736,
+		},
+		uv0 = {
+			count = 4888,
+			numComp = 2,
+			offset = 7848,
+		},
+	},
+}
+end

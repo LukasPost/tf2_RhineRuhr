@@ -1,0 +1,40 @@
+function data()
+return {
+	animations = {
+		
+	},
+	children = {
+		{
+			id = "vehicle/train/eurobahn_flirt/eurobahn_flirt_bogi_mid.msh",
+			transf = {
+				1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 
+			},
+			type = "MESH",
+			
+		}, {
+			id = "vehicle/train/tgv/tgv_lod_0_w1.msh",
+			transf = {
+				1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.3981000185013, 0, 0.52439999580383, 1, 
+			},
+			type = "MESH",
+			
+		}, {
+			id = "vehicle/train/tgv/tgv_lod_0_w1.msh",
+			transf = {
+				1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.3981000185013, 0, 0.52439999580383, 1, 
+			},
+			type = "MESH",
+			
+		}, 
+	},
+	events = {
+		
+	},
+	matConfigs = {
+		{
+			0, 0, 0, 
+		}, 
+	},
+	
+}
+end

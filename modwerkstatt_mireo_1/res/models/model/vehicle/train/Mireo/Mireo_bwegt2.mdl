@@ -1,0 +1,1313 @@
+function data()
+return {
+	boundingInfo = {
+		bbMax = { 15.2842, 1.4189987182617, 4.2012348175049, },
+		bbMin = { -9.8252, -1.4214104413986, -0.054852455854416, },
+	},
+	collider = {
+		params = { },
+		transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+		type = "MESH",
+	},
+	lods = {
+		{
+			node = {
+				children = {
+                    {
+				        materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", },
+				        mesh = "vehicle/train/Mireo/rumpf_1t_kl2_lod0.msh",
+				        name = "rumpf",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			        },
+			        {
+			            children = {
+			                {
+				                materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", },
+				                mesh = "vehicle/train/Mireo/DG_lod0.msh",
+				                name = "DG",
+				                transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			                },
+			                {
+                                materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", },
+				                mesh = "vehicle/train/Mireo/rad_lod0.msh",
+				                name = "rad",
+				                transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.16593, 0, 0.354988, 1, },
+			                },
+			                {
+                                materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", },
+				                mesh = "vehicle/train/Mireo/rad_lod0.msh",
+				                name = "rad",
+				                transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.16593, 0, 0.354988, 1, },
+			                },
+                        },
+                        name = "bogie",
+		                transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 9.82433, 0, 0, 1, },
+                    },
+			        {
+				        materials = { "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/glas_lod0.msh",
+				        name = "glas",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			        },
+			        {
+				        materials = { "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/glas_licht_lod0.msh",
+				        name = "glas_licht",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			        },
+			        {
+				        materials = { "vehicle/train/Mireo/innen_bwegt2.mtl", },
+				        mesh = "vehicle/train/Mireo/innen2_lod0.msh",
+				        name = "innen",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			        },
+			        {
+				        animations = {
+		                    open_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tritt_open.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tritt_close.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    open_doors_left = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tritt_open.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_doors_left = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tritt_close.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+	                    },
+	                    materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", },
+				        mesh = "vehicle/train/Mireo/tritt_lod0.msh",
+				        name = "tuer1_l",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.3901, 1.086, 0.40916, 1, },
+			        },
+			        {
+				        animations = {
+		                    open_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tritt_open.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tritt_close.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    open_doors_right = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tritt_open.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_doors_right = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tritt_close.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+	                    },
+	                    materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", },
+				        mesh = "vehicle/train/Mireo/tritt_lod0.msh",
+				        name = "tuer1_l",
+				        transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 4.3901, -1.086, 0.40916, 1, },
+			        },
+			        {
+				        animations = {
+		                    open_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_all_doors = {
+                                forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    open_doors_left = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_doors_left = {
+			                    forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+	                    },
+	                    materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/tuer1l_lod0.msh",
+				        name = "tuer1_l",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.3898735046387, 1.2505391836166, 0.46137011051178, 1, },
+			        },
+			        {
+				        animations = {
+		                    open_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_all_doors = {
+                                forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    open_doors_right = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_doors_right = {
+			                    forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+	                    },
+	                    materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/tuer1r_lod0.msh",
+				        name = "tuer1_r",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.3898735046387, -1.2505391836166, 0.46137011051178, 1, },
+			        },
+			        {
+				        animations = {
+		                    open_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_all_doors = {
+                                forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    open_doors_left = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_doors_left = {
+			                    forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+	                    },
+	                    materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/tuer2l_lod0.msh",
+				        name = "tuer2_l",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.3898735046387, 1.2505391836166, 0.46137011051178, 1, },
+			        },
+			        {
+				        animations = {
+		                    open_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_all_doors = {
+                                forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    open_doors_right = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_doors_right = {
+			                    forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+	                    },
+	                    materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/tuer2r_lod0.msh",
+				        name = "tuer2_r",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.3898735046387, -1.2505391836166, 0.46137011051178, 1, },
+			        },
+                    {
+						materials = { "vehicle/train/emissive/train_all_lights.mtl", },
+						mesh = "vehicle/train/Mireo/licht_weiss_lod0.msh",
+						name = "rumpf",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+                    {
+						materials = { "vehicle/train/emissive/train_all_lights.mtl", },
+						mesh = "vehicle/train/Mireo/licht_rot_lod0.msh",
+						name = "rumpf",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+		        },
+		        name = "RootNode",
+		        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 0,
+			visibleTo = 100,
+		},
+        {
+			node = {
+				children = {
+                    {
+				        materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", },
+				        mesh = "vehicle/train/Mireo/rumpf_1t_lod1.msh",
+				        name = "rumpf",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			        },
+			        {
+			            children = {
+			                {
+				                materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", },
+				                mesh = "vehicle/waggon/Mireo/jakobs_lod1.msh",
+				                name = "DG",
+				                transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			                },
+			                {
+                                materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", },
+				                mesh = "vehicle/train/Mireo/rad_lod1.msh",
+				                name = "rad",
+				                transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.16593, 0, 0.354988, 1, },
+			                },
+			                {
+                                materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", },
+				                mesh = "vehicle/train/Mireo/rad_lod1.msh",
+				                name = "rad",
+				                transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.16593, 0, 0.354988, 1, },
+			                },
+                        },
+                        name = "bogie",
+		                transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 9.82433, 0, 0, 1, },
+                    },
+			        {
+				        materials = { "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/glas_lod0.msh",
+				        name = "glas",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			        },
+			        {
+				        materials = { "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/glas_licht_lod0.msh",
+				        name = "glas_licht",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			        },
+			        {
+				        materials = { "vehicle/train/Mireo/innen_bwegt2.mtl", },
+				        mesh = "vehicle/train/Mireo/innen2_lod1.msh",
+				        name = "innen",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			        },
+			        {
+				        animations = {
+		                    open_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_all_doors = {
+                                forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    open_doors_left = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_doors_left = {
+			                    forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+	                    },
+	                    materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/tuer1l_lod1.msh",
+				        name = "tuer1_l",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.3898735046387, 1.2505391836166, 0.46137011051178, 1, },
+			        },
+			        {
+				        animations = {
+		                    open_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_all_doors = {
+                                forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    open_doors_right = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_doors_right = {
+			                    forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+	                    },
+	                    materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/tuer1r_lod1.msh",
+				        name = "tuer1_r",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.3898735046387, -1.2505391836166, 0.46137011051178, 1, },
+			        },
+			        {
+				        animations = {
+		                    open_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_all_doors = {
+                                forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    open_doors_left = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_doors_left = {
+			                    forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+	                    },
+	                    materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/tuer2l_lod1.msh",
+				        name = "tuer2_l",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.3898735046387, 1.2505391836166, 0.46137011051178, 1, },
+			        },
+			        {
+				        animations = {
+		                    open_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_all_doors = {
+                                forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    open_doors_right = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_doors_right = {
+			                    forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+	                    },
+	                    materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/tuer2r_lod1.msh",
+				        name = "tuer2_r",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.3898735046387, -1.2505391836166, 0.46137011051178, 1, },
+			        },
+                    {
+						materials = { "vehicle/train/emissive/train_all_lights.mtl", },
+						mesh = "vehicle/train/Mireo/licht_weiss_lod0.msh",
+						name = "rumpf",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+                    {
+						materials = { "vehicle/train/emissive/train_all_lights.mtl", },
+						mesh = "vehicle/train/Mireo/licht_rot_lod0.msh",
+						name = "rumpf",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+		        },
+		        name = "RootNode",
+		        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 100,
+			visibleTo = 500,
+		},
+        {
+			node = {
+				children = {
+                    {
+				        materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", },
+				        mesh = "vehicle/train/Mireo/rumpf_1t_lod2.msh",
+				        name = "rumpf",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			        },
+			        {
+			            children = {
+			                {
+				                materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", },
+				                mesh = "vehicle/waggon/Mireo/jakobs_lod2.msh",
+				                name = "DG",
+				                transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			                },
+			                {
+                                materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", },
+				                mesh = "vehicle/train/Mireo/rad_lod2.msh",
+				                name = "rad",
+				                transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.16593, 0, 0.354988, 1, },
+			                },
+			                {
+                                materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", },
+				                mesh = "vehicle/train/Mireo/rad_lod2.msh",
+				                name = "rad",
+				                transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.16593, 0, 0.354988, 1, },
+			                },
+                        },
+                        name = "bogie",
+		                transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 9.82433, 0, 0, 1, },
+                    },
+			        {
+				        materials = { "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/glas_lod0.msh",
+				        name = "glas",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			        },
+			        {
+				        materials = { "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/glas_licht_lod0.msh",
+				        name = "glas_licht",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			        },
+			        {
+				        materials = { "vehicle/train/Mireo/innen_bwegt2.mtl", },
+				        mesh = "vehicle/train/Mireo/innen2_lod2.msh",
+				        name = "innen",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			        },
+			        {
+				        animations = {
+		                    open_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_all_doors = {
+                                forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    open_doors_left = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_doors_left = {
+			                    forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+	                    },
+	                    materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/tuer1l_lod2.msh",
+				        name = "tuer1_l",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.3898735046387, 1.2505391836166, 0.46137011051178, 1, },
+			        },
+			        {
+				        animations = {
+		                    open_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_all_doors = {
+                                forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    open_doors_right = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_doors_right = {
+			                    forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer1r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+	                    },
+	                    materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/tuer1r_lod2.msh",
+				        name = "tuer1_r",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.3898735046387, -1.2505391836166, 0.46137011051178, 1, },
+			        },
+			        {
+				        animations = {
+		                    open_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_all_doors = {
+                                forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    open_doors_left = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_doors_left = {
+			                    forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2l.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+	                    },
+	                    materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/tuer2l_lod2.msh",
+				        name = "tuer2_l",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.3898735046387, 1.2505391836166, 0.46137011051178, 1, },
+			        },
+			        {
+				        animations = {
+		                    open_all_doors = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_all_doors = {
+                                forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    open_doors_right = {
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+		                    close_doors_right = {
+			                    forward = false,
+			                    params = {
+				                    id = "vehicle/train/Mireo/tuer2r.ani",
+			                    },
+			                    type = "FILE_REF",
+		                    },
+	                    },
+	                    materials = { "vehicle/train/Mireo/rumpf_bwegt2.mtl", "vehicle/train/Mireo/glas_bwegt.mtl", },
+				        mesh = "vehicle/train/Mireo/tuer2r_lod2.msh",
+				        name = "tuer2_r",
+				        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.3898735046387, -1.2505391836166, 0.46137011051178, 1, },
+			        },
+		        },
+		        name = "RootNode",
+		        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 500,
+			visibleTo = 1700,
+		},
+	},
+	metadata = {
+		emission = {
+			idleEmission = -1,
+			powerEmission = -1,
+			speedEmission = -1,
+		},
+		availability = {
+			yearFrom = 2020,
+			yearTo = 0,
+		},
+		cost = {
+			price = -1,
+		},
+		description = {
+            name = _("Mireo_kopf2_name"),
+        },
+		maintenance = {
+			lifespan = 36525,
+			runningCosts = -1,
+		},
+        labelList = {
+			labels = {
+				{
+					alignment = "CENTER",
+					childId = "RootNode",
+					color = { 0.914, 0.634, 0.249, },
+					filter = "NONE",
+					fitting = "SCALE",
+					renderMode = "EMISSIVE",
+					size = { 1.7, 0.2, },
+					transf = { 0, 1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 13.7, -0.85 , 3.45, 1, },
+					type = "LINE_NAME",
+					verticalAlignment = "CENTER",
+				},
+				{
+					alignment = "CENTER",
+					childId = "RootNode",
+					color = { 0.914, 0.634, 0.249, },
+					filter = "NONE",
+					fitting = "SCALE",
+					renderMode = "EMISSIVE",
+					size = { 1.35, 0.23, },
+					transf = { -1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0.5, 1.39, 2.11, 1, },
+					type = "LINE_NAME",
+					verticalAlignment = "CENTER",
+				},
+				{
+					alignment = "CENTER",
+					childId = "RootNode",
+					color = { 0.914, 0.634, 0.249, },
+					filter = "NONE",
+					fitting = "SCALE",
+					renderMode = "EMISSIVE",
+					size = { 1.35, 0.23, },
+					transf = { 1, 0, 0, 0, 0, 0, 1, 0, 0, -1, 0, 0, -0.81, -1.39, 2.11, 1, },
+					type = "LINE_NAME",
+					verticalAlignment = "CENTER",
+				},
+			},
+		},
+		railVehicle = {
+			configs = {
+				{
+                    axles = { "vehicle/train/Mireo/rad_lod0.msh", },
+                    frontForwardParts = { 15, },
+                    backForwardParts = { },
+                    frontBackwardParts = {  },
+                    backBackwardParts = { 16, },
+                    innerForwardParts = { },
+                    innerBackwardParts = { },
+					fakeBogies = {
+						{
+							group = 0,
+							offset = -10.067,
+							position = -5.03,
+						},
+					},
+            	},
+                {
+                    axles = { "vehicle/train/Mireo/rad_lod1.msh", },
+                    frontForwardParts = { 13, },
+                    backForwardParts = { },
+                    frontBackwardParts = {  },
+                    backBackwardParts = { 14, },
+                    innerForwardParts = { },
+                    innerBackwardParts = { },
+					fakeBogies = {
+						{
+							group = 0,
+							offset = -10.067,
+							position = -5.03,
+						},
+					},
+            	},
+                {
+                    axles = { "vehicle/train/Mireo/rad_lod2.msh", },
+                    frontForwardParts = { },
+                    backForwardParts = { },
+                    frontBackwardParts = { },
+                    backBackwardParts = { },
+                    innerForwardParts = { },
+                    innerBackwardParts = { },
+					fakeBogies = {
+						{
+							group = 0,
+							offset = -10.067,
+							position = -5.03,
+						},
+					},
+            	},
+			},
+			engines = {
+                {
+					power = 1300.0,
+					tractiveEffort = 125,
+					type = "ELECTRIC",
+				},
+			},
+			soundSet = {
+				name = "Mireo_antrieb",
+			},
+			topSpeed = 44.44444444,
+			weight = 45.0,
+		},
+		seatProvider = {
+			crewModels = {"characters/era_c_driver_rail.mdl" },
+			drivingLicense = "RAIL",
+			seats = {
+				{
+					animation = "driving_upright",
+					crew = true,
+					forward = true,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 13.45, 0, 1.3, 1, },
+				},
+                -- passenger
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 11.45, -1.05, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 11.45, -0.55, 1.1, 1, },
+				},
+				--
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, -0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 11.45, 1.05, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 11.45, 0.55, 1.1, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 10.6, -1.05, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 10.6, -0.55, 1.1, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, -0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 10.6, 1.05, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 10.6, 0.55, 1.1, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 9.65, -1.05, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 9.65, -0.55, 1.1, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, -0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 9.65, 1.05, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 9.65, 0.55, 1.1, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 8.7, -1.05, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 8.7, -0.55, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 7.75, -1.05, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 7.75, -0.55, 1.1, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, -0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 8.7, 1.05, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 8.7, 0.55, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, -0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 7.75, 1.05, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 7.75, 0.55, 1.1, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 6.8, -1.05, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 6.8, -0.55, 1.1, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, -0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 6.8, 1.05, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 6.8, 0.55, 1.1, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, -0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 5.85, 1.05, 1.1, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 5.85, 0.55, 1.1, 1, },
+				},
+				--- Einstiegstür ---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0.5, -1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0.5, -0.55, 0.75, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, -0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0.5, 1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0.5, 0.55, 0.75, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -0.3, -1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -0.3, -0.55, 0.75, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, -0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -0.3, 1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -0.3, 0.55, 0.75, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -1.1, -1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -1.1, -0.55, 0.75, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, -0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -1.1, 1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -1.1, 0.55, 0.75, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -1.95, -1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -1.95, -0.55, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.95, -1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.95, -0.55, 0.75, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, -0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -1.95, 1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -1.95, 0.55, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, -0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.95, 1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.95, 0.55, 0.75, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -3.75, -1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -3.75, -0.55, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4.8, -1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4.8, -0.55, 0.75, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, -0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -3.75, 1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -3.75, 0.55, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, -0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4.8, 1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4.8, 0.55, 0.75, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.55, -1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.55, -0.55, 0.75, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, -0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.55, 1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.55, 0.55, 0.75, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -6.3, -1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -6.3, -0.55, 0.75, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, -0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -6.3, 1.05, 0.75, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -6.3, 0.55, 0.75, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -7.3, -1.05, 1.0, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -7.3, -0.55, 1.0, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -8.2, -1.05, 1.0, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -8.2, -0.55, 1.0, 1.0, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, -0.174, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -7.3, 1.05, 1.0, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -7.3, 0.55, 1.0, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, -0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -8.2, 1.05, 1.0, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -8.2, 0.55, 1.0, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -9, -1.05, 1.0, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -9, -0.55, 1.0, 1, },
+				},
+				---
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, -0.174, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -9, 1.05, 1.0, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					group = 1,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -9, 0.55, 1.0, 1, },
+				},
+			},
+		},
+		transportVehicle = {
+			carrier = "RAIL",
+			compartments = {
+				{
+					{
+					    { capacity = 74, type = "PASSENGERS", }
+                    },
+				},
+			},
+			loadSpeed = 2,
+			multipleUnitOnly = true,
+			reversible = true,
+		},
+	},
+	version = 1,
+}
+end

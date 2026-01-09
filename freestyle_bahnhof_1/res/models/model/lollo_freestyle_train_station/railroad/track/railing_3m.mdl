@@ -1,0 +1,31 @@
+function data()
+    return {
+        boundingInfo = {
+            bbMax = { 0.02, 1.4, 2.1, },
+            bbMin = { -0.02, -1.4, 1.1, },
+        },
+        collider = {
+            params = {
+                halfExtents = { 0.02, 1.4, 0.58800649642944, },
+            },
+            transf = { 1, 0, 0, 0,  0, 1, 0, 0,  0, 0, 1, 0,  0, 0, 1, 1, },
+            type = "BOX",
+        },
+        lods = {
+            {
+                node = {
+                    materials = { "station/air/asset/asset_tf2/asset_transparent.mtl", },
+                    mesh = "station/air/asset/handrail_3m/handrail_3m_lod0.msh",
+                    name = "handrail_3m",
+                    -- transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+                    transf = { 0, 1, 0, 0,  -1, 0, 0, 0,  0, 0, 1, 0,  0, 0, 1, 1, },
+                },
+                static = false,
+                visibleFrom = 0,
+                visibleTo = 400,
+            },
+        },
+        metadata = { },
+        version = 1,
+    }
+end

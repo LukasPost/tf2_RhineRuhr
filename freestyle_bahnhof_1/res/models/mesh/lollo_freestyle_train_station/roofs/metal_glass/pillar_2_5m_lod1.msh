@@ -1,0 +1,54 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 1032,
+					offset = 6256,
+				},
+				position = {
+					count = 1032,
+					offset = 7288,
+				},
+				tangent = {
+					count = 1032,
+					offset = 4192,
+				},
+				uv0 = {
+					count = 1032,
+					offset = 5224,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/subway/Material.004.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 576,
+			numComp = 3,
+			offset = 3040,
+		},
+		position = {
+			count = 576,
+			numComp = 3,
+			offset = 3616,
+		},
+		tangent = {
+			count = 2240,
+			numComp = 4,
+			offset = 0,
+		},
+		uv0 = {
+			count = 800,
+			numComp = 2,
+			offset = 2240,
+		},
+	},
+}
+end

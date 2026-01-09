@@ -1,0 +1,76 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 240,
+					offset = 1448,
+				},
+				position = {
+					count = 240,
+					offset = 1208,
+				},
+				tangent = {
+					count = 240,
+					offset = 1688,
+				},
+				uv0 = {
+					count = 240,
+					offset = 968,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/roofs/concrete.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 144,
+					offset = 2216,
+				},
+				position = {
+					count = 144,
+					offset = 2072,
+				},
+				tangent = {
+					count = 144,
+					offset = 2360,
+				},
+				uv0 = {
+					count = 144,
+					offset = 1928,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/roofs/concrete/low_prio.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 120,
+			numComp = 3,
+			offset = 752,
+		},
+		position = {
+			count = 240,
+			numComp = 3,
+			offset = 512,
+		},
+		tangent = {
+			count = 96,
+			numComp = 4,
+			offset = 872,
+		},
+		uv0 = {
+			count = 512,
+			numComp = 2,
+			offset = 0,
+		},
+	},
+}
+end

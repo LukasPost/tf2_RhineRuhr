@@ -1,0 +1,56 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, }, 
+		{ 1, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 5184,
+					offset = 20024,
+				},
+				position = {
+					count = 5184,
+					offset = 9656,
+				},
+				tangent = {
+					count = 5184,
+					offset = 25208,
+				},
+				uv0 = {
+					count = 5184,
+					offset = 14840,
+				},
+			},
+			materials = {
+				"vehicle/train/br247_vectron_de_infraleuna.mtl",
+				"vehicle/train/br247_vectron_de_db.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 912,
+			numComp = 3,
+			offset = 4920,
+		},
+		position = {
+			count = 3264,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 3824,
+			numComp = 4,
+			offset = 5832,
+		},
+		uv0 = {
+			count = 1656,
+			numComp = 2,
+			offset = 3264,
+		},
+	},
+}
+end

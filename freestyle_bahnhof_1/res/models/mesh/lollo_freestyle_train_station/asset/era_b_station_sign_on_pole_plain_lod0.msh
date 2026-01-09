@@ -1,0 +1,76 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 336,
+					offset = 4232,
+				},
+				position = {
+					count = 336,
+					offset = 4568,
+				},
+				tangent = {
+					count = 336,
+					offset = 4904,
+				},
+				uv0 = {
+					count = 336,
+					offset = 5240,
+				},
+			},
+			materials = {
+				"station/road/streetstation/assets.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 1224,
+					offset = 5576,
+				},
+				position = {
+					count = 1224,
+					offset = 6800,
+				},
+				tangent = {
+					count = 1224,
+					offset = 8024,
+				},
+				uv0 = {
+					count = 1224,
+					offset = 9248,
+				},
+			},
+			materials = {
+				"station/train/passenger/two.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 792,
+			numComp = 3,
+			offset = 0,
+		},
+		position = {
+			count = 864,
+			numComp = 3,
+			offset = 792,
+		},
+		tangent = {
+			count = 1760,
+			numComp = 4,
+			offset = 1656,
+		},
+		uv0 = {
+			count = 816,
+			numComp = 2,
+			offset = 3416,
+		},
+	},
+}
+end

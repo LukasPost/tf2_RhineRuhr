@@ -1,0 +1,286 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 48,
+					offset = 1364,
+				},
+				position = {
+					count = 48,
+					offset = 1412,
+				},
+				tangent = {
+					count = 48,
+					offset = 1460,
+				},
+				uv0 = {
+					count = 48,
+					offset = 1508,
+				},
+			},
+			materials = {
+				"station/train/passenger/tiles.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 48,
+					offset = 1556,
+				},
+				position = {
+					count = 48,
+					offset = 1604,
+				},
+				tangent = {
+					count = 48,
+					offset = 1652,
+				},
+				uv0 = {
+					count = 48,
+					offset = 1700,
+				},
+			},
+			materials = {
+				"station/train/passenger/tiles_high_priority.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 1748,
+				},
+				position = {
+					count = 24,
+					offset = 1772,
+				},
+				tangent = {
+					count = 24,
+					offset = 1796,
+				},
+				uv0 = {
+					count = 24,
+					offset = 1820,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/platform/outer_tiles.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 1844,
+				},
+				position = {
+					count = 24,
+					offset = 1868,
+				},
+				tangent = {
+					count = 24,
+					offset = 1892,
+				},
+				uv0 = {
+					count = 24,
+					offset = 1916,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/platform/outer_tiles_high_priority.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 96,
+					offset = 1940,
+				},
+				position = {
+					count = 96,
+					offset = 2036,
+				},
+				tangent = {
+					count = 96,
+					offset = 2132,
+				},
+				uv0 = {
+					count = 96,
+					offset = 2228,
+				},
+			},
+			materials = {
+				"station/train/passenger/edge.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 96,
+					offset = 2324,
+				},
+				position = {
+					count = 96,
+					offset = 2420,
+				},
+				tangent = {
+					count = 96,
+					offset = 2516,
+				},
+				uv0 = {
+					count = 96,
+					offset = 2612,
+				},
+			},
+			materials = {
+				"station/train/passenger/edge_high_priority.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 96,
+					offset = 2708,
+				},
+				position = {
+					count = 96,
+					offset = 2804,
+				},
+				tangent = {
+					count = 96,
+					offset = 2900,
+				},
+				uv0 = {
+					count = 96,
+					offset = 2996,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/platform/edge_low_priority.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 3092,
+				},
+				position = {
+					count = 24,
+					offset = 3116,
+				},
+				tangent = {
+					count = 24,
+					offset = 3140,
+				},
+				uv0 = {
+					count = 24,
+					offset = 3164,
+				},
+			},
+			materials = {
+				"station/road/railroad/track/stripes.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 3188,
+				},
+				position = {
+					count = 24,
+					offset = 3212,
+				},
+				tangent = {
+					count = 24,
+					offset = 3236,
+				},
+				uv0 = {
+					count = 24,
+					offset = 3260,
+				},
+			},
+			materials = {
+				"station/road/railroad/track/stripes_high_priority.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 3284,
+				},
+				position = {
+					count = 24,
+					offset = 3308,
+				},
+				tangent = {
+					count = 24,
+					offset = 3332,
+				},
+				uv0 = {
+					count = 24,
+					offset = 3356,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/platform/outer_stripes.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 3380,
+				},
+				position = {
+					count = 24,
+					offset = 3404,
+				},
+				tangent = {
+					count = 24,
+					offset = 3428,
+				},
+				uv0 = {
+					count = 24,
+					offset = 3452,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/platform/outer_stripes_high_priority.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 168,
+			numComp = 3,
+			offset = 0,
+		},
+		position = {
+			count = 444,
+			numComp = 3,
+			offset = 168,
+		},
+		tangent = {
+			count = 176,
+			numComp = 4,
+			offset = 612,
+		},
+		uv0 = {
+			count = 576,
+			numComp = 2,
+			offset = 788,
+		},
+	},
+}
+end

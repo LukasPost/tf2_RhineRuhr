@@ -1,0 +1,125 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 168,
+					offset = 5660,
+				},
+				position = {
+					count = 168,
+					offset = 5492,
+				},
+				tangent = {
+					count = 168,
+					offset = 5828,
+				},
+				uv0 = {
+					count = 168,
+					offset = 5324,
+				},
+			},
+			materials = {
+				"station/train/passenger/roof.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 1512,
+					offset = 9020,
+				},
+				position = {
+					count = 1512,
+					offset = 7508,
+				},
+				tangent = {
+					count = 1512,
+					offset = 10532,
+				},
+				uv0 = {
+					count = 1512,
+					offset = 5996,
+				},
+			},
+			materials = {
+				"station/train/passenger/walls.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 288,
+					offset = 12620,
+				},
+				position = {
+					count = 288,
+					offset = 12332,
+				},
+				tangent = {
+					count = 288,
+					offset = 12908,
+				},
+				uv0 = {
+					count = 288,
+					offset = 12044,
+				},
+			},
+			materials = {
+				"station/train/passenger/iron_deco.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 48,
+					offset = 13292,
+				},
+				position = {
+					count = 48,
+					offset = 13244,
+				},
+				tangent = {
+					count = 48,
+					offset = 13340,
+				},
+				uv0 = {
+					count = 48,
+					offset = 13196,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/underpass/glass_deco.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 780,
+			numComp = 3,
+			offset = 3296,
+		},
+		position = {
+			count = 1560,
+			numComp = 3,
+			offset = 1736,
+		},
+		tangent = {
+			count = 1248,
+			numComp = 4,
+			offset = 4076,
+		},
+		uv0 = {
+			count = 1736,
+			numComp = 2,
+			offset = 0,
+		},
+	},
+}
+end

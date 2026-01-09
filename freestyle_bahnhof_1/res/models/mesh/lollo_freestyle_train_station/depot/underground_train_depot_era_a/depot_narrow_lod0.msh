@@ -1,0 +1,125 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 288,
+					offset = 55080,
+				},
+				position = {
+					count = 288,
+					offset = 54792,
+				},
+				tangent = {
+					count = 288,
+					offset = 55368,
+				},
+				uv0 = {
+					count = 288,
+					offset = 54504,
+				},
+			},
+			materials = {
+				"TWO.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 1320,
+					offset = 58296,
+				},
+				position = {
+					count = 1320,
+					offset = 56976,
+				},
+				tangent = {
+					count = 1320,
+					offset = 59616,
+				},
+				uv0 = {
+					count = 1320,
+					offset = 55656,
+				},
+			},
+			materials = {
+				"FOUR.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 34320,
+					offset = 129576,
+				},
+				position = {
+					count = 34320,
+					offset = 95256,
+				},
+				tangent = {
+					count = 34320,
+					offset = 163896,
+				},
+				uv0 = {
+					count = 34320,
+					offset = 60936,
+				},
+			},
+			materials = {
+				"NINE.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 72,
+					offset = 198360,
+				},
+				position = {
+					count = 72,
+					offset = 198288,
+				},
+				tangent = {
+					count = 72,
+					offset = 198432,
+				},
+				uv0 = {
+					count = 72,
+					offset = 198216,
+				},
+			},
+			materials = {
+				"ELEVEN.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 408,
+			numComp = 3,
+			offset = 53536,
+		},
+		position = {
+			count = 35184,
+			numComp = 3,
+			offset = 18352,
+		},
+		tangent = {
+			count = 560,
+			numComp = 4,
+			offset = 53944,
+		},
+		uv0 = {
+			count = 18352,
+			numComp = 2,
+			offset = 0,
+		},
+	},
+}
+end

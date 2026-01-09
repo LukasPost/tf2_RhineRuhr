@@ -1,0 +1,146 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				jointWeights = {
+					count = 48,
+					offset = 1444,
+				},
+				normal = {
+					count = 48,
+					offset = 1396,
+				},
+				position = {
+					count = 48,
+					offset = 1348,
+				},
+				tangent = {
+					count = 48,
+					offset = 1540,
+				},
+				uv0 = {
+					count = 48,
+					offset = 1492,
+				},
+			},
+			materials = {
+				"TOP.mtl", 
+			},
+		},
+		{
+			indices = {
+				jointWeights = {
+					count = 48,
+					offset = 1684,
+				},
+				normal = {
+					count = 48,
+					offset = 1636,
+				},
+				position = {
+					count = 48,
+					offset = 1588,
+				},
+				tangent = {
+					count = 48,
+					offset = 1780,
+				},
+				uv0 = {
+					count = 48,
+					offset = 1732,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/bridge/pedestrian_cement/railing_rep_side_skin/TOP_LOW_PRIO.mtl", 
+			},
+		},
+		{
+			indices = {
+				jointWeights = {
+					count = 624,
+					offset = 3076,
+				},
+				normal = {
+					count = 624,
+					offset = 2452,
+				},
+				position = {
+					count = 624,
+					offset = 1828,
+				},
+				tangent = {
+					count = 624,
+					offset = 4324,
+				},
+				uv0 = {
+					count = 624,
+					offset = 3700,
+				},
+			},
+			materials = {
+				"IRON.mtl", 
+			},
+		},
+		{
+			indices = {
+				jointWeights = {
+					count = 96,
+					offset = 5140,
+				},
+				normal = {
+					count = 96,
+					offset = 5044,
+				},
+				position = {
+					count = 96,
+					offset = 4948,
+				},
+				tangent = {
+					count = 96,
+					offset = 5332,
+				},
+				uv0 = {
+					count = 96,
+					offset = 5236,
+				},
+			},
+			materials = {
+				"BOTTOM.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		jointWeights = {
+			count = 32,
+			numComp = 4,
+			offset = 708,
+		},
+		normal = {
+			count = 84,
+			numComp = 3,
+			offset = 624,
+		},
+		position = {
+			count = 624,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 64,
+			numComp = 4,
+			offset = 1284,
+		},
+		uv0 = {
+			count = 544,
+			numComp = 2,
+			offset = 740,
+		},
+	},
+}
+end

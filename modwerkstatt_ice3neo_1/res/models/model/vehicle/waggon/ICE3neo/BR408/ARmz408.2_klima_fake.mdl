@@ -1,0 +1,884 @@
+function data()
+return {
+	boundingInfo = {
+		bbMax = { 12.39, 1.45884, 4.26582, },
+		bbMin = { -12.39, -1.45884, -0.05485, },
+	},
+	collider = {
+		params = { },
+		transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+		type = "MESH",
+	},
+	lods = {
+		{
+			node = {
+				children = {
+					{
+                        _meshID = 1,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", },
+					    mesh = "vehicle/waggon/ICE3neo/ARmz407.2/rumpf_lod0.msh",
+                        name = "rumpf",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+					    animations = {
+                            open_doors_left = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_left = {
+								forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_l.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 2,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl",	},
+                        mesh = "vehicle/waggon/ICE3neo/tritt_1l_lod0.msh",
+                        name = "tritt_1L",
+					    transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -11.2921, -1.3095710277557, 0.56370633840561, 1, },
+				    },
+				    {
+					    animations = {
+                            open_doors_left = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_left = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 3,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+                        mesh = "vehicle/waggon/ICE3neo/tuer_1l_lod0.msh",
+                        name = "tur_1L",
+					    transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -11.2918, -1.3948044776917, 0.95934551954269, 1, },
+				    },
+                    {
+                        animations = {
+                            open_doors_right = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_right = {
+								forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+								forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_r.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 4,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl",	},
+					    mesh = "vehicle/waggon/ICE3neo/tritt_1r_lod0.msh",
+                        name = "tritt_1R",
+					    transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -11.2921, 1.3095710277557, 0.56370633840561, 1, },
+				    },
+                    {
+                        animations = {
+                            open_doors_right = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_right = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 5,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+					    mesh = "vehicle/waggon/ICE3neo/tuer_1r_lod0.msh",
+                        name = "tur_1R",
+					    transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -11.2918, 1.3948044776917, 0.95934551954269, 1, },
+				    },
+                    {
+					    animations = {
+                            open_doors_left = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_left = {
+								forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_r.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 6,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl",	},
+                        mesh = "vehicle/waggon/ICE3neo/tritt_1r_lod0.msh",
+                        name = "tritt_2L",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 11.29184627533, -1.3095710277557, 0.56370633840561, 1, },
+				    },
+				    {
+					    animations = {
+                            open_doors_left = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_left = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 7,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+                        mesh = "vehicle/waggon/ICE3neo/tuer_1r_lod0.msh",
+                        name = "tur_2L",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 11.292058944702, -1.3948044776917, 0.95934551954269, 1, },
+				    },
+                    {
+                        animations = {
+                            open_doors_right = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_right = {
+								forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+								forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/steps/step_l.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 8,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl",	},
+					    mesh = "vehicle/waggon/ICE3neo/tritt_1l_lod0.msh",
+                        name = "tritt_2R",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 11.29184627533, 1.3095710277557, 0.56370633840561, 1, },
+				    },
+                    {
+                        animations = {
+                            open_doors_right = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_right = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 9,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+					    mesh = "vehicle/waggon/ICE3neo/tuer_1l_lod0.msh",
+                        name = "tur_2R",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 11.292058944702, 1.3948044776917, 0.95934551954269, 1, },
+				    },
+					{
+					    children = {
+		                    {
+                                _meshID = 11,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/bogie1_lod0.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0.576094, 1, },
+		                    },
+                            {
+                                _meshID = 12,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod0.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.21502, 0, 0.48923, 1, },
+		                    },
+                            {
+			                    _meshID = 13,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod0.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.21502, 0, 0.48923, 1, },
+		                    },
+	                    },
+                        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 8.36585, 0, 0, 1, },
+				    },
+				    {
+					    children = {
+		                    {
+                                _meshID = 15,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/bogie1_lod0.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0.542028, 1, },
+		                    },
+                            {
+                                _meshID = 16,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod0.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.21502, 0, 0.48923, 1, },
+		                    },
+                            {
+			                    _meshID = 17,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod0.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.21502, 0, 0.48923, 1, },
+		                    },
+	                    },
+                        transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -8.42585, 0, 0, 1, },
+				    },
+                    {
+					    _meshID = 18,
+                        materials = { "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+                        mesh = "vehicle/waggon/ICE3neo/ARmz407.2/glas_lod0.msh",
+                        name = "fenster",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+					    _meshID = 19,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz407.2_innen.mtl", },
+                        mesh = "vehicle/waggon/ICE3neo/ARmz407.2/innen_lod0.msh",
+                        name = "innen",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+				},
+				transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 0,
+			visibleTo = 200,
+		},
+        -- LOD1
+        {
+			node = {
+				children = {
+					{
+                        _meshID = 1,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", },
+					    mesh = "vehicle/waggon/ICE3neo/ARmz407.2/rumpf_lod1.msh",
+                        name = "rumpf",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+				    {
+					    animations = {
+                            open_doors_left = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_left = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 2,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+                        mesh = "vehicle/waggon/ICE3neo/tuer_1l_lod1.msh",
+                        name = "tur_1L",
+					    transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -11.2918, -1.3948044776917, 0.95934551954269, 1, },
+				    },
+                    {
+                        animations = {
+                            open_doors_right = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_right = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 3,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+					    mesh = "vehicle/waggon/ICE3neo/tuer_1r_lod1.msh",
+                        name = "tur_1R",
+					    transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -11.2918, 1.3948044776917, 0.95934551954269, 1, },
+				    },
+				    {
+					    animations = {
+                            open_doors_left = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_left = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 4,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+                        mesh = "vehicle/waggon/ICE3neo/tuer_1r_lod1.msh",
+                        name = "tur_2L",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 11.292058944702, -1.3948044776917, 0.95934551954269, 1, },
+				    },
+                    {
+                        animations = {
+                            open_doors_right = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_right = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 5,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+					    mesh = "vehicle/waggon/ICE3neo/tuer_1l_lod1.msh",
+                        name = "tur_2R",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 11.292058944702, 1.3948044776917, 0.95934551954269, 1, },
+				    },
+					{
+					    children = {
+		                    {
+                                _meshID = 7,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/bogie1_lod1.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0.576094, 1, },
+		                    },
+                            {
+                                _meshID = 8,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod1.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.21502, 0, 0.48923, 1, },
+		                    },
+                            {
+			                    _meshID = 9,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod1.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.21502, 0, 0.48923, 1, },
+		                    },
+	                    },
+                        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 8.36585, 0, 0, 1, },
+				    },
+				    {
+					    children = {
+		                    {
+                                _meshID = 11,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/bogie1_lod1.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0.542028, 1, },
+		                    },
+                            {
+                                _meshID = 12,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod1.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.21502, 0, 0.48923, 1, },
+		                    },
+                            {
+			                    _meshID = 13,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod1.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.21502, 0, 0.48923, 1, },
+		                    },
+	                    },
+                        transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -8.42585, 0, 0, 1, },
+				    },
+                    {
+					    _meshID = 14,
+                        materials = { "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+                        mesh = "vehicle/waggon/ICE3neo/Apmz407.1/glas_lod0.msh",
+                        name = "fenster",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+					    _meshID = 15,
+                        materials = { "vehicle/waggon/ICE3neo/Bpmz407.6_innen.mtl", },
+                        mesh = "vehicle/waggon/ICE3neo/Apmz407.1/innen_lod1.msh",
+                        name = "innen",
+					    transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+				},
+				transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 200,
+			visibleTo = 500,
+		},
+        -- LOD 2
+        {
+			node = {
+				children = {
+					{
+                        _meshID = 1,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", },
+					    mesh = "vehicle/waggon/ICE3neo/ARmz407.2/rumpf_lod2.msh",
+                        name = "rumpf",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+				    {
+					    animations = {
+                            open_doors_left = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_left = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 2,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+                        mesh = "vehicle/waggon/ICE3neo/tuer_1l_lod2.msh",
+                        name = "tur_1L",
+					    transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -11.2918, -1.3948044776917, 0.95934551954269, 1, },
+				    },
+                    {
+                        animations = {
+                            open_doors_right = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_right = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 3,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+					    mesh = "vehicle/waggon/ICE3neo/tuer_1r_lod2.msh",
+                        name = "tur_1R",
+					    transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -11.2918, 1.3948044776917, 0.95934551954269, 1, },
+				    },
+				    {
+					    animations = {
+                            open_doors_left = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_left = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_r.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 4,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+                        mesh = "vehicle/waggon/ICE3neo/tuer_1r_lod2.msh",
+                        name = "tur_2L",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 11.292058944702, -1.3948044776917, 0.95934551954269, 1, },
+				    },
+                    {
+                        animations = {
+                            open_doors_right = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							open_all_doors = {
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_doors_right = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+							close_all_doors = {
+                                forward = false,
+								params = {
+									id = "vehicle/waggon/ICE3neo/doors/door_l.ani",
+								},
+								type = "FILE_REF",
+							},
+                        },
+                        _meshID = 5,
+                        materials = { "vehicle/waggon/ICE3neo/ARmz408.2_rumpf_klima.mtl", "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+					    mesh = "vehicle/waggon/ICE3neo/tuer_1l_lod2.msh",
+                        name = "tur_2R",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 11.292058944702, 1.3948044776917, 0.95934551954269, 1, },
+				    },
+					{
+					    children = {
+		                    {
+                                _meshID = 7,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/bogie1_lod2.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0.576094, 1, },
+		                    },
+                            {
+                                _meshID = 8,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod2.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.21502, 0, 0.48923, 1, },
+		                    },
+                            {
+			                    _meshID = 9,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod2.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.21502, 0, 0.48923, 1, },
+		                    },
+	                    },
+                        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 8.36585, 0, 0, 1, },
+				    },
+				    {
+					    children = {
+		                    {
+                                _meshID = 11,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/bogie1_lod2.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0.542028, 1, },
+		                    },
+                            {
+                                _meshID = 12,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod2.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.21502, 0, 0.48923, 1, },
+		                    },
+                            {
+			                    _meshID = 13,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod2.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.21502, 0, 0.48923, 1, },
+		                    },
+	                    },
+                        transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -8.42585, 0, 0, 1, },
+				    },
+                    {
+					    _meshID = 14,
+                        materials = { "vehicle/waggon/ICE3neo/Apmz407.1_glas.mtl", },
+                        mesh = "vehicle/waggon/ICE3neo/Apmz407.1/glas_lod0.msh",
+                        name = "fenster",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+				},
+				transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 500,
+			visibleTo = 2200,
+		},
+	},
+	metadata = {
+		emission = {
+			idleEmission = -1,
+			powerEmission = -1,
+			speedEmission = -1,
+		},
+		availability = {
+			yearFrom = 2014,
+--			yearTo = 2025,
+		},
+		cost = {
+			price = -1,
+		},
+		description = {
+            name = _("ICE3neo_ARmz408.2_fake_name"),
+        },
+		maintenance = {
+			lifespan = 36525,
+			runningCosts = -1,
+		},
+		railVehicle = {
+			configs = {
+				{
+                    axles = { "vehicle/train/ICE3neo/rad_lod0.msh", },
+                    frontForwardParts = { },
+                    backForwardParts = { },
+                    frontBackwardParts = { },
+                    backBackwardParts = { },
+                    innerForwardParts = { },
+                    innerBackwardParts = { },
+            	},
+                {
+                    axles = { "vehicle/train/ICE3neo/rad_lod1.msh", },
+                    frontForwardParts = { },
+                    backForwardParts = { },
+                    frontBackwardParts = { },
+                    backBackwardParts = { },
+                    innerForwardParts = { },
+                    innerBackwardParts = { },
+            	},
+                {
+                    axles = { "vehicle/train/ICE3neo/rad_lod2.msh", },
+                    frontForwardParts = { },
+                    backForwardParts = { },
+                    frontBackwardParts = { },
+                    backBackwardParts = { },
+                    innerForwardParts = { },
+                    innerBackwardParts = { },
+            	},
+			},
+			engines = {
+			    {
+                    type = "ELECTRIC",
+                    power = 2000.0,
+                    tractiveEffort = 75.0,
+                }
+			},
+			soundSet = { name = "", },
+			topSpeed = 88.88888889,
+			weight = 59.5,
+		},
+		seatProvider = {
+			crewModels = {"characters/era_c_driver_rail.mdl" },
+			drivingLicense = "RAIL",
+			seats = {
+				
+			},
+		},
+		transportVehicle = {
+			carrier = "RAIL",
+			compartments = {
+				{
+					{
+					    { capacity = 34, type = "PASSENGERS", }
+                    },
+				},
+			},
+			loadSpeed = 2,
+			multipleUnitOnly = true,
+			reversible = true,
+		},
+	},
+	version = 1,
+}
+end

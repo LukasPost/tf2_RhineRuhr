@@ -1,0 +1,98 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 72,
+					offset = 676,
+				},
+				position = {
+					count = 72,
+					offset = 532,
+				},
+				tangent = {
+					count = 72,
+					offset = 748,
+				},
+				uv0 = {
+					count = 72,
+					offset = 604,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/roofs/iron_glass_copper/medium_prio.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 72,
+					offset = 964,
+				},
+				position = {
+					count = 72,
+					offset = 820,
+				},
+				tangent = {
+					count = 72,
+					offset = 1036,
+				},
+				uv0 = {
+					count = 72,
+					offset = 892,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/trackWalls/high_prio.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 48,
+					offset = 1204,
+				},
+				position = {
+					count = 48,
+					offset = 1108,
+				},
+				tangent = {
+					count = 48,
+					offset = 1252,
+				},
+				uv0 = {
+					count = 48,
+					offset = 1156,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/trackWalls/low_prio.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 60,
+			numComp = 3,
+			offset = 376,
+		},
+		position = {
+			count = 144,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 96,
+			numComp = 4,
+			offset = 436,
+		},
+		uv0 = {
+			count = 232,
+			numComp = 2,
+			offset = 144,
+		},
+	},
+}
+end

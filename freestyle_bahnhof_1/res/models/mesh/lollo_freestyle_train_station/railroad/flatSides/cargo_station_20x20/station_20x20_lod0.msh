@@ -1,0 +1,194 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 17940,
+					offset = 173612,
+				},
+				position = {
+					count = 17940,
+					offset = 119792,
+				},
+				tangent = {
+					count = 17940,
+					offset = 155672,
+				},
+				uv0 = {
+					count = 17940,
+					offset = 137732,
+				},
+			},
+			materials = {
+				"wall.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 1032,
+					offset = 194648,
+				},
+				position = {
+					count = 1032,
+					offset = 191552,
+				},
+				tangent = {
+					count = 1032,
+					offset = 193616,
+				},
+				uv0 = {
+					count = 1032,
+					offset = 192584,
+				},
+			},
+			materials = {
+				"roof.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 96,
+					offset = 195968,
+				},
+				position = {
+					count = 96,
+					offset = 195680,
+				},
+				tangent = {
+					count = 96,
+					offset = 195872,
+				},
+				uv0 = {
+					count = 96,
+					offset = 195776,
+				},
+			},
+			materials = {
+				"pavement.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 28860,
+					offset = 282644,
+				},
+				position = {
+					count = 28860,
+					offset = 196064,
+				},
+				tangent = {
+					count = 28860,
+					offset = 253784,
+				},
+				uv0 = {
+					count = 28860,
+					offset = 224924,
+				},
+			},
+			materials = {
+				"windows.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 8736,
+					offset = 337712,
+				},
+				position = {
+					count = 8736,
+					offset = 311504,
+				},
+				tangent = {
+					count = 8736,
+					offset = 328976,
+				},
+				uv0 = {
+					count = 8736,
+					offset = 320240,
+				},
+			},
+			materials = {
+				"roofEdge.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 14520,
+					offset = 390008,
+				},
+				position = {
+					count = 14520,
+					offset = 346448,
+				},
+				tangent = {
+					count = 14520,
+					offset = 375488,
+				},
+				uv0 = {
+					count = 14520,
+					offset = 360968,
+				},
+			},
+			materials = {
+				"borders.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 168,
+					offset = 405032,
+				},
+				position = {
+					count = 168,
+					offset = 404528,
+				},
+				tangent = {
+					count = 168,
+					offset = 404864,
+				},
+				uv0 = {
+					count = 168,
+					offset = 404696,
+				},
+			},
+			materials = {
+				"pavementEdge.001.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 13008,
+			numComp = 3,
+			offset = 106784,
+		},
+		position = {
+			count = 40992,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 50144,
+			numComp = 4,
+			offset = 56640,
+		},
+		uv0 = {
+			count = 15648,
+			numComp = 2,
+			offset = 40992,
+		},
+	},
+}
+end

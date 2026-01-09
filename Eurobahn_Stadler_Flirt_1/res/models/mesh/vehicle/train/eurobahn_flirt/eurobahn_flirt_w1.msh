@@ -1,0 +1,19 @@
+function data() return {
+animations = { },
+matConfigs = { { 0, }, },
+subMeshes = { {
+indices = {
+normal = { count = 33912, offset = 406944, },
+position = { count = 33912, offset = 440856, },
+tangent = { count = 33912, offset = 474768, },
+uv0 = { count = 33912, offset = 508680, },
+},
+materials = { "vehicle/train/eurobahn_flirt.mtl" },
+ }, },
+vertexAttr = {
+normal = { count = 101736, numComp = 3, offset = 0, },
+position = { count = 101736, numComp = 3, offset = 101736, },
+tangent = { count = 135648, numComp = 4, offset = 203472, },
+uv0 = { count = 67824, numComp = 2, offset = 339120, },
+},
+} end

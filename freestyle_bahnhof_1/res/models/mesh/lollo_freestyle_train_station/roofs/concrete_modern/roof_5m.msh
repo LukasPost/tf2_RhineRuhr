@@ -1,0 +1,125 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 1068,
+				},
+				position = {
+					count = 24,
+					offset = 1044,
+				},
+				tangent = {
+					count = 24,
+					offset = 1092,
+				},
+				uv0 = {
+					count = 24,
+					offset = 1116,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/wood.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 240,
+					offset = 1380,
+				},
+				position = {
+					count = 240,
+					offset = 1140,
+				},
+				tangent = {
+					count = 240,
+					offset = 1620,
+				},
+				uv0 = {
+					count = 240,
+					offset = 1860,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/border.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 2124,
+				},
+				position = {
+					count = 24,
+					offset = 2100,
+				},
+				tangent = {
+					count = 24,
+					offset = 2148,
+				},
+				uv0 = {
+					count = 24,
+					offset = 2172,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/top.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 192,
+					offset = 2388,
+				},
+				position = {
+					count = 192,
+					offset = 2196,
+				},
+				tangent = {
+					count = 192,
+					offset = 2580,
+				},
+				uv0 = {
+					count = 192,
+					offset = 2772,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/roofs/modern/edge.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 132,
+			numComp = 3,
+			offset = 288,
+		},
+		position = {
+			count = 288,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 176,
+			numComp = 4,
+			offset = 420,
+		},
+		uv0 = {
+			count = 448,
+			numComp = 2,
+			offset = 596,
+		},
+	},
+}
+end

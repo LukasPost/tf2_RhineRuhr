@@ -1,0 +1,125 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 408,
+					offset = 4236,
+				},
+				position = {
+					count = 408,
+					offset = 3420,
+				},
+				tangent = {
+					count = 408,
+					offset = 3828,
+				},
+				uv0 = {
+					count = 408,
+					offset = 4644,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/flatSides/roof.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 720,
+					offset = 6492,
+				},
+				position = {
+					count = 720,
+					offset = 5052,
+				},
+				tangent = {
+					count = 720,
+					offset = 5772,
+				},
+				uv0 = {
+					count = 720,
+					offset = 7212,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/flatSides/bricks.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 96,
+					offset = 8124,
+				},
+				position = {
+					count = 96,
+					offset = 7932,
+				},
+				tangent = {
+					count = 96,
+					offset = 8028,
+				},
+				uv0 = {
+					count = 96,
+					offset = 8220,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/flatSides/crane.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 48,
+					offset = 8412,
+				},
+				position = {
+					count = 48,
+					offset = 8316,
+				},
+				tangent = {
+					count = 48,
+					offset = 8364,
+				},
+				uv0 = {
+					count = 48,
+					offset = 8460,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/flatSides/windows.001.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 420,
+			numComp = 3,
+			offset = 1344,
+		},
+		position = {
+			count = 864,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 480,
+			numComp = 4,
+			offset = 864,
+		},
+		uv0 = {
+			count = 1656,
+			numComp = 2,
+			offset = 1764,
+		},
+	},
+}
+end

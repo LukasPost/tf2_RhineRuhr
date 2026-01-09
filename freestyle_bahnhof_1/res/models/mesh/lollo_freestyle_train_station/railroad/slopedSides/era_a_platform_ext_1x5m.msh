@@ -1,0 +1,148 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 608,
+				},
+				position = {
+					count = 24,
+					offset = 632,
+				},
+				tangent = {
+					count = 24,
+					offset = 656,
+				},
+				uv0 = {
+					count = 24,
+					offset = 584,
+				},
+			},
+			materials = {
+				"station/train/passenger/tiles.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 96,
+					offset = 776,
+				},
+				position = {
+					count = 96,
+					offset = 872,
+				},
+				tangent = {
+					count = 96,
+					offset = 968,
+				},
+				uv0 = {
+					count = 96,
+					offset = 680,
+				},
+			},
+			materials = {
+				"station/train/passenger/edge.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 1088,
+				},
+				position = {
+					count = 24,
+					offset = 1112,
+				},
+				tangent = {
+					count = 24,
+					offset = 1136,
+				},
+				uv0 = {
+					count = 24,
+					offset = 1064,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/slopedSides/tilesZ.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 96,
+					offset = 1256,
+				},
+				position = {
+					count = 96,
+					offset = 1352,
+				},
+				tangent = {
+					count = 96,
+					offset = 1448,
+				},
+				uv0 = {
+					count = 96,
+					offset = 1160,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/slopedSides/edgeZ.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 48,
+					offset = 1592,
+				},
+				position = {
+					count = 48,
+					offset = 1640,
+				},
+				tangent = {
+					count = 48,
+					offset = 1688,
+				},
+				uv0 = {
+					count = 48,
+					offset = 1544,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/slopedSides/edgeZ1.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 72,
+			numComp = 3,
+			offset = 232,
+		},
+		position = {
+			count = 216,
+			numComp = 3,
+			offset = 304,
+		},
+		tangent = {
+			count = 64,
+			numComp = 4,
+			offset = 520,
+		},
+		uv0 = {
+			count = 232,
+			numComp = 2,
+			offset = 0,
+		},
+	},
+}
+end

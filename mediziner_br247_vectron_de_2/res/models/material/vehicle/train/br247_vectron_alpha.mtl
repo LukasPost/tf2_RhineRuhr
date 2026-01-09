@@ -1,0 +1,103 @@
+function data()
+return {
+	params = {
+		color_blend = {
+			albedoScale = math.pow(1.12, 1.00),
+   
+		},
+		dirt_rust = {
+			dirtColor = {
+				55/255, 50/255, 41/255, 
+			},
+			dirtOpacity = 5/100,
+			dirtScale = 100/6.25,
+			rustColor = {
+				89/255, 67/255, 54/255, 
+			},
+			rustOpacity = 50/100,
+			rustScale = 100/59.77,
+			
+		},
+		alpha_test = {
+			alphaThreshold = 0.5,
+			cutout = true,
+		},
+		fade_out_range = {
+			fadeOutEndDist = 20000,
+			fadeOutStartDist = 10000,
+		},
+		map_albedo_opacity = {
+			fileName = "models/vehicle/train/br247_vectron_infraleuna.dds",
+			scaleDownAllowed = false,
+			type = "TWOD",
+			wrapS = "CLAMP_TO_EDGE",
+			wrapT = "CLAMP_TO_EDGE",
+			
+		},
+		map_cblend_dirt_rust = {
+			fileName = "models/vehicle/train/br247_vectron_cblend_dirt_rust.dds",
+			type = "TWOD",
+			wrapS = "CLAMP_TO_EDGE",
+			wrapT = "CLAMP_TO_EDGE",
+			
+		},
+		map_dirt = {
+			fileName = "models/vehicle/dirt_albedo.dds",
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+			
+		},
+		map_dirt_normal = {
+			fileName = "models/vehicle/dirt_normal.dds",
+			redGreen = true,
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+			
+		},
+		map_metal_gloss_ao = {
+			fileName = "models/vehicle/train/br247_vectron_metal_gloss_ao.dds",
+			type = "TWOD",
+			wrapS = "CLAMP_TO_EDGE",
+			wrapT = "CLAMP_TO_EDGE",
+			
+		},
+		map_normal = {
+			fileName = "models/vehicle/train/br247_vectron_nrml.dds",
+			redGreen = true,
+			type = "TWOD",
+			wrapS = "CLAMP_TO_EDGE",
+			wrapT = "CLAMP_TO_EDGE",
+			
+		},
+		map_rust = {
+			fileName = "models/vehicle/rust_albedo.dds",
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+			
+		},
+		map_rust_normal = {
+			fileName = "models/vehicle/rust_normal.dds",
+			redGreen = true,
+			type = "TWOD",
+			wrapS = "REPEAT",
+			wrapT = "REPEAT",
+			
+		},
+		polygon_offset = {
+			factor = 0,
+			units = 0,
+			
+		},
+		two_sided = {
+			flipNormal = true,
+			twoSided = false,
+		},
+		
+	},
+	type = "PHYS_TRANSPARENT_NRML_MAP_CBLEND_DIRT",
+	order = 1000
+}
+end

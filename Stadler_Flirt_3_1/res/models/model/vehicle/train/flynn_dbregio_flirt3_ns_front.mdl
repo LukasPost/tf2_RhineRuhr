@@ -1,0 +1,830 @@
+function data()
+return {
+	boundingInfo = {
+		bbMax = { 10.887689590454, 1.4701399803162, 5.8966999053955, },
+		bbMin = { -10.522399902344, -1.4701399803162, -0.033500000834465, },
+	},
+	collider = {
+		params = {
+			halfExtents = { 10.705044746399, 1.4701399803162, 2.9651000499725, },
+		},
+		transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.18264484405518, 0, 2.931599855423, 1, },
+		type = "BOX",
+	},
+	lods = {
+		{
+			node = {
+				children = {
+					{
+						children = {
+							{
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns_bogie.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_bogie_b.msh",
+								name = "MSH_flynn_dbregio_flirt3_ns_lod_0_bogie_b_1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns_bogie.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_wheel.msh",
+								name = "MSH_flynn_dbregio_flirt3_ns_lod_0_wheel_1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.3500000238419, 0, 0.36149001121521, 1, },
+							},
+							{
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns_bogie.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_wheel.msh",
+								name = "MSH_flynn_dbregio_flirt3_ns_lod_0_wheel_2",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.3500000238419, 0, 0.36149001121521, 1, },
+							},
+						},
+						name = "GRP_flynn_dbregio_flirt3_ns_lod_0_bogie_back_1",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -10.522399902344, 0, 0, 1, },
+					},
+					{
+						children = {
+							{
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_body_end.msh",
+								name = "MSH_flynn_dbregio_flirt3_ns_lod_0_body_end_1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 2.1133999824524, 1, },
+							},
+							{
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns_interior.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_interior.msh",
+								name = "MSH_flynn_dbregio_flirt3_ns_lod_0_interior_1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns_glass.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_body_glass.msh",
+								name = "MSH_flynn_dbregio_flirt3_ns_lod_0_body_glass_1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 2.1133999824524, 1, },
+							},
+							{
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_coupler.msh",
+								name = "MSH_flynn_dbregio_flirt3_ns_lod_0_coupler_1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 9.9507102966309, 0, 1.1803300380707, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										forward = false,
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, -0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { 0.75, -0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+									close_doors_right = {
+										forward = false,
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, -0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { 0.75, -0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+									open_all_doors = {
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, -0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { 0.75, -0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+									open_doors_right = {
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, -0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { 0.75, -0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+								},
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_door_1.msh",
+								name = "MSH_flynn_dbregio_flirt_door_1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.460000038147, -0.013340000063181, 2.1133999824524, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										forward = false,
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, -0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { -0.75, -0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+									close_doors_right = {
+										forward = false,
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, -0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { -0.75, -0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+									open_all_doors = {
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, -0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { -0.75, -0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+									open_doors_right = {
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, -0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { -0.75, -0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+								},
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_door_2.msh",
+								name = "MSH_flynn_dbregio_flirt_door_2",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -0.013340000063181, 2.1133999824524, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										forward = false,
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, 0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { -0.75, 0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+									close_doors_left = {
+										forward = false,
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, 0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { -0.75, 0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+									open_all_doors = {
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, 0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { -0.75, 0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+									open_doors_left = {
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, 0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { -0.75, 0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+								},
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_door_3.msh",
+								name = "MSH_flynn_dbregio_flirt_door_3",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.460000038147, 0.013340000063181, 2.1133999824524, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										forward = false,
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, 0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { 0.75, 0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+									close_doors_left = {
+										forward = false,
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, 0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { 0.75, 0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+									open_all_doors = {
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, 0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { 0.75, 0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+									open_doors_left = {
+										params = {
+											keyframes = {
+												{
+													rot = { 0, 0, 0, },
+													time = 0,
+													transl = { 0, 0, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 500,
+													transl = { 0, 0.075000002980232, 0, },
+												},
+												{
+													rot = { 0, 0, 0, },
+													time = 1100,
+													transl = { 0.75, 0.075000002980232, 0, },
+												},
+											},
+											origin = { 0, 0, 0, },
+										},
+										type = "KEYFRAME",
+									},
+								},
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_door_4.msh",
+								name = "MSH_flynn_dbregio_flirt_door_4",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.460000038147, 0.013340000063181, 2.1133999824524, 1, },
+							},
+							{
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_pantho_up.msh",
+								name = "MSH_flynn_dbregio_flirt3_ns_lod_0_pantho_up_1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -9.9944496154785, 0, 3.7788798809052, 1, },
+							},
+							{
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_roof_asset.msh",
+								name = "MSH_flynn_dbregio_flirt3_ns_lod_0_roof_asset_1",
+								transf = { 0.99883997440338, 0.048020001500845, 0, 0, -0.048020001500845, 0.99883997440338, 0, 0, 0, 0, 1, 0, -8.1562404632568, 0, 3.8369500637054, 1, },
+							},
+							{
+								materials = { "vehicle/asset/lights.mtl", },
+								mesh = "vehicle/asset/lod_0_light_round_white.msh",
+								name = "LIGHT_ROUND_WHITE",
+								transf = { 0.89999997615814, 0, 0, 0, 0, 0.89999997615814, 0, 0, 0, 0, 0.89999997615814, 0, 10.130000114441, -0.94900000095367, 1.7309999465942, 1, },
+							},
+							{
+								materials = { "vehicle/asset/lights.mtl", },
+								mesh = "vehicle/asset/lod_0_light_round_white.msh",
+								name = "LIGHT_ROUND_WHITE",
+								transf = { 0.89999997615814, 0, 0, 0, 0, 0.89999997615814, 0, 0, 0, 0, 0.89999997615814, 0, 10.130000114441, 0.94900000095367, 1.7309999465942, 1, },
+							},
+							{
+								materials = { "vehicle/asset/lights.mtl", },
+								mesh = "vehicle/asset/lod_0_light_square_white.msh",
+								name = "LIGHT_ROUND_WHITE",
+								transf = { 0.89999997615814, 0, 0, 0, 0, 0.89999997615814, 0, 0, 0, 0, 0.89999997615814, 0, 8.5139999389648, 0, 3.9100000858307, 1, },
+							},
+							{
+								materials = { "vehicle/asset/light_red.mtl", },
+								mesh = "vehicle/asset/lod_0_light_round_red.msh",
+								name = "LIGHT_ROUND_RED",
+								transf = { 0.89999997615814, 0, 0, 0, 0, 0.89999997615814, 0, 0, 0, 0, 0.89999997615814, 0, 10.119000434875, -0.69800001382828, 1.6979999542236, 1, },
+							},
+							{
+								materials = { "vehicle/asset/light_red.mtl", },
+								mesh = "vehicle/asset/lod_0_light_round_red.msh",
+								name = "LIGHT_ROUND_RED",
+								transf = { 0.89999997615814, 0, 0, 0, 0, 0.89999997615814, 0, 0, 0, 0, 0.89999997615814, 0, 10.119000434875, 0.69800001382828, 1.6979999542236, 1, },
+							},
+						},
+						name = "GRP_flynn_dbregio_flirt3_ns_lod_0_bogie_body_front_1",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						children = {
+							{
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns_bogie.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_bogie_f.msh",
+								name = "MSH_flynn_dbregio_flirt3_ns_lod_0_bogie_f_1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, -0.038400001823902, 1, },
+							},
+							{
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns_bogie.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_traction_wheel.msh",
+								name = "MSH_flynn_dbregio_flirt3_ns_lod_0_traction_wheel_1",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.2520400285721, 0, 0.42649999260902, 1, },
+							},
+							{
+								materials = { "vehicle/train/flynn_dbregio_flirt3_ns_bogie.mtl", },
+								mesh = "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_traction_wheel.msh",
+								name = "MSH_flynn_dbregio_flirt3_ns_lod_0_traction_wheel_2",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.2520400285721, 0, 0.42649999260902, 1, },
+							},
+						},
+						name = "GRP_flynn_dbregio_flirt3_ns_lod_0_bogie_front_1",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 5.4684500694275, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 0,
+			visibleTo = 2500,
+		},
+	},
+	metadata = {
+		availability = {
+			yearFrom = 2016,
+			yearTo = 0,
+		},
+		cost = {
+			price = -1,
+			priceScale = 1,
+		},
+		emission = {
+			idleEmission = 64.759979248047,
+			powerEmission = 0,
+			speedEmission = 0.80000001192093,
+		},
+		labelList = {
+			labels = {
+				{
+					alignment = "LEFT",
+					alpha = 1,
+					alphaMode = "CUTOUT",
+					childId = "6",
+					color = { 0.96078431606293, 0.63921570777893, 0.039215687662363, },
+					filter = "NONE",
+					fitting = "SCALE",
+					nLines = 1,
+					params = { },
+					renderMode = "EMISSIVE",
+					size = { 1.5499999523163, 0.20999999344349, },
+					transf = { 0, 1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 8.9169998168945, -0.77200001478195, 3.5111999511719, 1, },
+					type = "NEXT_STOP",
+					verticalAlignment = "BOTTOM",
+				},
+			},
+		},
+		maintenance = {
+			lifespan = 29220,
+			runningCostScale = 1,
+			runningCosts = -1,
+		},
+		railVehicle = {
+			configs = {
+				{
+					axles = { "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_wheel.msh", "vehicle/train/flynn_dbregio_NS_Flirt_3/flynn_dbregio_flirt3_ns_lod_0_traction_wheel.msh", },
+					backBackwardParts = { 19, 20, },
+					backForwardParts = { },
+					blinkingLights0 = { },
+					blinkingLights1 = { },
+					fakeBogies = { },
+					frontBackwardParts = { },
+					frontForwardParts = { 16, 17, 18, },
+					innerBackwardParts = { },
+					innerForwardParts = { },
+				},
+			},
+			engines = {
+				{
+					power = 1500,
+					tractiveEffort = 100,
+					type = "ELECTRIC",
+				},
+			},
+			soundSet = {
+				horn = "vehicle/train_electric_modern/horn_2.wav",
+				name = "train_electric_modern",
+			},
+			topSpeed = 44.888889312744,
+			weight = 32,
+		},
+		seatProvider = {
+			crewModels = { },
+			drivingLicense = "RAIL",
+			seats = {
+				{
+					animation = "driving_upright",
+					crew = true,
+					forward = true,
+					group = 6,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 8.8000001907349, 0, -0.5, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 4.3000001907349, -1.1000000238419, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 4.3000001907349, 1.1000000238419, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 3.2699999809265, -0.60000002384186, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 3.2699999809265, 0.60000002384186, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 2.3900001049042, -1.1000000238419, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 2.3900001049042, 1.1000000238419, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.3700000047684, -0.60000002384186, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.3700000047684, 0.60000002384186, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -1.5, -1.1000000238419, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -1.5, 1.1000000238419, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.4900000095367, -0.60000002384186, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.4900000095367, 0.60000002384186, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -3.1900000572205, -1.1000000238419, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -3.1900000572205, 1.1000000238419, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4.1799998283386, -0.60000002384186, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4.1799998283386, 0.60000002384186, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -6.7399997711182, -1.1000000238419, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -6.7399997711182, 1.1000000238419, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -7.7199997901917, -0.60000002384186, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -7.7199997901917, 0.60000002384186, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -8.4799995422363, -1.1000000238419, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -8.4799995422363, 1.1000000238419, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -9.4399995803833, -0.60000002384186, -1.1799999475479, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 6,
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -9.4399995803833, 0.60000002384186, -1.1799999475479, 1, },
+				},
+			},
+		},
+		transportVehicle = {
+			carrier = "RAIL",
+			compartmentsList = {
+				{
+					loadConfigs = {
+						{
+							cargoEntries = {
+								{
+									capacity = 80,
+									seats = { },
+									type = "PASSENGERS",
+								},
+							},
+							toHide = { },
+						},
+					},
+				},
+			},
+			groupFileName = "",
+			loadSpeed = 4,
+			multipleUnitOnly = true,
+			reversible = true,
+		},
+	},
+	version = 1,
+}
+end

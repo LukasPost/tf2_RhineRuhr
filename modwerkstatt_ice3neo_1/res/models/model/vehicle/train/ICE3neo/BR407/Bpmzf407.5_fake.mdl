@@ -1,0 +1,445 @@
+function data()
+return {
+	boundingInfo = {
+		bbMax = { 13.2968, 1.45884, 4.26582, },
+		bbMin = { -12.8533, -1.45884, -0.05485, },
+	},
+	collider = {
+		params = { },
+		transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+		type = "MESH",
+	},
+	lods = {
+		{
+			node = {
+				children = {
+					{
+                        _meshID = 1,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", },
+					    mesh = "vehicle/train/ICE3neo/rumpf_lod0.msh",
+                        name = "rumpf",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+                        _meshID = 2,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl",	},
+					    mesh = "vehicle/train/ICE3neo/tritt_1l_lod0.msh",
+                        name = "tritt1_L",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.97472, 1.34711, 0.568701, 1, },
+				    },
+                    {
+					    _meshID = 3,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl",	},
+                        mesh = "vehicle/train/ICE3neo/tritt_1r_lod0.msh",
+                        name = "tritt1_R",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.97472, -1.34711, 0.568701, 1, },
+				    },
+                    {
+                        _meshID = 4,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", "vehicle/train/ICE3neo/Apmzf407.0_glas.mtl", },
+					    mesh = "vehicle/train/ICE3neo/tuer_1l_lod0.msh",
+                        name = "tur1_L",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.97472, 1.41463, 0.960428, 1, },
+				    },
+				    {
+					    _meshID = 5,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", "vehicle/train/ICE3neo/Apmzf407.0_glas.mtl", },
+                        mesh = "vehicle/train/ICE3neo/tuer_1r_lod0.msh",
+                        name = "tur1_R",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.97472, -1.41321, 0.960428, 1, },
+				    },
+					{
+					    children = {
+		                    {
+                                _meshID = 7,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/bogie1_lod0.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0.576094, 1, },
+		                    },
+                            {
+                                _meshID = 8,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod0.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.21502, 0, 0.48923, 1, },
+		                    },
+                            {
+			                    _meshID = 9,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod0.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.21502, 0, 0.48923, 1, },
+		                    },
+	                    },
+                        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -9.00792, 0, 0, 1, },
+				    },
+				    {
+					    children = {
+		                    {
+                                _meshID = 11,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/bogie2_lod0.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0.542028, 1, },
+		                    },
+                            {
+                                _meshID = 12,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod0.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.21502, 0, 0.48923, 1, },
+		                    },
+                            {
+			                    _meshID = 13,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod0.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.21502, 0, 0.48923, 1, },
+		                    },
+	                    },
+                        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 8.38047, 0, 0, 1, },
+				    },
+                    {
+					    _meshID = 14,
+                        materials = { "vehicle/train/ICE3neo/Apmzf407.0_glas.mtl", },
+                        mesh = "vehicle/train/ICE3neo/glas_lod0.msh",
+                        name = "fenster",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+					    _meshID = 15,
+                        materials = { "vehicle/train/ICE3neo/glas_licht.mtl", },
+                        mesh = "vehicle/train/ICE3neo/glas_licht_lod0.msh",
+                        name = "fenster",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+					    _meshID = 16,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_innen.mtl", },
+                        mesh = "vehicle/train/ICE3neo/innen_kl2_lod0.msh",
+                        name = "innen",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+						_meshID = 17,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", },
+                        mesh = "vehicle/train/ICE3neo/nase_lod0.msh",
+                        name = "nase",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+						_meshID = 18,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", },
+                        mesh = "vehicle/train/ICE3neo/nase_lod0.msh",
+                        name = "nase",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+						_meshID = 19,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", },
+                        mesh = "vehicle/train/ICE3neo/nase_offen_lod0.msh",
+                        name = "nase",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+						_meshID = 20,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", },
+                        mesh = "vehicle/train/ICE3neo/nase_offen_lod0.msh",
+                        name = "nase",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+						_meshID = 21,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", },
+                        mesh = "vehicle/train/ICE3neo/wischer_mitte_lod0.msh",
+                        name = "nase",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+				},
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 0,
+			visibleTo = 200,
+		},
+        -- LOD1
+        {
+			node = {
+				children = {
+					{
+                        _meshID = 1,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", },
+					    mesh = "vehicle/train/ICE3neo/rumpf_lod1.msh",
+                        name = "rumpf",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+                        _meshID = 2,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", "vehicle/train/ICE3neo/Apmzf407.0_glas.mtl", },
+					    mesh = "vehicle/train/ICE3neo/tuer_1l_lod1.msh",
+                        name = "tur1_L",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.97472, 1.41463, 0.960428, 1, },
+				    },
+				    {
+					    _meshID = 3,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", "vehicle/train/ICE3neo/Apmzf407.0_glas.mtl", },
+                        mesh = "vehicle/train/ICE3neo/tuer_1r_lod1.msh",
+                        name = "tur1_R",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.97472, -1.41321, 0.960428, 1, },
+				    },
+					{
+					    children = {
+		                    {
+                                _meshID = 5,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/bogie1_lod1.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0.576094, 1, },
+		                    },
+                            {
+                                _meshID = 6,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod1.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.21502, 0, 0.48923, 1, },
+		                    },
+                            {
+			                    _meshID = 7,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod1.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.21502, 0, 0.48923, 1, },
+		                    },
+	                    },
+                        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -9.00792, 0, 0, 1, },
+				    },
+				    {
+					    children = {
+		                    {
+                                _meshID = 9,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/bogie2_lod1.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0.542028, 1, },
+		                    },
+                            {
+                                _meshID = 10,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod1.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.21502, 0, 0.48923, 1, },
+		                    },
+                            {
+			                    _meshID = 11,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod1.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.21502, 0, 0.48923, 1, },
+		                    },
+	                    },
+                        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 8.38047, 0, 0, 1, },
+				    },
+                    {
+					    _meshID = 12,
+                        materials = { "vehicle/train/ICE3neo/Apmzf407.0_glas.mtl", },
+                        mesh = "vehicle/train/ICE3neo/glas_lod0.msh",
+                        name = "fenster",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+					    _meshID = 13,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_innen.mtl", },
+                        mesh = "vehicle/train/ICE3neo/innen_kl2_lod1.msh",
+                        name = "innen",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+						_meshID = 14,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", },
+                        mesh = "vehicle/train/ICE3neo/nase_lod1.msh",
+                        name = "nase",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+						_meshID = 15,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", },
+                        mesh = "vehicle/train/ICE3neo/nase_lod1.msh",
+                        name = "nase",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+						_meshID = 16,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", },
+                        mesh = "vehicle/train/ICE3neo/nase_offen_lod1.msh",
+                        name = "nase",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+						_meshID = 17,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", },
+                        mesh = "vehicle/train/ICE3neo/nase_offen_lod1.msh",
+                        name = "nase",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+				},
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 200,
+			visibleTo = 500,
+		},
+        -- LOD 2
+        {
+			node = {
+				children = {
+					{
+                        _meshID = 1,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", },
+					    mesh = "vehicle/train/ICE3neo/rumpf_lod2.msh",
+                        name = "rumpf",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+                        _meshID = 2,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", "vehicle/train/ICE3neo/Apmzf407.0_glas.mtl", },
+					    mesh = "vehicle/train/ICE3neo/tuer_1l_lod2.msh",
+                        name = "tur1_L",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.97472, 1.41463, 0.960428, 1, },
+				    },
+				    {
+					    _meshID = 3,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", "vehicle/train/ICE3neo/Apmzf407.0_glas.mtl", },
+                        mesh = "vehicle/train/ICE3neo/tuer_1r_lod2.msh",
+                        name = "tur1_R",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4.97472, -1.41321, 0.960428, 1, },
+				    },
+					{
+					    children = {
+                            {
+                                _meshID = 5,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod2.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.21502, 0, 0.48923, 1, },
+		                    },
+                            {
+			                    _meshID = 6,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod2.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.21502, 0, 0.48923, 1, },
+		                    },
+	                    },
+                        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -9.00792, 0, 0, 1, },
+				    },
+				    {
+					    children = {
+                            {
+                                _meshID = 8,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod2.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.21502, 0, 0.48923, 1, },
+		                    },
+                            {
+			                    _meshID = 9,
+                                materials = { "vehicle/train/ICE3neo/drehgestell.mtl", },
+			                    mesh = "vehicle/train/ICE3neo/rad_lod2.msh",
+			                    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.21502, 0, 0.48923, 1, },
+		                    },
+	                    },
+                        transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 8.38047, 0, 0, 1, },
+				    },
+                    {
+					    _meshID = 10,
+                        materials = { "vehicle/train/ICE3neo/Apmzf407.0_glas.mtl", },
+                        mesh = "vehicle/train/ICE3neo/glas_lod0.msh",
+                        name = "fenster",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+                    {
+						_meshID = 11,
+                        materials = { "vehicle/train/ICE3neo/Bpmzf407.5_rumpf.mtl", },
+                        mesh = "vehicle/train/ICE3neo/nase_lod2.msh",
+                        name = "nase",
+					    transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				    },
+				},
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 500,
+			visibleTo = 2200,
+		},
+	},
+	metadata = {
+		emission = {
+			idleEmission = -1,
+			powerEmission = -1,
+			speedEmission = -1,
+		},
+		availability = {
+			yearFrom = 2014,
+--			yearTo = 2025,
+		},
+		cost = {
+			price = -1,
+		},
+		description = {
+            name = _("ICE3neo_Bpmzf407.5_fake_name"),
+        },
+		maintenance = {
+			lifespan = 36525,
+			runningCosts = -1,
+		},
+		railVehicle = {
+			configs = {
+                {
+                    axles = { "vehicle/train/ICE3neo/rad_lod0.msh", },
+                    frontForwardParts = { 17, },
+                    backForwardParts = {  },
+                    frontBackwardParts = {  },
+                    backBackwardParts = { 18, },
+                    innerForwardParts = { 19, },
+                    innerBackwardParts = { 20, },
+            	},
+                {
+                    axles = { "vehicle/train/ICE3neo/rad_lod1.msh", },
+                    frontForwardParts = { 14, },
+                    backForwardParts = {  },
+                    frontBackwardParts = {  },
+                    backBackwardParts = { 15, },
+                    innerForwardParts = { 16, },
+                    innerBackwardParts = { 17, },
+            	},
+                {
+                    axles = { "vehicle/train/ICE3neo/rad_lod2.msh", },
+                    frontForwardParts = { },
+                    backForwardParts = { },
+                    frontBackwardParts = { },
+                    backBackwardParts = { },
+                    innerForwardParts = { },
+                    innerBackwardParts = { },
+            	},
+			},
+			engines = {
+			    {
+                    type = "ELECTRIC",
+                    power = 2000.0,
+                    tractiveEffort = 75.0,
+                }
+			},
+			soundSet = { name = "", },
+			topSpeed = 88.88888889,
+			weight = 57.7,
+		},
+		seatProvider = {
+			drivingLicense = "RAIL",
+            crewModels = {"characters/era_c_driver_rail.mdl" },
+			seats = {
+
+			},
+		},
+		transportVehicle = {
+			carrier = "RAIL",
+			compartments = {
+				{
+					{
+					    { capacity = 64, type = "PASSENGERS", }
+                    },
+				},
+			},
+			loadSpeed = 1,
+			multipleUnitOnly = true,
+			reversible = true,
+		},
+	},
+	version = 1,
+}
+end

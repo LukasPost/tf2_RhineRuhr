@@ -1,0 +1,125 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 648,
+					offset = 20104,
+				},
+				position = {
+					count = 648,
+					offset = 21400,
+				},
+				tangent = {
+					count = 648,
+					offset = 20752,
+				},
+				uv0 = {
+					count = 648,
+					offset = 22048,
+				},
+			},
+			materials = {
+				"station/train/passenger/cargo_assets_1.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 5424,
+					offset = 22696,
+				},
+				position = {
+					count = 5424,
+					offset = 33544,
+				},
+				tangent = {
+					count = 5424,
+					offset = 28120,
+				},
+				uv0 = {
+					count = 5424,
+					offset = 38968,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/asset/brace.001.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 1680,
+					offset = 44392,
+				},
+				position = {
+					count = 1680,
+					offset = 47752,
+				},
+				tangent = {
+					count = 1680,
+					offset = 46072,
+				},
+				uv0 = {
+					count = 1680,
+					offset = 49432,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/asset/bell.001.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 51112,
+				},
+				position = {
+					count = 24,
+					offset = 51160,
+				},
+				tangent = {
+					count = 24,
+					offset = 51136,
+				},
+				uv0 = {
+					count = 24,
+					offset = 51184,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/asset/emissive.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 4104,
+			numComp = 3,
+			offset = 0,
+		},
+		position = {
+			count = 4320,
+			numComp = 3,
+			offset = 12664,
+		},
+		tangent = {
+			count = 8560,
+			numComp = 4,
+			offset = 4104,
+		},
+		uv0 = {
+			count = 3120,
+			numComp = 2,
+			offset = 16984,
+		},
+	},
+}
+end

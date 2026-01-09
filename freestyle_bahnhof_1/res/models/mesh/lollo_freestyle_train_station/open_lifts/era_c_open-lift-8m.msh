@@ -1,0 +1,171 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 816,
+					offset = 3192,
+				},
+				position = {
+					count = 816,
+					offset = 4824,
+				},
+				tangent = {
+					count = 816,
+					offset = 2376,
+				},
+				uv0 = {
+					count = 816,
+					offset = 4008,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lollo_trainstation_wall_white.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 48,
+					offset = 5688,
+				},
+				position = {
+					count = 48,
+					offset = 5784,
+				},
+				tangent = {
+					count = 48,
+					offset = 5640,
+				},
+				uv0 = {
+					count = 48,
+					offset = 5736,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/open_lifts/doors.003.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 240,
+					offset = 6072,
+				},
+				position = {
+					count = 240,
+					offset = 6552,
+				},
+				tangent = {
+					count = 240,
+					offset = 5832,
+				},
+				uv0 = {
+					count = 240,
+					offset = 6312,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/roof.001.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 96,
+					offset = 6888,
+				},
+				position = {
+					count = 96,
+					offset = 7080,
+				},
+				tangent = {
+					count = 96,
+					offset = 6792,
+				},
+				uv0 = {
+					count = 96,
+					offset = 6984,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/open_lifts/hole.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 48,
+					offset = 7224,
+				},
+				position = {
+					count = 48,
+					offset = 7320,
+				},
+				tangent = {
+					count = 48,
+					offset = 7176,
+				},
+				uv0 = {
+					count = 48,
+					offset = 7272,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/open_lifts/doors-solid.001.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 48,
+					offset = 7416,
+				},
+				position = {
+					count = 48,
+					offset = 7512,
+				},
+				tangent = {
+					count = 48,
+					offset = 7368,
+				},
+				uv0 = {
+					count = 48,
+					offset = 7464,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/open_lifts/doors.001.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 168,
+			numComp = 3,
+			offset = 240,
+		},
+		position = {
+			count = 864,
+			numComp = 3,
+			offset = 1512,
+		},
+		tangent = {
+			count = 240,
+			numComp = 4,
+			offset = 0,
+		},
+		uv0 = {
+			count = 1104,
+			numComp = 2,
+			offset = 408,
+		},
+	},
+}
+end

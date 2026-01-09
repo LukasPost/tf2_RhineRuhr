@@ -1,0 +1,66 @@
+local _constants = require('lollo_freestyle_train_station.constants')
+local _mdlHelpers = require('lollo_freestyle_train_station.mdlHelpers')
+
+function data()
+    return {
+        boundingInfo = _mdlHelpers.getVoidBoundingInfo(),
+        collider = _mdlHelpers.getVoidCollider(),
+        lods = {
+            {
+                node = {
+                    -- name = 'RootNode',
+                    -- transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+                },
+                static = false,
+                visibleFrom = 0,
+                visibleTo = 100,
+            },
+        },
+        metadata = {
+            transportNetworkProvider = {
+                laneLists = {
+                    {
+                        linkable = false, -- false, --true,
+                        nodes = {
+                            {
+                                { 0, 0, 0, },
+                                { 0.45, 0, 0, },
+                                1.0,
+                            },
+                            {
+                                { 0.45, 0, 0, },
+                                { 0.45, 0, 0, },
+                                1.0,
+                            },
+                            {
+                                { 0.45, 0, 0, },
+                                { 0.35, 0, _constants.openStairsUpZ - 4.5, },
+                                1.0,
+                            },
+                            {
+                                { 0.8, 0, _constants.openStairsUpZ - 4.5, },
+                                { 0.35, 0, _constants.openStairsUpZ - 4.5, },
+                                1.0,
+                            },
+                            {
+                                { 0.8, 0, _constants.openStairsUpZ - 4.5, },
+                                { 0.2, 0, 2, },
+                                1.0,
+                            },
+                            {
+                                { 1, 0, _constants.openStairsUpZ - 2.5, },
+                                { 0.2, 0, 2, },
+                                1.0,
+                            },
+                        },
+                        transportModes = { 'CARGO', 'PERSON', },
+                        speedLimit = 20,
+                    },
+                },
+                runways = { },
+                terminals = { },
+            },
+        },
+        version = 1
+    }
+end

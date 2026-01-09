@@ -1,0 +1,125 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 768,
+					offset = 21636,
+				},
+				position = {
+					count = 768,
+					offset = 23940,
+				},
+				tangent = {
+					count = 768,
+					offset = 22404,
+				},
+				uv0 = {
+					count = 768,
+					offset = 23172,
+				},
+			},
+			materials = {
+				"station/train/passenger/trainstation_1920_floor_1.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 4200,
+					offset = 24708,
+				},
+				position = {
+					count = 4200,
+					offset = 37308,
+				},
+				tangent = {
+					count = 4200,
+					offset = 28908,
+				},
+				uv0 = {
+					count = 4200,
+					offset = 33108,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/Material.001.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 360,
+					offset = 41508,
+				},
+				position = {
+					count = 360,
+					offset = 42588,
+				},
+				tangent = {
+					count = 360,
+					offset = 41868,
+				},
+				uv0 = {
+					count = 360,
+					offset = 42228,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/Material.002.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 2304,
+					offset = 42948,
+				},
+				position = {
+					count = 2304,
+					offset = 49860,
+				},
+				tangent = {
+					count = 2304,
+					offset = 45252,
+				},
+				uv0 = {
+					count = 2304,
+					offset = 47556,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/Material.003.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 3900,
+			numComp = 3,
+			offset = 0,
+		},
+		position = {
+			count = 4224,
+			numComp = 3,
+			offset = 17412,
+		},
+		tangent = {
+			count = 8816,
+			numComp = 4,
+			offset = 3900,
+		},
+		uv0 = {
+			count = 4696,
+			numComp = 2,
+			offset = 12716,
+		},
+	},
+}
+end

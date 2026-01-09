@@ -1,0 +1,125 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 528,
+					offset = 6000,
+				},
+				position = {
+					count = 528,
+					offset = 7056,
+				},
+				tangent = {
+					count = 528,
+					offset = 6528,
+				},
+				uv0 = {
+					count = 528,
+					offset = 5472,
+				},
+			},
+			materials = {
+				"station/train/passenger/walls.001.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 144,
+					offset = 7728,
+				},
+				position = {
+					count = 144,
+					offset = 8016,
+				},
+				tangent = {
+					count = 144,
+					offset = 7872,
+				},
+				uv0 = {
+					count = 144,
+					offset = 7584,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/facade.001.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 432,
+					offset = 8592,
+				},
+				position = {
+					count = 432,
+					offset = 9456,
+				},
+				tangent = {
+					count = 432,
+					offset = 9024,
+				},
+				uv0 = {
+					count = 432,
+					offset = 8160,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/stucco.001.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 384,
+					offset = 10272,
+				},
+				position = {
+					count = 384,
+					offset = 11040,
+				},
+				tangent = {
+					count = 384,
+					offset = 10656,
+				},
+				uv0 = {
+					count = 384,
+					offset = 9888,
+				},
+			},
+			materials = {
+				"station/train/passenger/shaft.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 960,
+			numComp = 3,
+			offset = 1960,
+		},
+		position = {
+			count = 1176,
+			numComp = 3,
+			offset = 4296,
+		},
+		tangent = {
+			count = 1376,
+			numComp = 4,
+			offset = 2920,
+		},
+		uv0 = {
+			count = 1960,
+			numComp = 2,
+			offset = 0,
+		},
+	},
+}
+end

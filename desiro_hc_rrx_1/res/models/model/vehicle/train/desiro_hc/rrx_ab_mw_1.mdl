@@ -1,0 +1,3101 @@
+function data()
+return {
+	boundingInfo = {
+		bbMax = { 13.039199829102, 1.541974902153, 5.9015965461731, },
+		bbMin = { -13.039199829102, -1.5419747829437, -0.022888451814651, },
+	},
+	collider = {
+		params = {
+			halfExtents = { 13.775532722473, 1.5419747829437, 2.962242603302, },
+		},
+		transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+		type = "BOX",
+	},
+	lods = {
+		{
+			node = {
+				children = {
+					{
+						children = {
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_cutout.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_body_lod0.msh",
+								name = "mw_rrx_body",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 9.5367431640625e-07, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_roof_lod0.msh",
+								name = "mw_roof",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 0, 0, 3.9999997615814, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_left_1_lod0.msh",
+								name = "mw_rrx_door_left_1",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 6.147967338562, 1.4095385074615, 2.121043920517, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_left_2_lod0.msh",
+								name = "mw_rrx_door_left_2",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 5.3449811935425, 1.4095387458801, 2.121043920517, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_left_3_lod0.msh",
+								name = "mw_rrx_door_left_3",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -5.3449773788452, 1.4095389842987, 2.121043920517, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_left_4_lod0.msh",
+								name = "mw_rrx_door_left_4",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -6.1479663848877, 1.4095387458801, 2.121043920517, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_right_1_lod0.msh",
+								name = "mw_rrx_door_right_1",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 6.1479711532593, -1.409538269043, 2.1210436820984, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_right_2_lod0.msh",
+								name = "mw_rrx_door_right_2",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 5.3449811935425, -1.4095385074615, 2.1210436820984, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_right_3_lod0.msh",
+								name = "mw_rrx_door_right_3",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -5.3449773788452, -1.409538269043, 2.1210436820984, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_right_4_lod0.msh",
+								name = "mw_rrx_door_right_4",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -6.147967338562, -1.409538269043, 2.1210436820984, 1, },
+							},
+							{
+								children = {
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_seats.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_seats_lod0.msh",
+										name = "mw_rrx_seats",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_interior_glass_06_lod0.msh",
+										name = "mw_interior_glass_06",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4.6545872688293, 0.75477558374405, 1.5946416854858, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_interior_glass_05_lod0.msh",
+										name = "mw_interior_glass_05",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4.6545519828796, -0.75477546453476, 1.5946416854858, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_interior_glass_04_lod0.msh",
+										name = "mw_interior_glass_04",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2.190277338028, 1.071256518364, 1.4525207281113, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_interior_glass_03_lod0.msh",
+										name = "mw_interior_glass_03",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2.190277338028, -1.0712515115738, 1.452522277832, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_interior_glass_02_lod0.msh",
+										name = "mw_interior_glass_02",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, -6.9348125457764, -0.64279073476791, 3.5447556972504, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_interior_glass_01_lod0.msh",
+										name = "mw_interior_glass_01",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, -9.0951404571533, 0.92507970333099, 2.8110446929932, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_interior_glass_01_lod0.msh",
+										name = "mw_interior_glass_01",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 9.0951385498047, -0.92508018016815, 2.8110446929932, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_interior_glass_02_lod0.msh",
+										name = "mw_interior_glass_02",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 6.9348106384277, 0.64279049634933, 3.5447556972504, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { -1.0000001192093, -1.5099581673894e-07, 3.8213709303294e-15, 0, 1.5099580252809e-07, -1, 8.7422776573476e-08, 0, -9.3791018042897e-15, 8.7422776573476e-08, 1, 0, 1.260831952095, -1.0419497489929, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, -0.041021350771189, -1.0419497489929, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, -1.3428755998611, -1.0419499874115, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, -2.6447288990021, -1.0419502258301, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, -3.9465823173523, -1.0419502258301, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.2608309984207, 1.0419502258301, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.041022304445505, 1.0419502258301, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.3428755998611, 1.0419502258301, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.6447298526764, 1.0419502258301, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.9465832710266, 1.0419502258301, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 10.214078903198, 1.0419492721558, 2.956155538559, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 11.515933990479, 1.0419495105743, 2.956155538559, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { -1.0000001192093, -3.8941442426221e-07, 1.424297928676e-14, 0, 3.8941436741879e-07, -1, 8.7422776573476e-08, 0, -1.9800708043138e-14, 8.7422776573476e-08, 1, 0, 11.515933990479, -1.0419490337372, 2.956155538559, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { -1.0000001192093, -1.5099581673894e-07, 3.8213709303294e-15, 0, 1.5099580252809e-07, -1, 8.7422776573476e-08, 0, -9.3791018042897e-15, 8.7422776573476e-08, 1, 0, 10.214078903198, -1.0419492721558, 2.956155538559, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -10.214080810547, 1.0419502258301, 2.956155538559, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod0.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -11.515936851501, 1.0419502258301, 2.956155538559, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod0.msh",
+										name = "luggage_rack",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, 1.0250416994095, -0.57101249694824, 4.3176021575928, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod0.msh",
+										name = "luggage_rack",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, -3.0751585960388, -0.5710129737854, 4.3176021575928, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod0.msh",
+										name = "luggage_rack",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, -1.0250378847122, -0.57101273536682, 4.3176021575928, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod0.msh",
+										name = "luggage_rack",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, 3.0751624107361, -0.57101225852966, 4.3176021575928, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod0.msh",
+										name = "luggage_rack",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.0751643180847, 0.5710129737854, 4.3176021575928, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod0.msh",
+										name = "luggage_rack",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.0250359773636, 0.5710129737854, 4.3176021575928, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod0.msh",
+										name = "luggage_rack",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 3.0751566886902, 0.5710129737854, 4.3176021575928, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod0.msh",
+										name = "luggage_rack",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.0250436067581, 0.5710129737854, 4.3176021575928, 1, },
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_interior_lod0.msh",
+								name = "mw_rrx_interior",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 9.5367431640625e-07, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_01_lod0.msh",
+								name = "mw_rrx_window_01",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -9.971510887146, -1.4096502065659, 2.4107723236084, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_02_lod0.msh",
+								name = "mw_rrx_window_02",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -10.862770080566, 1.4096503257751, 2.4107723236084, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_03_lod0.msh",
+								name = "mw_rrx_window_03",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 10.862772941589, -1.4096500873566, 2.4107723236084, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_04_lod0.msh",
+								name = "mw_rrx_window_04",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 9.9715147018433, 1.4096503257751, 2.4107723236084, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_05_lod0.msh",
+								name = "mw_rrx_window_05",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -2.1100015640259, -1.4094841480255, 1.680065870285, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_06_lod0.msh",
+								name = "mw_rrx_window_06",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 2.1100044250488, -1.4094841480255, 1.680065870285, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_07_lod0.msh",
+								name = "mw_rrx_window_07",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -2.1100015640259, 1.4094841480255, 1.680065870285, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_08_lod0.msh",
+								name = "mw_rrx_window_08",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 2.1100044250488, 1.4094841480255, 1.680065870285, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_09_lod0.msh",
+								name = "mw_rrx_window_09",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 5.7551259994507, 1.2220692634583, 3.9138045310974, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_10_lod0.msh",
+								name = "mw_rrx_window_10",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -5.755126953125, 1.2220692634583, 3.9138045310974, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_11_lod0.msh",
+								name = "mw_rrx_window_11",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 5.7551259994507, -1.2220685482025, 3.9138045310974, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_12_lod0.msh",
+								name = "mw_rrx_window_12",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -5.755126953125, -1.2220683097839, 3.913804769516, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_13_lod0.msh",
+								name = "mw_rrx_window_13",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 2.0700044631958, 1.2713503837585, 3.7210440635681, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_14_lod0.msh",
+								name = "mw_rrx_window_14",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -2.0700035095215, 1.2713503837585, 3.7210440635681, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_15_lod0.msh",
+								name = "mw_rrx_window_15",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 2.0700044631958, -1.2713496685028, 3.7210440635681, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_16_lod0.msh",
+								name = "mw_rrx_window_16",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -2.0700035095215, -1.2713496685028, 3.7210445404053, 1, },
+							},
+							{
+								children = {
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/es1_lastochka_middle1_v2/middle1_w1_lod0.msh",
+										name = "mw_axle",
+										transf = { 1, 3.5527136788005e-15, 2.366582715663e-30, 0, -3.5527136788005e-15, 1, 6.6174449004242e-24, 0, -7.8886090522101e-31, 6.6174449004242e-24, 1, 0, 1.3000001907349, -6.004427177686e-08, 0.4578840136528, 1, },
+									},
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/es1_lastochka_middle1_v2/middle1_w1_lod0.msh",
+										name = "mw_axle",
+										transf = { 1, 3.5527136788005e-15, 2.366582715663e-30, 0, -3.5527136788005e-15, 1, 6.6174449004242e-24, 0, -7.8886090522101e-31, 6.6174449004242e-24, 1, 0, -1.3000020980835, -6.004427177686e-08, 0.4578840136528, 1, },
+									},
+								},
+								materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_bogie_lod0.msh",
+								name = "mw_bogie",
+								transf = { -0.99999994039536, -1.5099578831723e-07, -7.8886090522101e-31, 0, 1.5099580252809e-07, -1, 0, 0, 0, -6.6174449004242e-24, 1, 0, 9.4999990463257, 0, 0, 1, },
+							},
+							{
+								children = {
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/es1_lastochka_middle1_v2/middle1_w1_lod0.msh",
+										name = "mw_axle",
+										transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.3000020980835, -6.0044236249723e-08, 0.4578840136528, 1, },
+									},
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/es1_lastochka_middle1_v2/middle1_w1_lod0.msh",
+										name = "mw_axle",
+										transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.3000001907349, -6.0044236249723e-08, 0.4578840136528, 1, },
+									},
+								},
+								materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_bogie_lod0.msh",
+								name = "mw_bogie",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -9.4999980926514, 0, 0, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_step_lod0.msh",
+								name = "mw_rrx_door_step_left_back",
+								transf = { -0.99999994039536, -8.01082341602e-15, -1.5099578831723e-07, 0, 1.4933723946342e-07, 0.14780935645103, -0.98901587724686, 0, 2.2318600301219e-08, -0.98901587724686, -0.14780935645103, 0, -5.7464694976807, 1.4222990274429, 0.70903182029724, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_step_lod0.msh",
+								name = "mw_rrx_door_step_left_front",
+								transf = { -0.99999994039536, -8.01082341602e-15, -1.5099578831723e-07, 0, 1.4933723946342e-07, 0.14780935645103, -0.98901587724686, 0, 2.2318600301219e-08, -0.98901587724686, -0.14780935645103, 0, 5.7464723587036, 1.4222999811172, 0.70903182029724, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_step_lod0.msh",
+								name = "mw_rrx_door_step_right_back",
+								transf = { 0.99999994039536, 0, 0, 0, 0, -0.14780956506729, -0.98901581764221, 0, 0, 0.98901581764221, -0.14780956506729, 0, -5.7464733123779, -1.4089975357056, 0.7090322971344, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_step_lod0.msh",
+								name = "mw_rrx_door_step_right_front",
+								transf = { 0.99999994039536, 0, 0, 0, 0, -0.14780956506729, -0.98901581764221, 0, 0, 0.98901581764221, -0.14780956506729, 0, 5.7464723587036, -1.4089975357056, 0.7090322971344, 1, },
+							},
+						},
+						name = "desiro_hc_mw",
+						transf = { 1, 0, 0, 0, 0, 1, 4.3711388286738e-08, 0, 0, -4.3711388286738e-08, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						children = {
+							{
+								name = "Bone",
+								transf = { 1, -2.3841857910156e-07, -1.577721810442e-30, 0, 2.3841857910156e-07, 1, 0, 0, 0, -6.6174449004242e-24, 1, 0, 0.99999994039536, 0, 0, 1, },
+							},
+							{
+								name = "Bone",
+								transf = { 1, 2.3841857910156e-07, 1.577721810442e-30, 0, -2.3841857910156e-07, 1, 0, 0, 0, -6.6174449004242e-24, 1, 0, -0.99999994039536, 0, 0, 1, },
+							},
+						},
+						name = "faltenbalg",
+						skin = "vehicle/train/desiro_hc/rrx/mw_uebergang_lod0.msh",
+						skinMaterials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_skinned.mtl", },
+						transf = { 1, 0, 0, 0, 0, 1, 4.3711388286738e-08, 0, 0, -4.3711388286738e-08, 1, 0, 13.028483390808, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 0,
+			visibleTo = 100,
+		},
+		{
+			node = {
+				children = {
+					{
+						children = {
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_cutout.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_body_lod1.msh",
+								name = "mw_rrx_body",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 9.5367431640625e-07, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_roof_lod1.msh",
+								name = "mw_roof",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 0, 0, 3.9999997615814, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_left_1_lod1.msh",
+								name = "mw_rrx_door_left_1",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 6.147967338562, 1.4095385074615, 2.121043920517, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_left_2_lod1.msh",
+								name = "mw_rrx_door_left_2",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 5.3449811935425, 1.4095387458801, 2.121043920517, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_left_3_lod1.msh",
+								name = "mw_rrx_door_left_3",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -5.3449773788452, 1.4095389842987, 2.121043920517, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_left_4_lod1.msh",
+								name = "mw_rrx_door_left_4",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -6.1479663848877, 1.4095387458801, 2.121043920517, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_right_1_lod1.msh",
+								name = "mw_rrx_door_right_1",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 6.1479711532593, -1.409538269043, 2.1210436820984, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_right_2_lod1.msh",
+								name = "mw_rrx_door_right_2",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 5.3449811935425, -1.4095385074615, 2.1210436820984, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_right_3_lod1.msh",
+								name = "mw_rrx_door_right_3",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -5.3449773788452, -1.409538269043, 2.1210436820984, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_right_4_lod1.msh",
+								name = "mw_rrx_door_right_4",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -6.147967338562, -1.409538269043, 2.1210436820984, 1, },
+							},
+							{
+								children = {
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_seats.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_seats_lod1.msh",
+										name = "mw_rrx_seats",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { -1.0000001192093, -1.5099581673894e-07, 3.8213709303294e-15, 0, 1.5099580252809e-07, -1, 8.7422776573476e-08, 0, -9.3791018042897e-15, 8.7422776573476e-08, 1, 0, 1.260831952095, -1.0419497489929, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, -0.041021350771189, -1.0419497489929, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, -1.3428755998611, -1.0419499874115, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, -2.6447288990021, -1.0419502258301, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, -3.9465823173523, -1.0419502258301, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.2608309984207, 1.0419502258301, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.041022304445505, 1.0419502258301, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.3428755998611, 1.0419502258301, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.6447298526764, 1.0419502258301, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.9465832710266, 1.0419502258301, 2.2481005191803, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 10.214078903198, 1.0419492721558, 2.956155538559, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 11.515933990479, 1.0419495105743, 2.956155538559, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { -1.0000001192093, -3.8941442426221e-07, 1.424297928676e-14, 0, 3.8941436741879e-07, -1, 8.7422776573476e-08, 0, -1.9800708043138e-14, 8.7422776573476e-08, 1, 0, 11.515933990479, -1.0419490337372, 2.956155538559, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { -1.0000001192093, -1.5099581673894e-07, 3.8213709303294e-15, 0, 1.5099580252809e-07, -1, 8.7422776573476e-08, 0, -9.3791018042897e-15, 8.7422776573476e-08, 1, 0, 10.214078903198, -1.0419492721558, 2.956155538559, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -10.214080810547, 1.0419502258301, 2.956155538559, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_end_lod1.msh",
+										name = "luggage_rack_end",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -11.515936851501, 1.0419502258301, 2.956155538559, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod1.msh",
+										name = "luggage_rack",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, 1.0250416994095, -0.57101249694824, 4.3176021575928, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod1.msh",
+										name = "luggage_rack",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, -3.0751585960388, -0.5710129737854, 4.3176021575928, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod1.msh",
+										name = "luggage_rack",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, -1.0250378847122, -0.57101273536682, 4.3176021575928, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod1.msh",
+										name = "luggage_rack",
+										transf = { -1.0000001192093, -6.2783306020719e-07, 2.466458637264e-14, 0, 6.2783294652036e-07, -1, 8.7422776573476e-08, 0, -3.022231851715e-14, 8.7422776573476e-08, 1, 0, 3.0751624107361, -0.57101225852966, 4.3176021575928, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod1.msh",
+										name = "luggage_rack",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.0751643180847, 0.5710129737854, 4.3176021575928, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod1.msh",
+										name = "luggage_rack",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.0250359773636, 0.5710129737854, 4.3176021575928, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod1.msh",
+										name = "luggage_rack",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 3.0751566886902, 0.5710129737854, 4.3176021575928, 1, },
+									},
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/luggage_rack_lod1.msh",
+										name = "luggage_rack",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.0250436067581, 0.5710129737854, 4.3176021575928, 1, },
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_interior_lod1.msh",
+								name = "mw_rrx_interior",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 9.5367431640625e-07, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_01_lod1.msh",
+								name = "mw_rrx_window_01",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -9.971510887146, -1.4096502065659, 2.4107723236084, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_02_lod1.msh",
+								name = "mw_rrx_window_02",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -10.862770080566, 1.4096503257751, 2.4107723236084, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_03_lod1.msh",
+								name = "mw_rrx_window_03",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 10.862772941589, -1.4096500873566, 2.4107723236084, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_04_lod1.msh",
+								name = "mw_rrx_window_04",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 9.9715147018433, 1.4096503257751, 2.4107723236084, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_05_lod1.msh",
+								name = "mw_rrx_window_05",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -2.1100015640259, -1.4094841480255, 1.680065870285, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_06_lod1.msh",
+								name = "mw_rrx_window_06",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 2.1100044250488, -1.4094841480255, 1.680065870285, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_07_lod1.msh",
+								name = "mw_rrx_window_07",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -2.1100015640259, 1.4094841480255, 1.680065870285, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_08_lod1.msh",
+								name = "mw_rrx_window_08",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 2.1100044250488, 1.4094841480255, 1.680065870285, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_09_lod1.msh",
+								name = "mw_rrx_window_09",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 5.7551259994507, 1.2220692634583, 3.9138045310974, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_10_lod1.msh",
+								name = "mw_rrx_window_10",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -5.755126953125, 1.2220692634583, 3.9138045310974, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_11_lod1.msh",
+								name = "mw_rrx_window_11",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 5.7551259994507, -1.2220685482025, 3.9138045310974, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_12_lod1.msh",
+								name = "mw_rrx_window_12",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -5.755126953125, -1.2220683097839, 3.913804769516, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_13_lod1.msh",
+								name = "mw_rrx_window_13",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 2.0700044631958, 1.2713503837585, 3.7210440635681, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_14_lod1.msh",
+								name = "mw_rrx_window_14",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -2.0700035095215, 1.2713503837585, 3.7210440635681, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_15_lod1.msh",
+								name = "mw_rrx_window_15",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 2.0700044631958, -1.2713496685028, 3.7210440635681, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_16_lod1.msh",
+								name = "mw_rrx_window_16",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -2.0700035095215, -1.2713496685028, 3.7210445404053, 1, },
+							},
+							{
+								children = {
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_axle_lod1.msh",
+										name = "mw_axle",
+										transf = { 1, 3.5527136788005e-15, 2.366582715663e-30, 0, -3.5527136788005e-15, 1, 6.6174449004242e-24, 0, -7.8886090522101e-31, 6.6174449004242e-24, 1, 0, 1.3000001907349, -6.004427177686e-08, 0.4578840136528, 1, },
+									},
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_axle_lod1.msh",
+										name = "mw_axle",
+										transf = { 1, 3.5527136788005e-15, 2.366582715663e-30, 0, -3.5527136788005e-15, 1, 6.6174449004242e-24, 0, -7.8886090522101e-31, 6.6174449004242e-24, 1, 0, -1.3000020980835, -6.004427177686e-08, 0.4578840136528, 1, },
+									},
+								},
+								materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_bogie_lod1.msh",
+								name = "mw_bogie",
+								transf = { -0.99999994039536, -1.5099578831723e-07, -7.8886090522101e-31, 0, 1.5099580252809e-07, -1, 0, 0, 0, -6.6174449004242e-24, 1, 0, 9.4999990463257, 0, 0, 1, },
+							},
+							{
+								children = {
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_axle_lod1.msh",
+										name = "mw_axle",
+										transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.3000020980835, -6.0044236249723e-08, 0.4578840136528, 1, },
+									},
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_axle_lod1.msh",
+										name = "mw_axle",
+										transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.3000001907349, -6.0044236249723e-08, 0.4578840136528, 1, },
+									},
+								},
+								materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_bogie_lod1.msh",
+								name = "mw_bogie",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -9.4999980926514, 0, 0, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_step_lod1.msh",
+								name = "mw_rrx_door_step_left_back",
+								transf = { -0.99999994039536, -8.01082341602e-15, -1.5099578831723e-07, 0, 1.4933723946342e-07, 0.14780935645103, -0.98901587724686, 0, 2.2318600301219e-08, -0.98901587724686, -0.14780935645103, 0, -5.7464694976807, 1.4222990274429, 0.70903182029724, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_step_lod1.msh",
+								name = "mw_rrx_door_step_left_front",
+								transf = { -0.99999994039536, -8.01082341602e-15, -1.5099578831723e-07, 0, 1.4933723946342e-07, 0.14780935645103, -0.98901587724686, 0, 2.2318600301219e-08, -0.98901587724686, -0.14780935645103, 0, 5.7464723587036, 1.4222999811172, 0.70903182029724, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_step_lod1.msh",
+								name = "mw_rrx_door_step_right_back",
+								transf = { 0.99999994039536, 0, 0, 0, 0, -0.14780956506729, -0.98901581764221, 0, 0, 0.98901581764221, -0.14780956506729, 0, -5.7464733123779, -1.4089975357056, 0.7090322971344, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_step_lod1.msh",
+								name = "mw_rrx_door_step_right_front",
+								transf = { 0.99999994039536, 0, 0, 0, 0, -0.14780956506729, -0.98901581764221, 0, 0, 0.98901581764221, -0.14780956506729, 0, 5.7464723587036, -1.4089975357056, 0.7090322971344, 1, },
+							},
+						},
+						name = "desiro_hc_mw",
+						transf = { 1, 0, 0, 0, 0, 1, 4.3711388286738e-08, 0, 0, -4.3711388286738e-08, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						children = {
+							{
+								name = "Bone",
+								transf = { 1, -2.3841857910156e-07, -1.577721810442e-30, 0, 2.3841857910156e-07, 1, 0, 0, 0, -6.6174449004242e-24, 1, 0, 0.99999994039536, 0, 0, 1, },
+							},
+							{
+								name = "Bone",
+								transf = { 1, 2.3841857910156e-07, 1.577721810442e-30, 0, -2.3841857910156e-07, 1, 0, 0, 0, -6.6174449004242e-24, 1, 0, -0.99999994039536, 0, 0, 1, },
+							},
+						},
+						name = "faltenbalg",
+						skin = "vehicle/train/desiro_hc/rrx/mw_uebergang_lod1.msh",
+						skinMaterials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_skinned.mtl", },
+						transf = { 1, 0, 0, 0, 0, 1, 4.3711388286738e-08, 0, 0, -4.3711388286738e-08, 1, 0, 13.028483390808, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 100,
+			visibleTo = 500,
+		},
+		{
+			node = {
+				children = {
+					{
+						children = {
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_cutout.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_body_lod2.msh",
+								name = "mw_rrx_body",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 9.5367431640625e-07, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_roof_lod2.msh",
+								name = "mw_roof",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 0, 0, 3.9999997615814, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_left_1_lod2.msh",
+								name = "mw_rrx_door_left_1",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 6.147967338562, 1.4095385074615, 2.121043920517, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_left_2_lod2.msh",
+								name = "mw_rrx_door_left_2",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 5.3449811935425, 1.4095387458801, 2.121043920517, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_front.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_left_3_lod2.msh",
+								name = "mw_rrx_door_left_3",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -5.3449773788452, 1.4095389842987, 2.121043920517, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_left_back.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_left_4_lod2.msh",
+								name = "mw_rrx_door_left_4",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -6.1479663848877, 1.4095387458801, 2.121043920517, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_right_1_lod2.msh",
+								name = "mw_rrx_door_right_1",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 6.1479711532593, -1.409538269043, 2.1210436820984, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_right_2_lod2.msh",
+								name = "mw_rrx_door_right_2",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 5.3449811935425, -1.4095385074615, 2.1210436820984, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_front.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_right_3_lod2.msh",
+								name = "mw_rrx_door_right_3",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -5.3449773788452, -1.409538269043, 2.1210436820984, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_right_back.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_right_4_lod2.msh",
+								name = "mw_rrx_door_right_4",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -6.147967338562, -1.409538269043, 2.1210436820984, 1, },
+							},
+							{
+								children = {
+									{
+										materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_seats.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_seats_lod2.msh",
+										name = "mw_rrx_seats",
+										transf = { 1.0000001192093, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_interior_lod2.msh",
+								name = "mw_rrx_interior",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 9.5367431640625e-07, 0, 0, 1, },
+							},
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_body_windows.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_window_01_lod2.msh",
+								name = "mw_rrx_window_01",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -9.971510887146, -1.4096502065659, 2.4107723236084, 1, },
+							},
+							{
+								children = {
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_axle_lod2.msh",
+										name = "mw_axle",
+										transf = { 1, 3.5527136788005e-15, 2.366582715663e-30, 0, -3.5527136788005e-15, 1, 6.6174449004242e-24, 0, -7.8886090522101e-31, 6.6174449004242e-24, 1, 0, 1.3000001907349, -6.004427177686e-08, 0.4578840136528, 1, },
+									},
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_axle_lod2.msh",
+										name = "mw_axle",
+										transf = { 1, 3.5527136788005e-15, 2.366582715663e-30, 0, -3.5527136788005e-15, 1, 6.6174449004242e-24, 0, -7.8886090522101e-31, 6.6174449004242e-24, 1, 0, -1.3000020980835, -6.004427177686e-08, 0.4578840136528, 1, },
+									},
+								},
+								materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_bogie_lod2.msh",
+								name = "mw_bogie",
+								transf = { -0.99999994039536, -1.5099578831723e-07, -7.8886090522101e-31, 0, 1.5099580252809e-07, -1, 0, 0, 0, -6.6174449004242e-24, 1, 0, 9.4999990463257, 0, 0, 1, },
+							},
+							{
+								children = {
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_axle_lod2.msh",
+										name = "mw_axle",
+										transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.3000020980835, -6.0044236249723e-08, 0.4578840136528, 1, },
+									},
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_axle_lod2.msh",
+										name = "mw_axle",
+										transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.3000001907349, -6.0044236249723e-08, 0.4578840136528, 1, },
+									},
+								},
+								materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_bogie_lod2.msh",
+								name = "mw_bogie",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -9.4999980926514, 0, 0, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_step_lod2.msh",
+								name = "mw_rrx_door_step_left_back",
+								transf = { -0.99999994039536, -8.01082341602e-15, -1.5099578831723e-07, 0, 1.4933723946342e-07, 0.14780935645103, -0.98901587724686, 0, 2.2318600301219e-08, -0.98901587724686, -0.14780935645103, 0, -5.7464694976807, 1.4222990274429, 0.70903182029724, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_left = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_left/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_step_lod2.msh",
+								name = "mw_rrx_door_step_left_front",
+								transf = { -0.99999994039536, -8.01082341602e-15, -1.5099578831723e-07, 0, 1.4933723946342e-07, 0.14780935645103, -0.98901587724686, 0, 2.2318600301219e-08, -0.98901587724686, -0.14780935645103, 0, 5.7464723587036, 1.4222999811172, 0.70903182029724, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_step_lod2.msh",
+								name = "mw_rrx_door_step_right_back",
+								transf = { 0.99999994039536, 0, 0, 0, 0, -0.14780956506729, -0.98901581764221, 0, 0, 0.98901581764221, -0.14780956506729, 0, -5.7464733123779, -1.4089975357056, 0.7090322971344, 1, },
+							},
+							{
+								animations = {
+									close_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									close_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/close_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_all_doors = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+									open_doors_right = {
+										params = {
+											id = "vehicle/train/desiro_hc/rrx/open_doors_right/mw_step.ani",
+										},
+										type = "FILE_REF",
+									},
+								},
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_door_step_lod2.msh",
+								name = "mw_rrx_door_step_right_front",
+								transf = { 0.99999994039536, 0, 0, 0, 0, -0.14780956506729, -0.98901581764221, 0, 0, 0.98901581764221, -0.14780956506729, 0, 5.7464723587036, -1.4089975357056, 0.7090322971344, 1, },
+							},
+						},
+						name = "desiro_hc_mw",
+						transf = { 1, 0, 0, 0, 0, 1, 4.3711388286738e-08, 0, 0, -4.3711388286738e-08, 1, 0, 0, 0, 0, 1, },
+					},
+					{
+						children = {
+							{
+								name = "Bone",
+								transf = { 1, -2.3841857910156e-07, -1.577721810442e-30, 0, 2.3841857910156e-07, 1, 0, 0, 0, -6.6174449004242e-24, 1, 0, 0.99999994039536, 0, 0, 1, },
+							},
+							{
+								name = "Bone",
+								transf = { 1, 2.3841857910156e-07, 1.577721810442e-30, 0, -2.3841857910156e-07, 1, 0, 0, 0, -6.6174449004242e-24, 1, 0, -0.99999994039536, 0, 0, 1, },
+							},
+						},
+						name = "faltenbalg",
+						skin = "vehicle/train/desiro_hc/rrx/mw_uebergang_lod2.msh",
+						skinMaterials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts_skinned.mtl", },
+						transf = { 1, 0, 0, 0, 0, 1, 4.3711388286738e-08, 0, 0, -4.3711388286738e-08, 1, 0, 13.028483390808, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 500,
+			visibleTo = 1000,
+		},
+		{
+			node = {
+				children = {
+					{
+						children = {
+							{
+								materials = { "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_abellio_body_paint.mtl", "vehicle/train/desiro_hc/rrx/siemens_desiro_hc_parts.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_rrx_body_lod3.msh",
+								name = "mw_rrx_body",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, 9.5367431640625e-07, 0, 0, 1, },
+							},
+							{
+								children = {
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_axle_lod3.msh",
+										name = "mw_axle",
+										transf = { 1, 3.5527136788005e-15, 2.366582715663e-30, 0, -3.5527136788005e-15, 1, 6.6174449004242e-24, 0, -7.8886090522101e-31, 6.6174449004242e-24, 1, 0, 1.3000001907349, -6.004427177686e-08, 0.4578840136528, 1, },
+									},
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_axle_lod3.msh",
+										name = "mw_axle",
+										transf = { 1, 3.5527136788005e-15, 2.366582715663e-30, 0, -3.5527136788005e-15, 1, 6.6174449004242e-24, 0, -7.8886090522101e-31, 6.6174449004242e-24, 1, 0, -1.3000020980835, -6.004427177686e-08, 0.4578840136528, 1, },
+									},
+								},
+								materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_bogie_lod3.msh",
+								name = "mw_bogie",
+								transf = { -0.99999994039536, -1.5099578831723e-07, -7.8886090522101e-31, 0, 1.5099580252809e-07, -1, 0, 0, 0, -6.6174449004242e-24, 1, 0, 9.4999990463257, 0, 0, 1, },
+							},
+							{
+								children = {
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_axle_lod3.msh",
+										name = "mw_axle",
+										transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.3000020980835, -6.0044236249723e-08, 0.4578840136528, 1, },
+									},
+									{
+										materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+										mesh = "vehicle/train/desiro_hc/rrx/mw_axle_lod3.msh",
+										name = "mw_axle",
+										transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.3000001907349, -6.0044236249723e-08, 0.4578840136528, 1, },
+									},
+								},
+								materials = { "vehicle/train/es1_lastochka_v2/es1_lastochka_detail.mtl", },
+								mesh = "vehicle/train/desiro_hc/rrx/mw_bogie_lod3.msh",
+								name = "mw_bogie",
+								transf = { 0.99999994039536, 0, 0, 0, 0, 1, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 1, 0, -9.4999980926514, 0, 0, 1, },
+							},
+						},
+						name = "desiro_hc_mw",
+						transf = { 1, 0, 0, 0, 0, 1, 4.3711388286738e-08, 0, 0, -4.3711388286738e-08, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 1000,
+			visibleTo = 2500,
+		},
+	},
+	metadata = {
+		availability = {
+			yearFrom = 2018,
+			yearTo = 2022,
+		},
+		cost = {
+			price = -1,
+			priceScale = 1,
+		},
+		description = {
+			name = _("siemens_desiro_hc_rrx_mittelwagen_1_name"),
+		},
+		emission = {
+			idleEmission = -1,
+			powerEmission = -1,
+			speedEmission = -1,
+		},
+		labelList = {
+			labels = {
+				{
+					alignment = "CENTER",
+					alpha = 1,
+					alphaMode = "BLEND",
+					childId = "mw_rrx_body",
+					color = { 1, 0.63541674613953, 0, },
+					filter = "NONE",
+					fitting = "SCALE",
+					nLines = 1,
+					params = { },
+					renderMode = "EMISSIVE",
+					size = { 2.9100000858307, 0.20999999344349, },
+					transf = { 0.33000001311302, 0, 0, 0, 0, -1.4424758276732e-08, 0.33000001311302, 0, 0, -0.33000001311302, -1.4424758276732e-08, 0, -1.5299999713898, -1.3899999856949, 2.289999961853, 1, },
+					type = "NEXT_STOP",
+					verticalAlignment = "BOTTOM",
+				},
+				{
+					alignment = "CENTER",
+					alpha = 1,
+					alphaMode = "BLEND",
+					childId = "ew_1_rrx_body",
+					color = { 1, 0.63541674613953, 0, },
+					filter = "NONE",
+					fitting = "SCALE",
+					nLines = 1,
+					params = { },
+					renderMode = "EMISSIVE",
+					size = { 2.9100000858307, 0.20999999344349, },
+					transf = { 0.33000001311302, 0, 0, 0, 0, -1.4424758276732e-08, 0.33000001311302, 0, 0, -0.33000001311302, -1.4424758276732e-08, 0, -1.5299999713898, -1.3899999856949, 2.3599998950958, 1, },
+					type = "LINE_NAME",
+					verticalAlignment = "BOTTOM",
+				},
+				{
+					alignment = "CENTER",
+					alpha = 1,
+					alphaMode = "BLEND",
+					childId = "ew_1_rrx_body",
+					color = { 1, 0.63541674613953, 0, },
+					filter = "NONE",
+					fitting = "SCALE",
+					nLines = 1,
+					params = { },
+					renderMode = "EMISSIVE",
+					size = { 2.9100000858307, 0.20999999344349, },
+					transf = { -0.33000001311302, -2.0718488258353e-07, 0, 0, -9.0563382056726e-15, 1.4424758276732e-08, 0.33000001311302, 0, -2.0718488258353e-07, 0.33000001311302, -1.4424758276732e-08, 0, 1.5299999713898, 1.3899999856949, 2.289999961853, 1, },
+					type = "NEXT_STOP",
+					verticalAlignment = "BOTTOM",
+				},
+				{
+					alignment = "CENTER",
+					alpha = 1,
+					alphaMode = "BLEND",
+					childId = "ew_1_rrx_body",
+					color = { 1, 0.63541674613953, 0, },
+					filter = "NONE",
+					fitting = "SCALE",
+					nLines = 1,
+					params = { },
+					renderMode = "EMISSIVE",
+					size = { 2.9100000858307, 0.20999999344349, },
+					transf = { -0.33000001311302, -2.0718488258353e-07, 0, 0, -9.0563382056726e-15, 1.4424758276732e-08, 0.33000001311302, 0, -2.0718488258353e-07, 0.33000001311302, -1.4424758276732e-08, 0, 1.5299999713898, 1.3899999856949, 2.3599998950958, 1, },
+					type = "LINE_NAME",
+					verticalAlignment = "BOTTOM",
+				},
+			},
+		},
+		maintenance = {
+			lifespan = 36525,
+			runningCostScale = 1,
+			runningCosts = -1,
+		},
+		railVehicle = {
+			blinkInterval = 500,
+			configs = {
+				{
+					axles = { "vehicle/train/es1_lastochka_middle1_v2/middle1_w1_lod0.msh", },
+					backBackwardParts = { },
+					backForwardParts = { },
+					blinkLightsLeft0 = { },
+					blinkLightsLeft1 = { },
+					blinkLightsRight0 = { },
+					blinkLightsRight1 = { },
+					blinkingLights0 = { },
+					blinkingLights1 = { },
+					brakeLights = { },
+					fakeBogies = {
+						{
+							group = 73,
+							offset = 0,
+							position = 16.799999237061,
+							upright = false,
+						},
+						{
+							group = 73,
+							offset = 0,
+							position = 35.299999237061,
+							upright = false,
+						},
+						{
+							group = 74,
+							offset = 0,
+							position = -9.4999980926514,
+							upright = false,
+						},
+						{
+							group = 74,
+							offset = 0,
+							position = 9.4999990463257,
+							upright = false,
+						},
+					},
+					frontBackwardParts = { },
+					frontForwardParts = { },
+					innerBackwardParts = { },
+					innerForwardParts = { },
+				},
+				{
+					axles = { "vehicle/train/desiro_hc/rrx/mw_axle_lod1.msh", },
+					backBackwardParts = { },
+					backForwardParts = { },
+					blinkLightsLeft0 = { },
+					blinkLightsLeft1 = { },
+					blinkLightsRight0 = { },
+					blinkLightsRight1 = { },
+					blinkingLights0 = { },
+					blinkingLights1 = { },
+					brakeLights = { },
+					fakeBogies = {
+						{
+							group = 65,
+							offset = 0,
+							position = 16.799999237061,
+							upright = false,
+						},
+						{
+							group = 65,
+							offset = 0,
+							position = 35.299999237061,
+							upright = false,
+						},
+						{
+							group = 66,
+							offset = 0,
+							position = -9.4999980926514,
+							upright = false,
+						},
+						{
+							group = 66,
+							offset = 0,
+							position = 9.4999990463257,
+							upright = false,
+						},
+					},
+					frontBackwardParts = { },
+					frontForwardParts = { },
+					innerBackwardParts = { },
+					innerForwardParts = { },
+				},
+				{
+					axles = { "vehicle/train/desiro_hc/rrx/mw_axle_lod2.msh", },
+					backBackwardParts = { },
+					backForwardParts = { },
+					blinkLightsLeft0 = { },
+					blinkLightsLeft1 = { },
+					blinkLightsRight0 = { },
+					blinkLightsRight1 = { },
+					blinkingLights0 = { },
+					blinkingLights1 = { },
+					brakeLights = { },
+					fakeBogies = {
+						{
+							group = 26,
+							offset = 0,
+							position = 16.799999237061,
+							upright = false,
+						},
+						{
+							group = 26,
+							offset = 0,
+							position = 35.299999237061,
+							upright = false,
+						},
+						{
+							group = 27,
+							offset = 0,
+							position = -9.4999980926514,
+							upright = false,
+						},
+						{
+							group = 27,
+							offset = 0,
+							position = 9.4999990463257,
+							upright = false,
+						},
+					},
+					frontBackwardParts = { },
+					frontForwardParts = { },
+					innerBackwardParts = { },
+					innerForwardParts = { },
+				},
+				{
+					axles = { "vehicle/train/desiro_hc/rrx/mw_axle_lod3.msh", },
+					backBackwardParts = { },
+					backForwardParts = { },
+					blinkLightsLeft0 = { },
+					blinkLightsLeft1 = { },
+					blinkLightsRight0 = { },
+					blinkLightsRight1 = { },
+					blinkingLights0 = { },
+					blinkingLights1 = { },
+					brakeLights = { },
+					fakeBogies = { },
+					frontBackwardParts = { },
+					frontForwardParts = { },
+					innerBackwardParts = { },
+					innerForwardParts = { },
+				},
+			},
+			engines = {
+				{
+					power = 2000,
+					tractiveEffort = 150,
+					type = "ELECTRIC",
+				},
+			},
+			soundSet = {
+				horn = "",
+				name = "siemens_desiro_hc_wagon",
+			},
+			topSpeed = 44.439998626709,
+			weight = 42,
+		},
+		seatProvider = {
+			crewModels = { },
+			drivingLicense = "RAIL",
+			seats = {
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 2.4495921024936e-06, -0.94999998807907, 4.1776640813396e-08, 0, 0.95000010728836, 2.4495923298673e-06, 4.4237772556244e-08, 0, -4.423787558494e-08, 4.1776523573844e-08, 0.94999998807907, 0, 4.5153102874756, 0.74947506189346, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -1.8530595298216e-06, 0.94999998807907, -4.0727556438469e-08, 0, -0.95000010728836, -1.8530597571953e-06, 4.0698839853803e-08, 0, 4.0698754588675e-08, 4.0727638150884e-08, 0.94999998807907, 0, -4.5153121948242, -0.74947518110275, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -1.8530595298216e-06, 0.94999998807907, -4.0727556438469e-08, 0, -0.95000010728836, -1.8530597571953e-06, 4.0698839853803e-08, 0, 4.0698754588675e-08, 4.0727638150884e-08, 0.94999998807907, 0, -5.0426058769226, -0.74947518110275, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -1.8530595298216e-06, 0.94999998807907, -4.0727556438469e-08, 0, -0.95000010728836, -1.8530597571953e-06, 4.0698839853803e-08, 0, 4.0698754588675e-08, 4.0727638150884e-08, 0.94999998807907, 0, -5.5774264335632, -0.74947535991669, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -1.8530595298216e-06, 0.94999998807907, -4.0727556438469e-08, 0, -0.95000010728836, -1.8530597571953e-06, 4.0698839853803e-08, 0, 4.0698754588675e-08, 4.0727638150884e-08, 0.94999998807907, 0, -6.6332740783691, -0.74947553873062, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -1.8530595298216e-06, 0.94999998807907, -4.0727556438469e-08, 0, -0.95000010728836, -1.8530597571953e-06, 4.0698839853803e-08, 0, 4.0698754588675e-08, 4.0727638150884e-08, 0.94999998807907, 0, -6.1043357849121, -0.74947535991669, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 1.6572065533182e-06, -0.94999998807907, 0, 0, 0.95000010728836, 1.6572067806919e-06, 4.1525755278826e-08, 0, -4.1525751726113e-08, -7.243867777753e-14, 0.94999998807907, 0, 6.1043338775635, 0.74947512149811, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 1.6572065533182e-06, -0.94999998807907, 0, 0, 0.95000010728836, 1.6572067806919e-06, 4.1525755278826e-08, 0, -4.1525751726113e-08, -7.243867777753e-14, 0.94999998807907, 0, 6.6332721710205, 0.74947518110275, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 1.6572065533182e-06, -0.94999998807907, 0, 0, 0.95000010728836, 1.6572067806919e-06, 4.1525755278826e-08, 0, -4.1525751726113e-08, -7.243867777753e-14, 0.94999998807907, 0, 5.5774245262146, 0.74947512149811, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 1.6572065533182e-06, -0.94999998807907, 0, 0, 0.95000010728836, 1.6572067806919e-06, 4.1525755278826e-08, 0, -4.1525751726113e-08, -7.243867777753e-14, 0.94999998807907, 0, 5.042603969574, 0.74947506189346, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 7.5121596410099e-07, 0.94999998807907, 6.6174449004242e-24, 0, -0.95000010728836, 7.5121602094441e-07, 4.152586541295e-08, 0, 4.1525858307523e-08, -3.28367229783e-14, 0.94999998807907, 0, 6.3568105697632, -0.73887979984283, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 7.5121596410099e-07, 0.94999998807907, 6.6174449004242e-24, 0, -0.95000010728836, 7.5121602094441e-07, 4.152586541295e-08, 0, 4.1525858307523e-08, -3.28367229783e-14, 0.94999998807907, 0, 5.8051834106445, -0.73887979984283, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 7.5121596410099e-07, 0.94999998807907, 6.6174449004242e-24, 0, -0.95000010728836, 7.5121602094441e-07, 4.152586541295e-08, 0, 4.1525858307523e-08, -3.28367229783e-14, 0.94999998807907, 0, 4.6253905296326, -0.73887979984283, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 7.5121596410099e-07, 0.94999998807907, 6.6174449004242e-24, 0, -0.95000010728836, 7.5121602094441e-07, 4.152586541295e-08, 0, 4.1525858307523e-08, -3.28367229783e-14, 0.94999998807907, 0, 5.1543288230896, -0.73887979984283, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 5.2471830258582e-07, -0.94999998807907, -6.6174449004242e-24, 0, 0.95000010728836, 5.2471835942924e-07, 4.1525805016818e-08, 0, -4.1525801464104e-08, -2.2936156351462e-14, 0.94999998807907, 0, -5.1543307304382, 0.73888051509857, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 5.2471830258582e-07, -0.94999998807907, -6.6174449004242e-24, 0, 0.95000010728836, 5.2471835942924e-07, 4.1525805016818e-08, 0, -4.1525801464104e-08, -2.2936156351462e-14, 0.94999998807907, 0, -4.6253924369812, 0.73888051509857, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 3.885892868042, -0.51799118518829, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, 1.6200585761794e-08, 0, 5.9647175021382e-07, -0.94869804382324, 0.049719296395779, 0, -1.5037032952137e-08, 0.049719296395779, 0.94869804382324, 0, 3.885892868042, -1.0267621278763, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 5.2471830258582e-07, -0.94999998807907, -6.6174449004242e-24, 0, 0.95000010728836, 5.2471835942924e-07, 4.1525805016818e-08, 0, -4.1525801464104e-08, -2.2936156351462e-14, 0.94999998807907, 0, -5.8123278617859, 0.73888051509857, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 5.2471830258582e-07, -0.94999998807907, -6.6174449004242e-24, 0, 0.95000010728836, 5.2471835942924e-07, 4.1525805016818e-08, 0, -4.1525801464104e-08, -2.2936156351462e-14, 0.94999998807907, 0, -6.3568124771118, 0.73888051509857, 2.7376780509949, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, -1.6200539576516e-08, 0, 5.9647175021382e-07, -0.94869804382324, -0.049719132483006, 0, 1.5036972556004e-08, -0.049719132483006, 0.94869804382324, 0, 3.0800037384033, 1.0300000905991, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 3.0800037384033, 0.52122908830643, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, 1.6200585761794e-08, 0, 5.9647175021382e-07, -0.94869804382324, 0.049719296395779, 0, -1.5037032952137e-08, 0.049719296395779, 0.94869804382324, 0, 3.0800037384033, -1.0267621278763, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 3.0800037384033, -0.51799118518829, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 2.2784705162048, -0.51799118518829, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, 1.6200585761794e-08, 0, 5.9647175021382e-07, -0.94869804382324, 0.049719296395779, 0, -1.5037032952137e-08, 0.049719296395779, 0.94869804382324, 0, 2.2784705162048, -1.0267621278763, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 2.2784705162048, 0.52122908830643, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, -1.6200539576516e-08, 0, 5.9647175021382e-07, -0.94869804382324, -0.049719132483006, 0, 1.5036972556004e-08, -0.049719132483006, 0.94869804382324, 0, 2.2784705162048, 1.0300000905991, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, -1.6200539576516e-08, 0, 5.9647175021382e-07, -0.94869804382324, -0.049719132483006, 0, 1.5036972556004e-08, -0.049719132483006, 0.94869804382324, 0, 1.4900059700012, 1.0300000905991, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 1.4900059700012, 0.52122908830643, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94999998807907, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 0.94999998807907, 0, 0.44576126337051, 0.52122908830643, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94869804382324, 0.049719218164682, 0, 0, -0.049719218164682, 0.94869804382324, 0, 0.44576126337051, 1.0300000905991, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94999998807907, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 0.94999998807907, 0, 0.44576126337051, -0.51799118518829, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94869804382324, -0.049719218164682, 0, 0, 0.049719218164682, 0.94869804382324, 0, 0.44576126337051, -1.0267621278763, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, 1.6200585761794e-08, 0, 5.9647175021382e-07, -0.94869804382324, 0.049719296395779, 0, -1.5037032952137e-08, 0.049719296395779, 0.94869804382324, 0, 1.4900059700012, -1.0267621278763, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 1.4900059700012, -0.51799118518829, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -0.30908694863319, -0.51799118518829, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, 1.6200585761794e-08, 0, 5.9647175021382e-07, -0.94869804382324, 0.049719296395779, 0, -1.5037032952137e-08, 0.049719296395779, 0.94869804382324, 0, -0.30908694863319, -1.0267621278763, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94869804382324, -0.049719218164682, 0, 0, 0.049719218164682, 0.94869804382324, 0, -1.3184823989868, -1.0267621278763, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94999998807907, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 0.94999998807907, 0, -1.3184823989868, -0.51799118518829, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94869804382324, 0.049719218164682, 0, 0, -0.049719218164682, 0.94869804382324, 0, -1.3184823989868, 1.0300000905991, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94999998807907, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 0.94999998807907, 0, -1.3184823989868, 0.52122908830643, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -0.30908694863319, 0.52122908830643, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, -1.6200539576516e-08, 0, 5.9647175021382e-07, -0.94869804382324, -0.049719132483006, 0, 1.5036972556004e-08, -0.049719132483006, 0.94869804382324, 0, -0.30908694863319, 1.0300000905991, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94869804382324, -0.049719218164682, 0, 0, 0.049719218164682, 0.94869804382324, 0, -3.8883128166199, -1.0267621278763, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94999998807907, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 0.94999998807907, 0, -3.8883128166199, -0.51799118518829, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94869804382324, 0.049719218164682, 0, 0, -0.049719218164682, 0.94869804382324, 0, -3.8883128166199, 1.0300000905991, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94999998807907, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 0.94999998807907, 0, -3.8883128166199, 0.52122908830643, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, -1.6200539576516e-08, 0, 5.9647175021382e-07, -0.94869804382324, -0.049719132483006, 0, 1.5036972556004e-08, -0.049719132483006, 0.94869804382324, 0, -2.069700717926, 1.0300000905991, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -2.069700717926, 0.52122908830643, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94999998807907, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 0.94999998807907, 0, -3.0790963172913, 0.52122908830643, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94869804382324, 0.049719218164682, 0, 0, -0.049719218164682, 0.94869804382324, 0, -3.0790963172913, 1.0300000905991, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94999998807907, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 0.94999998807907, 0, -3.0790963172913, -0.51799118518829, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94869804382324, -0.049719218164682, 0, 0, 0.049719218164682, 0.94869804382324, 0, -3.0790963172913, -1.0267621278763, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, 1.6200585761794e-08, 0, 5.9647175021382e-07, -0.94869804382324, 0.049719296395779, 0, -1.5037032952137e-08, 0.049719296395779, 0.94869804382324, 0, -2.069700717926, -1.0267621278763, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -2.069700717926, -0.51799118518829, 2.6370174884796, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 1.8073259592056, -0.51799130439758, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, -2.6978975498082e-08, 0, 5.9652302297764e-07, -0.94638496637344, -0.082797855138779, 0, 2.5106912104889e-08, -0.082797855138779, 0.94638496637344, 0, 1.8073259592056, -0.95676225423813, 0.59378880262375, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 1.8073259592056, 0.52122896909714, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.94999998807907, -8.2293894365648e-07, 2.697902168336e-08, 0, 8.2215876773262e-07, -0.94638496637344, 0.082798004150391, 0, -4.4847535463077e-08, 0.082798004150391, 0.94638496637344, 0, 1.8073259592056, 0.91000002622604, 0.60000002384186, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -8.2293905734332e-07, 2.6979025236074e-08, 0, 8.2215876773262e-07, -0.94638496637344, 0.082798004150391, 0, -4.4847535463077e-08, 0.082798004150391, 0.94638496637344, 0, 1.0026468038559, 0.91000002622604, 0.60000002384186, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 1.0026468038559, 0.52122896909714, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, -2.6978975498082e-08, 0, 5.9652302297764e-07, -0.94638496637344, -0.082797855138779, 0, 2.5106912104889e-08, -0.082797855138779, 0.94638496637344, 0, 1.0026468038559, -0.95676225423813, 0.59378880262375, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 1.0026468038559, -0.51799130439758, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 0.20225337147713, -0.51799130439758, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, -2.6978975498082e-08, 0, 5.9652302297764e-07, -0.94638496637344, -0.082797855138779, 0, 2.5106912104889e-08, -0.082797855138779, 0.94638496637344, 0, 0.20225337147713, -0.95676225423813, 0.59378880262375, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 0.20225337147713, 0.52122896909714, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -8.2293905734332e-07, 2.6979025236074e-08, 0, 8.2215876773262e-07, -0.94638496637344, 0.082798004150391, 0, -4.4847535463077e-08, 0.082798004150391, 0.94638496637344, 0, 0.20225337147713, 0.91000002622604, 0.60000002384186, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -8.2293905734332e-07, 2.6979025236074e-08, 0, 8.2215876773262e-07, -0.94638496637344, 0.082798004150391, 0, -4.4847535463077e-08, 0.082798004150391, 0.94638496637344, 0, -1.3868730068207, 0.91000002622604, 0.60000002384186, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -1.3868730068207, 0.52122896909714, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, -2.6978975498082e-08, 0, 5.9652302297764e-07, -0.94638496637344, -0.082797855138779, 0, 2.5106912104889e-08, -0.082797855138779, 0.94638496637344, 0, -1.3868730068207, -0.95676225423813, 0.59378880262375, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -1.3868730068207, -0.51799130439758, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -0.58647960424423, -0.51799130439758, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, -2.6978975498082e-08, 0, 5.9652302297764e-07, -0.94638496637344, -0.082797855138779, 0, 2.5106912104889e-08, -0.082797855138779, 0.94638496637344, 0, -0.58647960424423, -0.95676225423813, 0.59378880262375, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -0.58647960424423, 0.52122896909714, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -8.2293905734332e-07, 2.6979025236074e-08, 0, 8.2215876773262e-07, -0.94638496637344, 0.082798004150391, 0, -4.4847535463077e-08, 0.082798004150391, 0.94638496637344, 0, -0.58647960424423, 0.91000002622604, 0.60000002384186, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -8.2293905734332e-07, 2.6979025236074e-08, 0, 8.2215876773262e-07, -0.94638496637344, 0.082798004150391, 0, -4.4847535463077e-08, 0.082798004150391, 0.94638496637344, 0, -2.1928126811981, 0.91000002622604, 0.60000002384186, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -2.1928126811981, 0.52122896909714, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, -2.6978975498082e-08, 0, 5.9652302297764e-07, -0.94638496637344, -0.082797855138779, 0, 2.5106912104889e-08, -0.082797855138779, 0.94638496637344, 0, -2.1928126811981, -0.95676225423813, 0.59378880262375, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -2.1928126811981, -0.51799130439758, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -2.9932060241699, -0.51799130439758, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -5.9644139582815e-07, -2.6978975498082e-08, 0, 5.9652302297764e-07, -0.94638496637344, -0.082797855138779, 0, 2.5106912104889e-08, -0.082797855138779, 0.94638496637344, 0, -2.9932060241699, -0.95676225423813, 0.59378880262375, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94638496637344, 0.082797929644585, 0, 0, -0.082797929644585, 0.94638496637344, 0, -4.211697101593, -0.95676225423813, 0.59378880262375, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94999998807907, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 0.94999998807907, 0, -4.211697101593, -0.51799130439758, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94638496637344, -0.082797944545746, 0, 0, 0.082797944545746, 0.94638496637344, 0, -4.211697101593, 0.95999997854233, 0.59378868341446, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94999998807907, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 0.94999998807907, 0, -4.211697101593, 0.52122896909714, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -2.9932060241699, 0.52122896909714, 0.52378875017166, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -8.2293905734332e-07, 2.6979025236074e-08, 0, 8.2215876773262e-07, -0.94638496637344, 0.082798004150391, 0, -4.4847535463077e-08, 0.082798004150391, 0.94638496637344, 0, -2.9932060241699, 0.91000002622604, 0.60000002384186, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 6.190986709953e-07, -2.7061664202382e-14, 0, -6.1909861415188e-07, 0.94999998807907, 8.8276714971659e-21, 0, 2.706166081425e-14, 8.8078191624646e-21, 0.94999998807907, 0, 10.147099494934, 1.0237629413605, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 6.190986709953e-07, -2.7061664202382e-14, 0, -6.1909861415188e-07, 0.94999998807907, 8.8276714971659e-21, 0, 2.706166081425e-14, 8.8078191624646e-21, 0.94999998807907, 0, 10.147099494934, 0.51499205827713, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 6.190986709953e-07, -2.7061664202382e-14, 0, -6.1909861415188e-07, 0.94999998807907, 8.8276714971659e-21, 0, 2.706166081425e-14, 8.8078191624646e-21, 0.94999998807907, 0, 10.952708244324, 0.51499205827713, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 6.190986709953e-07, -2.7061664202382e-14, 0, -6.1909861415188e-07, 0.94999998807907, 8.8276714971659e-21, 0, 2.706166081425e-14, 8.8078191624646e-21, 0.94999998807907, 0, 10.952708244324, 1.0237629413605, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 12.000000953674, 1.0237631797791, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 12.000000953674, 0.51499205827713, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 12.000000953674, -1.0299990177155, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, 12.000000953674, -0.52122783660889, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 6.190986709953e-07, -2.7061664202382e-14, 0, -6.1909861415188e-07, 0.94999998807907, 8.8276714971659e-21, 0, 2.706166081425e-14, 8.8078191624646e-21, 0.94999998807907, 0, 10.952708244324, -0.52122795581818, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 6.190986709953e-07, -2.7061664202382e-14, 0, -6.1909861415188e-07, 0.94999998807907, 8.8276714971659e-21, 0, 2.706166081425e-14, 8.8078191624646e-21, 0.94999998807907, 0, 10.952708244324, -1.0299990177155, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 6.190986709953e-07, -2.7061664202382e-14, 0, -6.1909861415188e-07, 0.94999998807907, 8.8276714971659e-21, 0, 2.706166081425e-14, 8.8078191624646e-21, 0.94999998807907, 0, 10.147099494934, -1.0299990177155, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 6.190986709953e-07, -2.7061664202382e-14, 0, -6.1909861415188e-07, 0.94999998807907, 8.8276714971659e-21, 0, 2.706166081425e-14, 8.8078191624646e-21, 0.94999998807907, 0, 10.147099494934, -0.52122807502747, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 7.5121596410099e-07, 0.94999998807907, 6.6174449004242e-24, 0, -0.95000010728836, 7.5121602094441e-07, 4.152586541295e-08, 0, 4.1525858307523e-08, -3.28367229783e-14, 0.94999998807907, 0, 9.4824714660645, -0.90894728899002, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 5.2471830258582e-07, -0.94999998807907, -6.6174449004242e-24, 0, 0.95000010728836, 5.2471835942924e-07, 4.1525805016818e-08, 0, -4.1525801464104e-08, -2.2936156351462e-14, 0.94999998807907, 0, -9.4824733734131, 0.90894824266434, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -10.147101402283, 0.52122902870178, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -10.147101402283, 1.0299999713898, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -10.952710151672, 1.0299999713898, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { -0.95000010728836, -3.6994370589127e-07, 1.3530830407125e-14, 0, 3.6994364904785e-07, -0.94999998807907, 8.3051645560772e-08, 0, -1.8810675605596e-14, 8.3051645560772e-08, 0.94999998807907, 0, -10.952710151672, 0.52122902870178, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94999998807907, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 0.94999998807907, 0, -12.000002861023, 0.52122902870178, 1.2999999523163, 1, },
+				},
+				{
+					animation = "sitting",
+					crew = false,
+					forward = true,
+					group = 12,
+					transf = { 0.95000010728836, 0, 0, 0, 0, 0.94999998807907, 6.6174449004242e-24, 0, 0, -6.6174449004242e-24, 0.94999998807907, 0, -12.000002861023, 1.0299999713898, 1.2999999523163, 1, },
+				},
+			},
+		},
+		transportVehicle = {
+			carrier = "RAIL",
+			compartmentsList = {
+				{
+					loadConfigs = {
+						{
+							cargoEntries = {
+								{
+									capacity = 152,
+									seats = { },
+									type = "PASSENGERS",
+								},
+							},
+							toHide = { "", },
+						},
+					},
+				},
+			},
+			groupFileName = "vehicle/train/desiro_hc/menu_desiro_hc.mdl",
+			loadSpeed = 4,
+			multipleUnitOnly = true,
+			reversible = true,
+		},
+	},
+	version = 1,
+}
+end

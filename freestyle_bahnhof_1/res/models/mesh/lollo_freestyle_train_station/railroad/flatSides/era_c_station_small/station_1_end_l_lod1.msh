@@ -1,0 +1,76 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 984,
+					offset = 5336,
+				},
+				position = {
+					count = 984,
+					offset = 4352,
+				},
+				tangent = {
+					count = 984,
+					offset = 3368,
+				},
+				uv0 = {
+					count = 984,
+					offset = 2384,
+				},
+			},
+			materials = {
+				"one.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 60,
+					offset = 6500,
+				},
+				position = {
+					count = 60,
+					offset = 6440,
+				},
+				tangent = {
+					count = 60,
+					offset = 6380,
+				},
+				uv0 = {
+					count = 60,
+					offset = 6320,
+				},
+			},
+			materials = {
+				"two.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 84,
+			numComp = 3,
+			offset = 2300,
+		},
+		position = {
+			count = 924,
+			numComp = 3,
+			offset = 1376,
+		},
+		tangent = {
+			count = 368,
+			numComp = 4,
+			offset = 1008,
+		},
+		uv0 = {
+			count = 1008,
+			numComp = 2,
+			offset = 0,
+		},
+	},
+}
+end

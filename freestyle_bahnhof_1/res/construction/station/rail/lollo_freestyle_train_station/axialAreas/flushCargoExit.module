@@ -1,0 +1,51 @@
+local _constants = require('lollo_freestyle_train_station.constants')
+-- local constructionutil = require 'constructionutil'
+-- local logger = require('lollo_freestyle_train_station.logger')
+local moduleHelpers = require('lollo_freestyle_train_station.moduleHelpers')
+local modulesutil = require 'modulesutil'
+local transfUtils = require('lollo_freestyle_train_station.transfUtils')
+local transfUtilsUG = require 'transf'
+
+
+function data()
+	return {
+		availability = {
+			yearFrom = 0,
+			yearTo = 0
+		},
+		category = {
+			categories = { 'cargo-road-access-axial', },
+		},
+		cost = {
+			price = 0,
+		},
+		description = {
+			name = _('AxialFlushCargoExitName'),
+			description = _('AxialFlushCargoExitDesc'),
+			icon = 'ui/lollo_freestyle_train_station/axialFlushCargoExit.tga'
+		},
+		metadata = { },
+		order = {
+			value = 13,
+		},
+		type = _constants.axialFlushCargoExitModuleType,
+		updateFn = function(result, slotTransf, tag, slotId, addModelFn, params, updateScriptParams)
+			local nTerminal, nTrackEdge, baseId = result.demangleId(slotId)
+			if not nTerminal or not baseId then return end
+
+            local _terminalData = params.terminals[nTerminal]
+			local exitPoleTransf = transfUtils.getTransf_ZShifted(slotTransf, -0.5) -- pull it down for platform height 0
+			moduleHelpers.axialAreas.addExitPole(result, exitPoleTransf, tag, slotId, params, nTerminal, _terminalData, nTrackEdge)
+		end,
+
+		getModelsFn = function(params)
+			return {
+				{
+					id = 'lollo_freestyle_train_station/asset/cargo_perron_number.mdl',
+					transf = {1, 0, 0, 0,  0, 1, 0, 0,  0, 0, 1, 0,  -1, 0, 0, 1},
+				},
+				moduleHelpers.axialAreas.getPreviewIcon(params)
+			}
+		end
+	}
+end

@@ -1,0 +1,171 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 468,
+					offset = 26808,
+				},
+				position = {
+					count = 468,
+					offset = 27744,
+				},
+				tangent = {
+					count = 468,
+					offset = 26340,
+				},
+				uv0 = {
+					count = 468,
+					offset = 27276,
+				},
+			},
+			materials = {
+				"station/train/passenger/walls.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 3456,
+					offset = 31668,
+				},
+				position = {
+					count = 3456,
+					offset = 38580,
+				},
+				tangent = {
+					count = 3456,
+					offset = 28212,
+				},
+				uv0 = {
+					count = 3456,
+					offset = 35124,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/facades.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 360,
+					offset = 42396,
+				},
+				position = {
+					count = 360,
+					offset = 43116,
+				},
+				tangent = {
+					count = 360,
+					offset = 42036,
+				},
+				uv0 = {
+					count = 360,
+					offset = 42756,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/floor.002.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 12192,
+					offset = 55668,
+				},
+				position = {
+					count = 12192,
+					offset = 80052,
+				},
+				tangent = {
+					count = 12192,
+					offset = 43476,
+				},
+				uv0 = {
+					count = 12192,
+					offset = 67860,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/stucco.001.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 240,
+					offset = 92484,
+				},
+				position = {
+					count = 240,
+					offset = 92964,
+				},
+				tangent = {
+					count = 240,
+					offset = 92244,
+				},
+				uv0 = {
+					count = 240,
+					offset = 92724,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/flatSides/roof.001.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 93228,
+				},
+				position = {
+					count = 24,
+					offset = 93276,
+				},
+				tangent = {
+					count = 24,
+					offset = 93204,
+				},
+				uv0 = {
+					count = 24,
+					offset = 93252,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/flatSides/tiles.004.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 3612,
+			numComp = 3,
+			offset = 3760,
+		},
+		position = {
+			count = 9264,
+			numComp = 3,
+			offset = 17076,
+		},
+		tangent = {
+			count = 3760,
+			numComp = 4,
+			offset = 0,
+		},
+		uv0 = {
+			count = 9704,
+			numComp = 2,
+			offset = 7372,
+		},
+	},
+}
+end

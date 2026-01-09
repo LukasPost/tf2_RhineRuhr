@@ -1,0 +1,106 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, 0, }, 
+		{ 1, 1, 1, }, 
+		{ 2, 2, 2, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 75756,
+					offset = 336028,
+				},
+				position = {
+					count = 75756,
+					offset = 184516,
+				},
+				tangent = {
+					count = 75756,
+					offset = 411784,
+				},
+				uv0 = {
+					count = 75756,
+					offset = 260272,
+				},
+			},
+			materials = {
+				"vehicle/train/br247_vectron_de_infraleuna.mtl", 
+				"vehicle/train/br247_vectron_de_db.mtl", 
+				"vehicle/train/br247_vectron_de_simple.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 2160,
+					offset = 491860,
+				},
+				position = {
+					count = 2160,
+					offset = 487540,
+				},
+				tangent = {
+					count = 2160,
+					offset = 494020,
+				},
+				uv0 = {
+					count = 2160,
+					offset = 489700,
+				},
+			},
+			materials = {
+				"vehicle/train/br247_vectron_glas.mtl", 
+				"vehicle/train/br247_vectron_glas_db.mtl", 
+				"vehicle/train/br247_vectron_glas_simple.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 120,
+					offset = 496420,
+				},
+				position = {
+					count = 120,
+					offset = 496180,
+				},
+				tangent = {
+					count = 120,
+					offset = 496540,
+				},
+				uv0 = {
+					count = 120,
+					offset = 496300,
+				},
+			},
+			materials = {
+				"vehicle/train/br247_vectron_alpha.mtl", 
+				"vehicle/train/br247_vectron_alpha_db.mtl", 
+				"vehicle/train/br247_vectron_alpha_simple.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 39480,
+			numComp = 3,
+			offset = 65580,
+		},
+		position = {
+			count = 49212,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 79456,
+			numComp = 4,
+			offset = 105060,
+		},
+		uv0 = {
+			count = 16368,
+			numComp = 2,
+			offset = 49212,
+		},
+	},
+}
+end

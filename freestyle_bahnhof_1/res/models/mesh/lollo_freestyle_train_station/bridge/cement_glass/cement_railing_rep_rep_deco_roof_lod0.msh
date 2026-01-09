@@ -1,0 +1,115 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				jointWeights = {
+					count = 144,
+					offset = 11308,
+				},
+				normal = {
+					count = 144,
+					offset = 11452,
+				},
+				position = {
+					count = 144,
+					offset = 11164,
+				},
+				tangent = {
+					count = 144,
+					offset = 11740,
+				},
+				uv0 = {
+					count = 144,
+					offset = 11596,
+				},
+			},
+			materials = {
+				"cement.mtl", 
+			},
+		}, {
+			indices = {
+				jointWeights = {
+					count = 1728,
+					offset = 13612,
+				},
+				normal = {
+					count = 1728,
+					offset = 15340,
+				},
+				position = {
+					count = 1728,
+					offset = 11884,
+				},
+				tangent = {
+					count = 1728,
+					offset = 18796,
+				},
+				uv0 = {
+					count = 1728,
+					offset = 17068,
+				},
+			},
+			materials = {
+				"iron.001.mtl", 
+			},
+		}, {
+			indices = {
+				jointWeights = {
+					count = 144,
+					offset = 20668,
+				},
+				normal = {
+					count = 144,
+					offset = 20812,
+				},
+				position = {
+					count = 144,
+					offset = 20524,
+				},
+				tangent = {
+					count = 144,
+					offset = 21100,
+				},
+				uv0 = {
+					count = 144,
+					offset = 20956,
+				},
+			},
+			materials = {
+				"glass.001.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		jointWeights = {
+			count = 2320,
+			numComp = 4,
+			offset = 1920,
+		},
+		normal = {
+			count = 1356,
+			numComp = 3,
+			offset = 4240,
+		},
+		position = {
+			count = 1920,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 4384,
+			numComp = 4,
+			offset = 6780,
+		},
+		uv0 = {
+			count = 1184,
+			numComp = 2,
+			offset = 5596,
+		},
+	},
+}
+end

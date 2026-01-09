@@ -1,0 +1,76 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 768,
+					offset = 3596,
+				},
+				position = {
+					count = 768,
+					offset = 2828,
+				},
+				tangent = {
+					count = 768,
+					offset = 4364,
+				},
+				uv0 = {
+					count = 768,
+					offset = 5132,
+				},
+			},
+			materials = {
+				"station/road/streetstation/iron_w_rivets.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 384,
+					offset = 6284,
+				},
+				position = {
+					count = 384,
+					offset = 5900,
+				},
+				tangent = {
+					count = 384,
+					offset = 6668,
+				},
+				uv0 = {
+					count = 384,
+					offset = 7052,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/iron_pillars.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 636,
+			numComp = 3,
+			offset = 1152,
+		},
+		position = {
+			count = 1152,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 976,
+			numComp = 4,
+			offset = 1788,
+		},
+		uv0 = {
+			count = 64,
+			numComp = 2,
+			offset = 2764,
+		},
+	},
+}
+end

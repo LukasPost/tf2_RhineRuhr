@@ -1,0 +1,88 @@
+function data()
+    local _mdlHelpers = require('lollo_freestyle_train_station.mdlHelpers')
+    return {
+        boundingInfo = _mdlHelpers.getVoidBoundingInfo(),
+        collider = _mdlHelpers.getVoidCollider(),
+	-- boundingInfo = {
+	-- 	bbMax = { 0, 0.99, 0.01, },
+	-- 	bbMin = { -0.3, -0.99, -0.3, },
+	-- },
+	-- collider = {
+	-- 	params = {
+	-- 		halfExtents = { 0.14, 0.95, 0.14, },
+	-- 	},
+	-- 	transf = { 1, 0, 0, 0,  0, 1, 0, 0,  0, 0, 1, 0,  -0.15, 0, -0.15, 1, },
+	-- 	type = "BOX",
+	-- },
+	lods = {
+		{
+			node = {
+				children = {
+					{
+						materials = {
+							"lollo_freestyle_train_station/emissive/neon_low.mtl",
+							"lollo_freestyle_train_station/metal/rough-alu-2-sides.mtl",
+							"lollo_freestyle_train_station/metal/rough-alu-2-sides.mtl",
+							-- "lollo_freestyle_train_station/emissive/train_all_lights.mtl",
+							-- "station/rail/era_c/era_c_trainstation_borders_2.mtl",
+							-- "station/rail/era_c/era_c_trainstation_borders_2.mtl",
+						},
+						mesh = "lollo_freestyle_train_station/asset/neon-light-2m-lod0.msh",
+						name = "neon-light",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0,  0, 1, 0, 0,  0, 0, 1, 0,  0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 0,
+			visibleTo = 50,
+		},
+		{
+			node = {
+				children = {
+					{
+						materials = {
+							"lollo_freestyle_train_station/emissive/neon_low.mtl",
+							"lollo_freestyle_train_station/metal/rough-alu-2-sides.mtl",
+							"lollo_freestyle_train_station/metal/rough-alu-2-sides.mtl",
+						},
+						mesh = "lollo_freestyle_train_station/asset/neon-light-2m-lod1.msh",
+						name = "neon-light",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0,  0, 1, 0, 0,  0, 0, 1, 0,  0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 50,
+			visibleTo = 120,
+		},
+		{
+			node = {
+				children = {
+					{
+						materials = {
+							"lollo_freestyle_train_station/emissive/neon_low.mtl",
+							"lollo_freestyle_train_station/metal/rough-alu-2-sides.mtl",
+							"lollo_freestyle_train_station/metal/rough-alu-2-sides.mtl",
+						},
+						mesh = "lollo_freestyle_train_station/asset/neon-light-2m-lod2.msh",
+						name = "neon-light",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				transf = { 1, 0, 0, 0,  0, 1, 0, 0,  0, 0, 1, 0,  0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 120,
+			visibleTo = 500,
+		},
+	},
+	metadata = { },
+	version = 1,
+}
+end

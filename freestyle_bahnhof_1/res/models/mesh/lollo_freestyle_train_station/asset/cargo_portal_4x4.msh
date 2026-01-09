@@ -1,0 +1,54 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 528,
+					offset = 2556,
+				},
+				position = {
+					count = 528,
+					offset = 3084,
+				},
+				tangent = {
+					count = 528,
+					offset = 2028,
+				},
+				uv0 = {
+					count = 528,
+					offset = 1500,
+				},
+			},
+			materials = {
+				"railroad/metal/power_pole.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 204,
+			numComp = 3,
+			offset = 840,
+		},
+		position = {
+			count = 456,
+			numComp = 3,
+			offset = 1044,
+		},
+		tangent = {
+			count = 656,
+			numComp = 4,
+			offset = 184,
+		},
+		uv0 = {
+			count = 184,
+			numComp = 2,
+			offset = 0,
+		},
+	},
+}
+end

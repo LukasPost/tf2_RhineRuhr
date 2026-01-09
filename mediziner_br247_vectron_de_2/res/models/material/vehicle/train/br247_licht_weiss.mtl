@@ -1,0 +1,28 @@
+function data()
+return {
+	params = {
+		emissive_scale = {
+			emissiveScale = { 48, 42, 42, },
+		},
+		fade_out_range = {
+			fadeOutEndDist = 20000,
+			fadeOutStartDist = 10000,
+		},
+		map_emissive = {
+			fileName = "models/vehicle/train/vectron_led.tga",
+			type = "TWOD",
+		},
+		polygon_offset = {
+			factor = 0,
+			forceDepthWrite = false,
+			units = 0,
+		},
+		two_sided = {
+			flipNormal = true,
+			twoSided = false,
+		},
+	},
+	type = "EMISSIVE",
+	order = 0,
+}
+end

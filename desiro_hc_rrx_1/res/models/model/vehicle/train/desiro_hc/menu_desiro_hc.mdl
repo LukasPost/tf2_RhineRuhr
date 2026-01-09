@@ -1,0 +1,84 @@
+function data()
+return {
+	boundingInfo = {
+		bbMax = { 13.911993980408, 1.541974902153, 5.9015965461731, },
+		bbMin = { -13.639071464539, -1.5419747829437, -0.022888451814651, },
+	},
+	collider = {
+		params = {
+			halfExtents = { 13.775532722473, 1.5419747829437, 2.962242603302, },
+		},
+		transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+		type = "BOX",
+	},
+	lods = {
+		{
+			node = {
+				name = "RootNode",
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 0,
+			visibleTo = 2361.3269042969,
+		},
+	},
+	metadata = {
+		availability = {
+			yearFrom = 2018,
+			yearTo = 0,
+		},
+		cost = {
+			price = -1,
+			priceScale = 1,
+		},
+		description = {
+			name = _("siemens_desiro_hc_menu_name"),
+		},
+		maintenance = {
+			lifespan = 21900,
+			runningCostScale = 1,
+			runningCosts = -1,
+		},
+		railVehicle = {
+			blinkInterval = 500,
+			configs = {
+				{
+					axles = {  },
+				},
+			},
+			engines = {
+			},
+			soundSet = {
+				horn = "",
+				name = "siemens_desiro_hc_rrx",
+			},
+			topSpeed = 44.439998626709,
+			weight = 56,
+		},
+		transportVehicle = {
+			carrier = "RAIL",
+			compartmentsList = {
+				{
+					loadConfigs = {
+						{
+							cargoEntries = {
+								{
+									capacity = 80,
+									seats = { },
+									type = "PASSENGER",
+								},
+							},
+							toHide = { "", },
+						},
+					},
+				},
+			},
+			groupFileName = "",
+			loadSpeed = 4,
+			multipleUnitOnly = true,
+			reversible = true,
+		},
+	},
+	version = 1,
+}
+end

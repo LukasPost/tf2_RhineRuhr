@@ -1,0 +1,54 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 4272,
+					offset = 22056,
+				},
+				position = {
+					count = 4272,
+					offset = 13512,
+				},
+				tangent = {
+					count = 4272,
+					offset = 17784,
+				},
+				uv0 = {
+					count = 4272,
+					offset = 26328,
+				},
+			},
+			materials = {
+				"station/water/era_a/main_building_s1_cargo/era_a_mb_cargo_s1_overlay.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 1224,
+			numComp = 3,
+			offset = 9080,
+		},
+		position = {
+			count = 4344,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 4736,
+			numComp = 4,
+			offset = 4344,
+		},
+		uv0 = {
+			count = 3208,
+			numComp = 2,
+			offset = 10304,
+		},
+	},
+}
+end

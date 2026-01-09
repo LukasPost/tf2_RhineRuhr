@@ -1,0 +1,76 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 24,
+					offset = 500,
+				},
+				position = {
+					count = 24,
+					offset = 524,
+				},
+				tangent = {
+					count = 24,
+					offset = 572,
+				},
+				uv0 = {
+					count = 24,
+					offset = 548,
+				},
+			},
+			materials = {
+				"station/train/passenger/paving.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 120,
+					offset = 596,
+				},
+				position = {
+					count = 120,
+					offset = 716,
+				},
+				tangent = {
+					count = 120,
+					offset = 956,
+				},
+				uv0 = {
+					count = 120,
+					offset = 836,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railroad/flatSides/era_c_station_large/border.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 60,
+			numComp = 3,
+			offset = 0,
+		},
+		position = {
+			count = 144,
+			numComp = 3,
+			offset = 60,
+		},
+		tangent = {
+			count = 80,
+			numComp = 4,
+			offset = 420,
+		},
+		uv0 = {
+			count = 216,
+			numComp = 2,
+			offset = 204,
+		},
+	},
+}
+end

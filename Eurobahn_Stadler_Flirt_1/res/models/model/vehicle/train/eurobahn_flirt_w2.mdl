@@ -1,0 +1,245 @@
+function data()
+return {
+	boundingInfo = {
+		bbMax = {
+			9.05, 1.5733, 4.3034, 
+		},
+		bbMin = {
+			-9.05, -1.5733, 0.0,
+		},
+		
+	},
+	collider = {
+		params = {
+			
+		},
+		type = "MESH",
+		
+	},
+	lods = {
+		{
+			animations = {
+				
+			},
+			children = {
+				{
+					id = "vehicle/train/eurobahn_flirt/eurobahn_flirt_w2.msh",
+					transf = {
+						1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 
+					},
+					type = "MESH",
+					
+				},
+				{
+					id = "vehicle/train/eurobahn_flirt/eurobahn_flirt_doors_1.msh",
+					transf = {
+						1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 3.84519, 0.0, 0.0, 1, 
+					},
+					type = "MESH",
+					
+				},
+				{
+					id = "vehicle/train/eurobahn_flirt/eurobahn_flirt_doors_2.msh",
+					transf = {
+						1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 3.84519, 0.0, 0.0, 1, 
+					},
+					type = "MESH",	
+				},
+				{
+					id = "vehicle/train/eurobahn_flirt/eurobahn_flirt_doors_3.msh",
+					transf = {
+						1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 3.84519, 0.0, 0.0, 1, 
+					},
+					type = "MESH",
+					
+				},
+				{
+					id = "vehicle/train/eurobahn_flirt/eurobahn_flirt_doors_4.msh",
+					transf = {
+						1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 3.84519, 0.0, 0.0, 1, 
+					},
+					type = "MESH",	
+				},
+				{
+					id = "vehicle/train/eurobahn_flirt/eurobahn_flirt_doors_1.msh",
+					transf = {
+						1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.8358, 0.0, 0.0, 1, 
+					},
+					type = "MESH",
+					
+				},
+				{
+					id = "vehicle/train/eurobahn_flirt/eurobahn_flirt_doors_2.msh",
+					transf = {
+						1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.8358, 0.0, 0.0, 1, 
+					},
+					type = "MESH",	
+				},
+				{
+					id = "vehicle/train/eurobahn_flirt/eurobahn_flirt_doors_3.msh",
+					transf = {
+						1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.8358, 0.0, 0.0, 1, 
+					},
+					type = "MESH",
+					
+				},
+				{
+					id = "vehicle/train/eurobahn_flirt/eurobahn_flirt_doors_4.msh",
+					transf = {
+						1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.8358, 0.0, 0.0, 1, 
+					},
+					type = "MESH",	
+				},
+				{
+					id = "vehicle/train/eurobahn_flirt_bogi_mid.grp",
+					transf = {
+						1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 9.05, 0, 0, 1, 
+					},
+					type = "GROUP",
+					
+				}, 
+				{
+					id = "vehicle/train/eurobahn_flirt_bogi_mid.grp",
+					transf = {
+						1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -9.05, 0, 0, 1, 
+					},
+					type = "GROUP",
+					
+				}, 
+			},
+			events = {
+				close_all_doors = {
+					[2] = {
+						forward = false,
+						name = "opend1",						
+					},
+					[3] = {
+						forward = false,
+						name = "opend2",
+					},
+					[4] = {
+						forward = false,
+						name = "opend3",						
+					},
+					[5] = {
+						forward = false,
+						name = "opend4",
+					},
+					[6] = {
+						forward = false,
+						name = "opend1",						
+					},
+					[7] = {
+						forward = false,
+						name = "opend2",
+					},
+					[8] = {
+						forward = false,
+						name = "opend3",						
+					},
+					[9] = {
+						forward = false,
+						name = "opend4",
+					}
+				},
+				open_all_doors = {
+					[2] = {
+						forward = true,
+						name = "opend1",						
+					},
+					[3] = {
+						forward = true,
+						name = "opend2",
+					},
+					[4] = {
+						forward = true,
+						name = "opend3",						
+					},
+					[5] = {
+						forward = true,
+						name = "opend4",
+					},
+					[6] = {
+						forward = true,
+						name = "opend1",						
+					},
+					[7] = {
+						forward = true,
+						name = "opend2",
+					},
+					[8] = {
+						forward = true,
+						name = "opend3",						
+					},
+					[9] = {
+						forward = true,
+						name = "opend4",
+					}
+				},
+			},
+			matConfigs = {
+				{
+					0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+				}, 
+			},
+			static = false,
+			visibleFrom = 0,
+			visibleTo = 2490,
+			
+		}, 
+	},
+	metadata = {
+		availability = {
+			yearFrom = 2006,
+			yearTo = 0,
+			
+		},
+		cost = {
+			price = 120000,
+			
+		},
+		maintenance = {
+			lifespan = 40,
+			runningCosts = 150000,
+			
+		},
+		railVehicle = {
+			configs = {
+				{
+					axles = {
+						"vehicle/train/tgv/tgv_lod_0_w1.msh", 
+					},
+					fakeBogies = {
+						
+					},
+					
+				}, 
+			},
+			engines = {
+				
+			},
+			soundSet = {
+				horn = "",
+				name = "waggon_modern",
+				
+			},
+			topSpeed = 160,
+			weight = 33.0,
+			
+		},
+		transportVehicle = {
+			capacities = {
+				{
+					capacity = 58,
+					type = "PASSENGERS",
+					
+				}, 
+			},
+			carrier = "RAIL",
+			multipleUnitOnly = true
+		},
+		
+	},
+	
+}
+end

@@ -1,0 +1,54 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 792,
+					offset = 1912,
+				},
+				position = {
+					count = 792,
+					offset = 3496,
+				},
+				tangent = {
+					count = 792,
+					offset = 2704,
+				},
+				uv0 = {
+					count = 792,
+					offset = 4288,
+				},
+			},
+			materials = {
+				"station/train/passenger/trainstation_1920_floor_1.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 72,
+			numComp = 3,
+			offset = 0,
+		},
+		position = {
+			count = 480,
+			numComp = 3,
+			offset = 840,
+		},
+		tangent = {
+			count = 768,
+			numComp = 4,
+			offset = 72,
+		},
+		uv0 = {
+			count = 592,
+			numComp = 2,
+			offset = 1320,
+		},
+	},
+}
+end

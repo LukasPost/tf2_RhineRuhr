@@ -1,0 +1,56 @@
+function data()
+	local _mdlHelpers = require('lollo_freestyle_train_station.mdlHelpers')
+	return {
+		boundingInfo = _mdlHelpers.getVoidBoundingInfo(),
+        collider = _mdlHelpers.getVoidCollider(),
+		-- boundingInfo = {
+		-- 	bbMax = { 0.28819561004639, 0.28819561004639, 0.75272041559219, },
+		-- 	bbMin = { -0.28819561004639, -0.28819561004639, 0, },
+		-- },
+		-- collider = {
+		-- 	params = {
+		-- 		halfExtents = { 0.28819561004639, 0.28819561004639, 0.3763602077961, },
+		-- 	},
+		-- 	transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+		-- 	type = "BOX",
+		-- },
+		lods = {
+			{
+				node = {
+					children = {
+						{
+							materials = { "station/rail/era_b/station_detail_1.mtl", },
+							mesh = "lollo_freestyle_train_station/asset/era_b_trashcan/era_b_trashcan_lod0.msh",
+							-- name = "era_b_trashcan",
+							-- transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					-- name = "era_b_trashcan_grp",
+					-- transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, -0.3, 1, },
+				},
+				static = false,
+				visibleFrom = 0,
+				visibleTo = 80,
+			},
+			{
+				node = {
+					children = {
+						{
+							materials = { "station/rail/era_b/station_detail_1.mtl", },
+							mesh = "lollo_freestyle_train_station/asset/era_b_trashcan/era_b_trashcan_lod1.msh",
+							-- name = "era_b_trashcan",
+							-- transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					-- name = "era_b_trashcan_grp",
+					-- transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, -0.3, 1, },
+				},
+				static = false,
+				visibleFrom = 80,
+				visibleTo = 200,
+			},
+		},
+		metadata = { },
+		version = 1,
+	}
+end

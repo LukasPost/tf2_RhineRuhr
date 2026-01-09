@@ -1,0 +1,98 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 144,
+					offset = 7096,
+				},
+				position = {
+					count = 144,
+					offset = 7240,
+				},
+				tangent = {
+					count = 144,
+					offset = 7384,
+				},
+				uv0 = {
+					count = 144,
+					offset = 6952,
+				},
+			},
+			materials = {
+				"station/train/passenger/trainstation_1990_floor_1.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 1224,
+					offset = 8752,
+				},
+				position = {
+					count = 1224,
+					offset = 9976,
+				},
+				tangent = {
+					count = 1224,
+					offset = 11200,
+				},
+				uv0 = {
+					count = 1224,
+					offset = 7528,
+				},
+			},
+			materials = {
+				"station/train/passenger/trainstation_1850_floor_1.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 1368,
+					offset = 13792,
+				},
+				position = {
+					count = 1368,
+					offset = 15160,
+				},
+				tangent = {
+					count = 1368,
+					offset = 16528,
+				},
+				uv0 = {
+					count = 1368,
+					offset = 12424,
+				},
+			},
+			materials = {
+				"station/road/railroad/track/Material.004.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 1668,
+			numComp = 3,
+			offset = 1288,
+		},
+		position = {
+			count = 1788,
+			numComp = 3,
+			offset = 2956,
+		},
+		tangent = {
+			count = 2208,
+			numComp = 4,
+			offset = 4744,
+		},
+		uv0 = {
+			count = 1288,
+			numComp = 2,
+			offset = 0,
+		},
+	},
+}
+end

@@ -1,0 +1,104 @@
+local _constants = require('lollo_freestyle_train_station.constants')
+-- local constructionutil = require "constructionutil"
+local moduleHelpers = require('lollo_freestyle_train_station.moduleHelpers')
+local modulesutil = require "modulesutil"
+local transfUtils = require('lollo_freestyle_train_station.transfUtils')
+local transfUtilsUG = require "transf"
+
+
+function data()
+	return {
+		availability = {
+			yearFrom = 0,
+			yearTo = 0
+		},
+		category = {
+			categories = { "passenger-road-access", },
+		},
+		cost = {
+			price = 0,
+		},
+		description = {
+			name = _("FlatPassengerStairsDownSteepName"),
+			description = _("FlatPassengerStairsDownSteepDesc"),
+			icon = "ui/lollo_freestyle_train_station/flatPassengerStairsDownSteep.tga"
+		},
+		metadata = { },
+		order = {
+			value = 17,
+		},
+		type = _constants.flatPassengerStairsModuleType,
+		updateFn = function(result, slotTransf, tag, slotId, addModelFn, params, updateScriptParams)
+			local nTerminal, nTrackEdge, baseId = result.demangleId(slotId)
+			if not nTerminal or not baseId then return end
+
+			local zAdjustedTransf = moduleHelpers.flatAreas.getMNTiltedTransf(params, slotId, slotTransf)
+
+			local _terminalData = params.terminals[nTerminal]
+			local cpl = _terminalData.centrePlatformsRelative[nTrackEdge]
+			local era = moduleHelpers.getEraPrefix2(params, nTerminal, _terminalData, nTrackEdge)
+
+			local myGroundFacesFillKey = _constants[era .. 'groundFacesFillKey']
+			local myModelId = _constants[era .. 'flatPassengerStairsDownSteepModelFileName']
+
+			result.models[#result.models + 1] = {
+				id = myModelId,
+				slotId = slotId,
+				transf = zAdjustedTransf,
+				tag = tag
+			}
+
+			moduleHelpers.flatAreas.addExitPole(result, slotTransf, tag, slotId, params, nTerminal, _terminalData, nTrackEdge)
+			moduleHelpers.flatAreas.addPassengerLaneToSelf(result, zAdjustedTransf, tag, slotId, params, nTerminal, _terminalData, nTrackEdge)
+
+			if result.terminateConstructionHookInfo.autoStitchablePositions[nTerminal] == nil then
+				result.terminateConstructionHookInfo.autoStitchablePositions[nTerminal] = {}
+			end
+			table.insert(
+				result.terminateConstructionHookInfo.autoStitchablePositions[nTerminal],
+				{
+					t = nTerminal,
+					-- lanePosTanX2 = cpl.posTanX2,
+					pos = transfUtils.transf2Position(
+						-- transfUtilsUG.mul(
+						-- 	zAdjustedTransf,
+						-- 	{1, 0, 0, 0,  0, 1, 0, 0,  0, 0, 1, 0,  1.75, 0, -_constants.stairsAndRampHeight, 1}
+						-- )
+						transfUtils.getTransf_Shifted(
+							zAdjustedTransf,
+							{1.75, 0, -_constants.stairsAndRampHeight}
+						)
+					)
+				}
+			)
+
+			local groundFace = { -- groundFaces ignore z, terrainAlignmentLists don't
+				{-1, -2, _constants.platformSideBitsZ, 1},
+				{-1, 2, _constants.platformSideBitsZ, 1},
+				{2.75, 2, -_constants.stairsAndRampHeight -0.2, 1},
+				{2.75, -2, -_constants.stairsAndRampHeight -0.2, 1},
+			}
+			modulesutil.TransformFaces(zAdjustedTransf, groundFace)
+			result.groundFaces[#result.groundFaces + 1] = moduleHelpers.getGroundFace(groundFace, myGroundFacesFillKey)
+
+			local terrainAlignmentList = {
+				faces = { groundFace },
+				optional = true,
+				slopeHigh = _constants.slopeHigh,
+				slopeLow = _constants.slopeLow,
+				type = 'EQUAL',
+			}
+			result.terrainAlignmentLists[#result.terrainAlignmentLists + 1] = terrainAlignmentList
+		end,
+
+		getModelsFn = function(params)
+			return {
+				{
+					id = _constants.era_c_flatPassengerStairsDownSteepModelFileName,
+					transf = _constants.idTransf,
+				},
+				moduleHelpers.flatAreas.getPreviewIcon(params),
+			}
+		end
+	}
+end

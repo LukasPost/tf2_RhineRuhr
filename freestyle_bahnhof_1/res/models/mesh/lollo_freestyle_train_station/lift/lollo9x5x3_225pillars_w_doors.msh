@@ -1,0 +1,76 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 864,
+					offset = 2084,
+				},
+				position = {
+					count = 864,
+					offset = 3812,
+				},
+				tangent = {
+					count = 864,
+					offset = 4676,
+				},
+				uv0 = {
+					count = 864,
+					offset = 2948,
+				},
+			},
+			materials = {
+				"station/road/streetstation/streetstation_perron_base_old.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 96,
+					offset = 5540,
+				},
+				position = {
+					count = 96,
+					offset = 5732,
+				},
+				tangent = {
+					count = 96,
+					offset = 5828,
+				},
+				uv0 = {
+					count = 96,
+					offset = 5636,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/door.001.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 108,
+			numComp = 3,
+			offset = 0,
+		},
+		position = {
+			count = 816,
+			numComp = 3,
+			offset = 964,
+		},
+		tangent = {
+			count = 304,
+			numComp = 4,
+			offset = 1780,
+		},
+		uv0 = {
+			count = 856,
+			numComp = 2,
+			offset = 108,
+		},
+	},
+}
+end

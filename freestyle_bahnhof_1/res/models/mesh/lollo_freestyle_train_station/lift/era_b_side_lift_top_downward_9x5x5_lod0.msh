@@ -1,0 +1,148 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 384,
+					offset = 7932,
+				},
+				position = {
+					count = 384,
+					offset = 8700,
+				},
+				tangent = {
+					count = 384,
+					offset = 8316,
+				},
+				uv0 = {
+					count = 384,
+					offset = 7548,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/wall.006.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 744,
+					offset = 9828,
+				},
+				position = {
+					count = 744,
+					offset = 11316,
+				},
+				tangent = {
+					count = 744,
+					offset = 10572,
+				},
+				uv0 = {
+					count = 744,
+					offset = 9084,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/stucco.001.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 480,
+					offset = 12540,
+				},
+				position = {
+					count = 480,
+					offset = 13500,
+				},
+				tangent = {
+					count = 480,
+					offset = 13020,
+				},
+				uv0 = {
+					count = 480,
+					offset = 12060,
+				},
+			},
+			materials = {
+				"station/train/passenger/floor.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 768,
+					offset = 14748,
+				},
+				position = {
+					count = 768,
+					offset = 16284,
+				},
+				tangent = {
+					count = 768,
+					offset = 15516,
+				},
+				uv0 = {
+					count = 768,
+					offset = 13980,
+				},
+			},
+			materials = {
+				"station/train/passenger/shaft.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 96,
+					offset = 17148,
+				},
+				position = {
+					count = 96,
+					offset = 17340,
+				},
+				tangent = {
+					count = 96,
+					offset = 17244,
+				},
+				uv0 = {
+					count = 96,
+					offset = 17052,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lift/doors.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 1044,
+			numComp = 3,
+			offset = 2792,
+		},
+		position = {
+			count = 2064,
+			numComp = 3,
+			offset = 5484,
+		},
+		tangent = {
+			count = 1648,
+			numComp = 4,
+			offset = 3836,
+		},
+		uv0 = {
+			count = 2792,
+			numComp = 2,
+			offset = 0,
+		},
+	},
+}
+end

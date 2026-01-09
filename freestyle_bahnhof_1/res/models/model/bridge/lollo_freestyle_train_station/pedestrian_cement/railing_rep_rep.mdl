@@ -1,0 +1,73 @@
+function data()
+return {
+	boundingInfo = {
+		-- bbMax = { 6, 0.5, 0, },
+		bbMax = { 2, 0.5, 0, },
+		-- bbMin = { 0, 0, -3, },
+		bbMin = { 0, 0, -1.5, },
+	},
+	collider = {
+		params = {
+			-- halfExtents = { 3, 0.25, 1.5, },
+			halfExtents = { 1, 0.25, 0.75, },
+		},
+		-- transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 3, 1, -1.5, 1, },
+		transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, -0.5, 1, },
+		type = "BOX",
+	},
+	lods = {
+		{
+			node = {
+				children = {
+					{
+						children = {
+							{
+								name = "cement_bridge_bone_2m_start",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0.66667, 0, 1, },
+							},
+							{
+								name = "cement_bridge_bone_2m_end",
+								transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2, 0.66667, 0, 1, },
+							},
+						},
+						name = "container_2m",
+						skin = "lollo_freestyle_train_station/bridge/pedestrian_cement/railing_rep_rep_skin/cement_railing_rep_rep_lod0.msh",
+						skinMaterials = {
+							-- "bridge/cement_skinned.mtl",
+							"lollo_freestyle_train_station/bridge/cement_skinned_2_sided.mtl",
+							"lollo_freestyle_train_station/station_concrete_1_low_prio_skinned.mtl",
+						},
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				-- transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0.5, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 0,
+			visibleTo = 250,
+		},
+		{
+			node = {
+				children = {
+					{
+						name = "container_6m",
+						mesh = "lollo_freestyle_train_station/bridge/pedestrian_cement/railing_rep_rep_skin/cement_railing_rep_rep_lod1.msh",
+						materials = { "bridge/cement.mtl", },
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+					},
+				},
+				name = "RootNode",
+				-- transf = { 1, 0, 0, 0, 0, 0.125, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0.5, 0, 0, 0, 0, 1, },
+			},
+			static = false,
+			visibleFrom = 250,
+			visibleTo = 1000,
+		},
+	},
+	metadata = { },
+	version = 1,
+}
+end

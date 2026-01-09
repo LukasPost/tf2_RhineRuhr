@@ -1,0 +1,84 @@
+function data()
+    local _constants = require('lollo_freestyle_train_station.constants')
+    local _mdlHelpers = require('lollo_freestyle_train_station.mdlHelpers')
+
+    return {
+        boundingInfo = _mdlHelpers.getSubwayBoundingInfo(),
+        collider = _mdlHelpers.getSubwayCollider(),
+        lods = {
+            {
+                node = {
+                    children = {
+                        {
+                            materials = {
+                                'lollo_freestyle_train_station/wall_grey_3.mtl',
+                                'lollo_freestyle_train_station/era_a_station_tiles_2.mtl',
+                                'lollo_freestyle_train_station/hole.mtl',
+                                'lollo_freestyle_train_station/metal/rough_iron.mtl',
+                            },
+                            mesh = 'lollo_freestyle_train_station/subway/era_a_stairs-down-half-4m-lod0.msh',
+                            transf = {1, 0, 0, 0,  0, 1, 0, 0,  0, 0, 1, 0,  0, 0, 0, 1}
+                        },
+                        {
+                            materials = { "station/rail/era_a/era_a_trainstation_assets.mtl", },
+                            mesh = 'lollo_freestyle_train_station/asset/era_a_station_sign_perched_lod0.msh',
+                            transf = {0, -0.8, 0, 0,  1, 0, 0, 0,  0, 0, 0.8, 0,  0.11, 0.0, 3.07, 1}
+                        }
+                    },
+                    name = 'RootNode',
+                    transf = { 1, 0, 0, 0,  0, 1, 0, 0,  0, 0, 1, 0,  0, 0, 0, 1, },
+                },
+                static = false,
+                visibleFrom = 0,
+                visibleTo = 200,
+            },
+            {
+                node = {
+                    children = {
+                        {
+                            materials = {
+                                'lollo_freestyle_train_station/wall_grey_3.mtl',
+                                'lollo_freestyle_train_station/era_a_station_tiles_1_z.mtl',
+                                'lollo_freestyle_train_station/hole.mtl',
+                                'lollo_freestyle_train_station/metal/rough_iron.mtl',
+                            },
+                            mesh = 'lollo_freestyle_train_station/subway/stairs-down-half-4m-lod1.msh',
+                            transf = {1, 0, 0, 0,  0, 1, 0, 0,  0, 0, 1, 0,  0, 0, 0, 1}
+                        },
+                        {
+                            materials = { "station/rail/era_a/era_a_trainstation_assets.mtl", },
+                            mesh = 'lollo_freestyle_train_station/asset/era_a_station_sign_perched_lod0.msh',
+                            transf = {0, -0.8, 0, 0,  1, 0, 0, 0,  0, 0, 0.8, 0,  0.11, 0.0, 3.07, 1}
+                        }
+                    },
+                    name = 'RootNode',
+                    transf = { 1, 0, 0, 0,  0, 1, 0, 0,  0, 0, 1, 0,  0, 0, 0, 1, },
+                },
+                static = false,
+                visibleFrom = 200,
+                visibleTo = 1000,
+            },
+        },
+        metadata = {
+            transportNetworkProvider = _mdlHelpers.subway.getSubwayTransportNetworkProvider(),
+            labelList = {
+                labels = {
+                    {
+                        alignment = 'CENTER',
+                        alphaMode = "CUTOUT",
+                        childId = 'RootNode',
+                        color = { 0, 0, 0, },
+                        fitting = 'SCALE',
+                        nLines = 2,
+                        -- renderMode = "EMISSIVE",
+                        size = {1.5, 0.4},
+                        transf = { 0, -1, 0, 0,  0, 0, 1, 0,  -0.8, 0, 0, 0,  0.08, 0.77, 3.08, 1, },
+                        type = 'STATION_NAME',
+                        verticalAlignment = 'CENTER'
+                    }
+                }
+            }
+        },
+        version = 1
+    }
+end

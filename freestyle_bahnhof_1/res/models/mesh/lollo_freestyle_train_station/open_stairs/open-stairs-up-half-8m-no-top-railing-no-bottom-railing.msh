@@ -1,0 +1,148 @@
+function data()
+return {
+	matConfigs = {
+		{
+			0, 0, 0, 0, 0, 
+		}, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 432,
+					offset = 10900,
+				},
+				position = {
+					count = 432,
+					offset = 10468,
+				},
+				tangent = {
+					count = 432,
+					offset = 11764,
+				},
+				uv0 = {
+					count = 432,
+					offset = 11332,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/lollo_trainstation_wall_white.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 1944,
+					offset = 14140,
+				},
+				position = {
+					count = 1944,
+					offset = 12196,
+				},
+				tangent = {
+					count = 1944,
+					offset = 18028,
+				},
+				uv0 = {
+					count = 1944,
+					offset = 16084,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/era_c_station_tiles_2.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 3792,
+					offset = 23764,
+				},
+				position = {
+					count = 3792,
+					offset = 19972,
+				},
+				tangent = {
+					count = 3792,
+					offset = 31348,
+				},
+				uv0 = {
+					count = 3792,
+					offset = 27556,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/railing.002.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 192,
+					offset = 35332,
+				},
+				position = {
+					count = 192,
+					offset = 35140,
+				},
+				tangent = {
+					count = 192,
+					offset = 35716,
+				},
+				uv0 = {
+					count = 192,
+					offset = 35524,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/open_stairs/concrete_top.mtl", 
+			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 264,
+					offset = 36172,
+				},
+				position = {
+					count = 264,
+					offset = 35908,
+				},
+				tangent = {
+					count = 264,
+					offset = 36700,
+				},
+				uv0 = {
+					count = 264,
+					offset = 36436,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/open_stairs/concrete_top_high_prio.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 900,
+			numComp = 3,
+			offset = 5280,
+		},
+		position = {
+			count = 5280,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 1024,
+			numComp = 4,
+			offset = 9444,
+		},
+		uv0 = {
+			count = 3264,
+			numComp = 2,
+			offset = 6180,
+		},
+	},
+}
+end
